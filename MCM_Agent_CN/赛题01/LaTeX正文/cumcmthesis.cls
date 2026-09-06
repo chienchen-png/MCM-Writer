@@ -161,9 +161,10 @@ Just choose `xelatex', no `pdflatex' or `latex' and so on.}
 
 \renewcommand\normalsize{%
 	\@setfontsize\normalsize{12.05}{14.45}%
-	\abovedisplayskip 12\p@ \@plus3\p@ \@minus7\p@
+	\abovedisplayskip 8\p@ \@plus3\p@ \@minus5\p@
+	\belowdisplayskip 8\p@ \@plus3\p@ \@minus5\p@
 	\abovedisplayshortskip \z@ \@plus3\p@
-	\belowdisplayshortskip 6.5\p@ \@plus3.5\p@ \@minus3\p@}
+	\belowdisplayshortskip 6\p@ \@plus3\p@ \@minus3\p@}
 % 数学环境, 定理等设置
 \newtheorem{definition}{\mcm@cap@definition}
 \newtheorem{theorem}{\mcm@cap@theorem}
@@ -200,19 +201,29 @@ Just choose `xelatex', no `pdflatex' or `latex' and so on.}
   {picture/}{pic/}{pics/}{image/}{images/}}
 % 图表标题
 \DeclareCaptionFont{song}{\songti}
-\DeclareCaptionFont{minusfour}{\zihao{-4}}
+\DeclareCaptionFont{minusfive}{\zihao{5}}
+\DeclareCaptionFont{heiti}{\heiti}
 \captionsetup[figure]{%
 	format=hang,   % 标题从第二行开始都有缩进, 应该和 justification=raggedright 的效果一样.
 	labelsep=quad, % 分隔符是一个空格
-	font={song,minusfour,bf}, % 图的字体, 宋体小四
-	position=bottom % position=bottom, 不代表标题放在下面, 标题仍放在你放\caption的位置.
+	font={heiti,minusfive}, % 图的字体, 黑体五号（天然加粗）
+	position=bottom, % position=bottom, 不代表标题放在下面, 标题仍放在你放\caption的位置.
+	skip=\smallskipamount % 图注与图之间的垂直间距
 }
 \captionsetup[table]{%
 	format=hang,   % 标题从第二行开始都有缩进, 应该和 justification=raggedright 的效果一样.
 	labelsep=quad, % 分隔符是一个空格
-	font={song,minusfour,bf}, % 表的字体, 宋体小四
-	position=top % position=bottom, 不代表标题放在下面, 标题仍放在你放\caption的位置.
+	font={heiti,minusfive}, % 表的字体, 黑体五号（天然加粗）
+	position=top, % position=bottom, 不代表标题放在下面, 标题仍放在你放\caption的位置.
+	skip=\smallskipamount % 表注与表之间的垂直间距
 }
+% 表格体默认字号：比正文小一号（五号）
+% 重定义 table 环境，在环境内容开头设置五号（在 caption/tabular 之前），全文表格自动适配
+\let\mcm@orig@table\table
+\let\mcm@orig@endtable\endtable
+\renewenvironment{table}[1][!htbp]{%
+  \mcm@orig@table[#1]\zihao{5}%
+}{\mcm@orig@endtable}
 % 列表环境设置
 \setlist{%
 	topsep=0.3em, % 列表顶端的垂直空白
@@ -240,6 +251,12 @@ Just choose `xelatex', no `pdflatex' or `latex' and so on.}
 % \if@mcm@bwprint
 % \AtBeginDocument{\hypersetup{hidelinks}}
 % \else\relax\fi
+% 公式上下间距（文档开始后强制生效，避免被 \zihao 重置）
+\AtBeginDocument{%
+	\abovedisplayskip 8\p@ \@plus3\p@ \@minus5\p@
+	\belowdisplayskip 8\p@ \@plus3\p@ \@minus5\p@
+	\abovedisplayshortskip \z@ \@plus3\p@
+	\belowdisplayshortskip 6\p@ \@plus3\p@ \@minus3\p@}%
 \pdfstringdefDisableCommands{%
 	\def\cftdotfill{ }%
 }
@@ -657,4 +674,21 @@ Just choose `xelatex', no `pdflatex' or `latex' and so on.}
 % 上标文献
 \newcommand{\upcite}[1]{$^{\mbox{\scriptsize \cite{#1}}}$}
 \newcommand{\supercite}[1]{\textsuperscript{\textsuperscript{\cite{#1}}}}
+
+%% ------------------------------------------------------------
+%% 图表公式编号体系：按章节编号（章节号-序数），如 表4-1、图5-1、式(4-1)
+%% 注意：\thesection 已定义为中文（如"四、"），故不能直接用 \numberwithin，
+%%       需手动重定义 \thetable/\thefigure/\theequation，并用 \@addtoreset
+%%       让计数器在 \section 处重置。
+%% \@addtoreset 为内部命令，仅在 .cls 类文件内（@ 作 letter）可用。
+%% ------------------------------------------------------------
+\makeatletter
+\@addtoreset{table}{section}
+\@addtoreset{figure}{section}
+\@addtoreset{equation}{section}
+\makeatother
+\renewcommand\thetable{\arabic{section}-\arabic{table}}
+\renewcommand\thefigure{\arabic{section}-\arabic{figure}}
+\renewcommand\theequation{\arabic{section}-\arabic{equation}}
+
 \endinput

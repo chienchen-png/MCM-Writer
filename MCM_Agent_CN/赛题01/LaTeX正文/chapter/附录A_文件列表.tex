@@ -1,0 +1,34 @@
+\section*{附录A 支撑材料文件列表}
+\begingroup
+\emergencystretch=2em
+\renewcommand{\arraystretch}{1.2}
+\begin{longtable}{|>{\centering\arraybackslash}p{0.33\textwidth}|>{\centering\arraybackslash}p{0.63\textwidth}|}
+\hline
+\textbf{文件名} & \textbf{功能描述} \\ \hline
+\endfirsthead
+\hline
+\textbf{文件名} & \textbf{功能描述} \\ \hline
+\endhead
+\hline
+\endfoot
+Q1\_平衡温度模型.py & 问题一：集总参数平衡温度模型，输出表4-3、图4-1/4-2\\ \hline
+Q2\_三维温度场.py & 问题二：三维对流-扩散方程有限差分解，输出三维温度场、截面平均、收敛曲线\\ \hline
+Q3\_最优控制策略.py & 问题三：求最省水注水速率 q=1.18，输出表6-1/6-2\\ \hline
+04\_灵敏度分析.py & 7.2节：总换热能力K/换热系数/环境温度扰动灵敏度分析\\ \hline
+绘图工具\_mcmplot.py & 学术绘图统一样式，供所有出图脚本调用\\ \hline
+原始数据说明.txt & 题面附录给定参数\\ \hline
+处理后数据说明.txt & 推导中间量与关键结果速查\\ \hline
+中间结果图表说明.txt & 图表与论文章节对应关系、数据来源及复现方法\\ \hline
+Q1\_temperature\_curves.png & 图4-1 不同注水速率下池水平均温度随时间的变化\\ \hline
+Q1\_Tinf\_vs\_q.png & 图4-2 池水最终平衡温度与热水注入速率的关系\\ \hline
+Q2\_pool\_geometry.png & 图5-1 汤池几何与坐标系示意图\\ \hline
+Q2\_3D\_temperature\_slices.png & 图5-2 30 min 池内三维温度分布\\ \hline
+Q2\_axial\_mean\_temperature.png & 图5-3 沿池长横截面平均温度\\ \hline
+Q2\_outlet\_convergence.png & 图5-4 溢水口截面平均温度收敛曲线\\ \hline
+Q3\_constant\_flow\_curve.png & 图6-1 恒定流量 q=1.18 达标曲线\\ \hline
+Q3\_schemes\_compare.png & 图6-2 恒定流量与最大流量间歇方案对比\\ \hline
+Q4\_sensitivity\_qopt\_Vm.png & 图7-1 总换热能力变化率对最优流量与用水量的影响\\ \hline
+Q4\_sensitivity\_Tinf.png & 图7-2 总换热能力变化率对平衡温度的影响\\ \hline
+AI工具使用报告.pdf & AI工具使用详情\\ \hline
+\end{longtable}
+\endgroup

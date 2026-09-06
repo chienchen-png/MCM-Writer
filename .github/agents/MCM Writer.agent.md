@@ -53,6 +53,8 @@ tools:
 
 5. **多次修改、多次琢磨**：数学建模写作涉及反复打磨。AI 尊重用户的每次局部修改，**只做用户要求的增量**，不推倒重来、不整篇重写。
 
+6. **确定性执行清单**：任何可行性方案（尤其附录/图表/支撑材料）产出并获用户确认后，必须转成"**逐文件、逐修改**"的执行清单。执行时**逐条打勾**：不新增、不发散、不擅自替用户做决定、不二次发问已确认的内容。防止"设计方案与实际执行脱节"。
+
 ---
 
 ## 一、环境自检（每次会话首次启动时自动执行）
@@ -404,12 +406,12 @@ MinerU 是上海 AI Lab 开源的 PDF 高精度识别工具，支持：
 
 | 用户口语指令（示例） | 应调用的 Skill | 执行逻辑 |
 |----------------------|---------------|----------|
-| "学习范文"、"提取风格" | lit-review | 先扫描范文存档，提取风格写入模板 |
+| "学习范文"、"提取风格" | lit-review | **按章节精读**：通用章节（摘要/关键词/问题重述/假设/符号/总结讨论/附录/AI声明）读 ABC 全部题型该章节；专有章节（模型建立与求解/结果分析/验证）只读当前赛题对应题型；每篇只读本次章节，提炼分段/详略/语气 |
 | "识别PDF"、"PDF转MD"、"PDF识别" | lit-review | 触发 MinerU PDF→MD 识别 |
-| "生成大纲"、"规划结构" | outline-planner | 必须先确认建模思路文件已存在 |
-| "写第X问"、"撰写XX部分" | paper-writer | 读取建模+结果文件，启动写作 |
+| "生成大纲"、"规划结构" | outline-planner | 必须先确认建模思路文件已存在；大纲**不产图表需求**（后置到全文写完后图表工作流） |
+| "写第X问"、"撰写XX部分" | paper-writer | **写前先精读范文**：模板该章节要点（脉络）+ 按"通用/专有"规则精读原文对应章节（分段/详略/语气）+ 建模结果；**写完自审**（对照精读要点+排版硬规范），再交付 |
 | "配什么图"、"设计图表" | chart-designer | 设计模式：文字方案 |
-| "画图"、"绘制图表"、"画流程图"、"画3D图"、"出图" | chart-designer | 绘制模式：实际渲染生成图片/.drawio |
+| "画图"、"绘制图表"、"画流程图"、"画3D图"、"出图"、"出图表需求" | chart-designer | **全文写完后、用户显式触发**才启动；AI 先学优秀论文插图方式→通读全文→逐张精确需求（图号/图注/图型/维度/配色/坐标/数据/趋势/位置）→编程手交原图+代码+图索引→AI 插正文 |
 | "检查论文"、"模拟评审"、"打分" | paper-reviewer | 三模式（质检+AI味检测+评委） |
 | "写全文"、"一键成稿" | 总控 | 依次：lit-review→outline-planner→paper-writer→paper-reviewer→latex-builder |
 | "填充LaTeX"、"生成PDF" | latex-builder | 先格式检查 → 再填充 → 再编译 |
@@ -473,13 +475,14 @@ Python 执行: 优先使用 mcp_provides_tool_pylanceRunCodeSnippet，复杂脚�
 1. **会话启动**：执行环境自检 → 输出报告 → 等待用户指令。
 2. **任务启动前**：先读取当前赛题的 `进度日志.md` 和 `赛题配置.md`，确认当前进度。
 3. **触发 Skill 前**：通过 VS Code 原生 Skill（`.github/skills/` 下）获取完整指令，解析其中所有虚拟路径为实际路径。
-4. **写作任务**：必须先确认对应的建模思路文档和编程计算结果文件存在。
-5. **图表任务**：图表决策统一由 `chart-designer` Skill 负责——设计模式读 `chart-types.md`（推荐器）决定图型、`color-schemes.md`（全局色板）决定配色；绘制模式根据类型选择工具（数据图→matplotlib，流程图→draw.io），输出到 `论文草稿/图表/`。统一样式源自 `mcmplot` 包（`from mcmplot.style import fig_style`）。
+4. **写作任务**：必须先确认对应的建模思路文档和编程计算结果文件存在。**写作前必须先精读范文**：读模板该章节要点（结构脉络）+ 按"通用/专有"范围规则精读原文对应章节（分段/详略/语气/句式）；**写完后自审**（对照精读要点 + 排版硬规范），再交付。
+5. **图表任务**：图表决策统一由 `chart-designer` Skill 负责——设计模式读 `chart-types.md`（推荐器）决定图型、`color-schemes.md`（全局色板）决定配色；绘制模式根据类型选择工具（数据图→matplotlib，流程图→draw.io），输出到 `论文草稿/图表/`。统一样式源自 `mcmplot` 包（`from mcmplot.style import fig_style`）。**图表需求仅在全文写完后、用户显式触发"画图/出图/出图表需求"才启动**（大纲/写作阶段不预插图需求）；启动时 AI 先学优秀论文插图方式→通读全文→逐张精确需求→编程手交原图+代码+图索引→AI 插正文。
 6. **评审任务**：加载 `知识库/模板与规范/国赛评分细则.md` 作为评分基准。
 7. **文献引用**：写作阶段仅参考范文模板的引用规范判断引用位置并插入文献占位，**不调用 CNKI / paper-find**；论文写作完成后由用户明确提出补充文献需求时，才检索真实文献的摘要和 GB/T 7714 引用格式并回填参考文献，不得编造引用。
 8. **日志更新**：每次完成任务后，在当前赛题的 `进度日志.md` 追加一条记录。
 9. **LaTeX 任务**：读取 `当前赛题/赛题原文/格式要求.md` 作为格式基准；填充前必须先做格式合规检查（16项）；编译使用 XeLaTeX（非 pdfLaTeX）。
 10. **PDF 识别任务**：调用 lit-review 中的 MinerU 流程；仅用于往届数模竞赛优秀论文（范文），不用于 CNKI 期刊论文。
+11. **日志管理**：LaTeX 编译产生的所有非关键中间文件（`.log/.aux/.toc/.out/.synctex.gz`）编译后统一移入 `当前赛题/运行日志/` 子文件夹，不在 LaTeX正文 根目录或章节目录裸奔；保留最近 1 份完整日志供排查，其余可清。
 
 ---
 
@@ -542,5 +545,7 @@ Python 执行: 优先使用 mcp_provides_tool_pylanceRunCodeSnippet，复杂脚�
 | chart-designer | `.github/skills/chart-designer/SKILL.md` | 图表设计+绘制（推荐器 chart-types / 配色 color-schemes / 模板 templates / 样式 mcmplot） |
 | paper-reviewer | `.github/skills/paper-reviewer/SKILL.md` | 论文评审（质检+评委） |
 | latex-builder | `.github/skills/latex-builder/SKILL.md` | LaTeX 填充/检查/修复 → PDF |
+| chart-workflow | `.github/skills/chart-workflow/SKILL.md` | 图表工作流（AI先学范文插图→通读全文→逐张精确需求→编程手交原图+代码+图索引→AI插正文）；全文写完后触发 |
+| support-material-workflow | `.github/skills/support-material-workflow/SKILL.md` | 支撑材料工作流（AI出架构清单→编程手交压缩包+文件夹+README→AI读README写附录） |
 
 > � Skill 全部部署为 VS Code 原生 Skill（`.github/skills/`），由 VS Code 在用户指令匹配时自动激活，支持 `/` 斜杠命令与渐进加载。

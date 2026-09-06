@@ -51,6 +51,20 @@ argument-hint: '填充LaTeX / 生成PDF / 修复LaTeX语法'
 
 逐项比对 `.cls` 和 `.tex` 中的设置，发现问题优先自动修复，修复不了则报告用户并标注 ⚠️。
 
+> 🆕 **排版硬规范清单（不可协商，A.1 逐条自查 + 编译前必查）**：
+> | # | 规范 | LaTeX 实现 |
+> |---|------|-----------|
+> | 1 | 表格字体比正文小一号 | 表格体用 `\zihao{5}` |
+> | 2 | 表头行居中加粗 | 表头单元格 `\textbf{...}`（数学用 `$\boldsymbol{...}$`），列定义居中（`c`/`>{\centering\arraybackslash}p{}`） |
+> | 3 | 表注/图注紧贴表格/图片 | `\captionsetup{skip=\smallskipamount}`，`position=top`（表）/`bottom`（图） |
+> | 4 | 表注图注加粗 | `\captionsetup{font={heiti}}` |
+> | 5 | 单独成行公式一律标号 | 独立公式用 `\begin{equation}...\label{...}\end{equation}`，禁用裸 `\[...\]` |
+> | 6 | 长表默认跨页断行 | 长表用 `longtable` + `\endfirsthead/\endhead`（每页重复表头） |
+> | 7 | 附录默认新开一页 | `\appendix` 前加 `\clearpage` |
+> | 8 | 表注/图注格式规范 | 表注 `表X-X 标题`，图注 `图X-X 标题` |
+> | 9 | 数学符号粗体用 `\boldsymbol` | 强调数学用 `$\boldsymbol{}$`（非 `\textbf{$...$}`，后者对数学无效） |
+> | 10 | 日志打包 | 编译中间文件统一进 `当前赛题/运行日志/` |
+
 #### 步骤 A.2：填充内容
 
 > 🆕 **分章结构**：主入口为 `2026_new_main.tex`，各章内容是 `chapter/*.tex`（用 `\input{}` 引入）。按以下映射将 Markdown 章节写入对应 `chapter/` 文件：
@@ -58,17 +72,17 @@ argument-hint: '填充LaTeX / 生成PDF / 修复LaTeX语法'
 | Markdown 章节文件 | 写入位置（chapter/*.tex） |
 |------------------|---------------|
 | `00_摘要.md` | `2026_new_main.tex` 的 `\begin{abstract} ... \end{abstract}` + `\keywords{...}` |
-| `01_问题重述.md` | `chapter/1_restatement.tex` |
-| `02_问题分析.md`（可选） | `chapter/2_analysis.tex` |
-| `03_模型假设与符号说明.md` | `chapter/3_assumptions.tex` + `chapter/4_notation.tex` |
-| `04_Q1_模型建立与求解.md` | `chapter/5_model_q1.tex` |
-| `05_Q2_模型建立与求解.md` | `chapter/6_model_q2.tex` |
-| `06_Q3_模型建立与求解.md` | `chapter/7_model_q3.tex` |
-| `07_灵敏度分析.md` | `chapter/8_sensitivity.tex` |
-| `08_模型评价与推广.md` | `chapter/9_evaluation.tex` |
-| `09_参考文献.md` | `chapter/11_reference.tex`（`\begin{thebibliography}{99}`） |
-| `10_AI声明.md`（可选） | `chapter/10_ai_declaration.tex` |
-| 附录/代码 | `chapter/A_appendix.tex` / `chapter/B_code.tex` |
+| `01_问题重述.md` | `chapter/01_问题重述.tex` |
+| `02_问题分析.md`（可选） | `chapter/02_问题分析.tex` |
+| `03_模型假设与符号说明.md` | `chapter/03_模型假设.tex` + `chapter/04_符号说明.tex` |
+| `04_Q1_模型建立与求解.md` | `chapter/05_问题一模型.tex` |
+| `05_Q2_模型建立与求解.md` | `chapter/06_问题二模型.tex` |
+| `06_Q3_模型建立与求解.md` | `chapter/07_问题三模型.tex` |
+| `07_灵敏度分析.md` | `chapter/08_灵敏度分析.tex` |
+| `08_模型评价与推广.md` | `chapter/09_评价推广.tex` |
+| `09_参考文献.md` | `chapter/11_参考文献.tex`（`\begin{thebibliography}{99}`） |
+| `10_AI声明.md`（可选） | `chapter/10_AI声明.tex` |
+| 附录/代码 | `chapter/附录A_文件列表.tex` / `chapter/附录B_代码.tex` |
 
 #### 步骤 A.3：Markdown → LaTeX 转换规则
 
@@ -86,6 +100,12 @@ xelatex -interaction=nonstopmode 2026_new_main.tex
 ```
 
 编译后检查 `.pdf` 是否生成，扫描 `.log` 中的 Error/Warning。若有错误 → 自动切换 🅲 修复模式。
+
+> 🆕 **编译后日志管理（A.4 必做）**：
+> 1. 编译完成后，检查 `当前赛题/LaTeX正文/` 下的 `.log`、`.aux`、`.toc`、`.out`、`.synctex.gz` 等非关键中间文件。
+> 2. 统一移入 `当前赛题/运行日志/` 子文件夹（不存在则创建），**不在 LaTeX正文 根目录或章节目录裸奔**。
+> 3. 保留最近 1 份完整 `.log` 供排查，其余可清。
+> 4. 若编译报错，从 `运行日志/` 读取 `.log` 诊断。
 
 #### 步骤 A.5：完成报告
 

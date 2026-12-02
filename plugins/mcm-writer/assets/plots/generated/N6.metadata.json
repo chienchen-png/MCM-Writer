@@ -1,0 +1,34 @@
+{
+  "type": "N6",
+  "layout": null,
+  "mode": "demo",
+  "provenance": {
+    "kind": "synthetic demonstration",
+    "seed": 42,
+    "inputs": []
+  },
+  "data_sha256": "3b0a804a25dcc5bf1ad9733ba83c8152b95171aa9f7a4b03696bece50cbae9ec",
+  "options": {
+    "width_mm": 180,
+    "height_mm": 110,
+    "xlabel": "Normalized sensitivity"
+  },
+  "font": "Microsoft YaHei",
+  "versions": {
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "networkx": "3.6.1",
+    "statsmodels": "0.15.0",
+    "geopandas": "1.1.4",
+    "pyproj": "3.8.0",
+    "SciencePlots": null
+  },
+  "axes": 1,
+  "figure_size_inches": [
+    7.086614173228347,
+    4.330708661417323
+  ],
+  "warnings": [],
+  "methods": {}
+}

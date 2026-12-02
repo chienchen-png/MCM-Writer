@@ -1,0 +1,76 @@
+<mxfile host="app.diagrams.net" agent="MCM Writer Agent" version="24.7.17">
+  <diagram id="nested-optimization-flow" name="嵌套求解与优化流程">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="start" value="开始" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#F5F5F5;strokeColor=#6c6c6c;strokeWidth=1.5;rounded=1;arcSize=50;" vertex="1" parent="1">
+          <mxGeometry x="460" y="30" width="180" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="init" value="初始化设计变量 x⁰" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#DAE8FC;strokeColor=#2B579A;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="430" y="110" width="240" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="inner" value="内层：状态方程 / 数值仿真" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;rounded=0;dashed=1;dashPattern=6 4;fillColor=#DAE8FC;fillOpacity=28;strokeColor=#6c6c6c;verticalAlign=top;align=left;spacingTop=8;spacingLeft=10;fontSize=15;fontStyle=1;" vertex="1" parent="1" mcmRole="container">
+          <mxGeometry x="220" y="210" width="660" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="assemble" value="组装方程 F(u,x)=0" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#DAE8FC;strokeColor=#2B579A;strokeWidth=1.5;" vertex="1" parent="inner">
+          <mxGeometry x="210" y="65" width="240" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="solve" value="迭代求解状态 u" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#DAE8FC;strokeColor=#2B579A;strokeWidth=1.5;" vertex="1" parent="inner">
+          <mxGeometry x="210" y="145" width="240" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="inner-conv" value="内层收敛？" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#FFE6CC;strokeColor=#E87722;strokeWidth=1.5;rhombus;perimeter=rhombusPerimeter;" vertex="1" parent="inner">
+          <mxGeometry x="235" y="225" width="190" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="inner-update" value="更新状态 / 步长" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#F5F5F5;strokeColor=#6c6c6c;strokeWidth=1.5;" vertex="1" parent="inner">
+          <mxGeometry x="465" y="225" width="155" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="in-e1" value="" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;" edge="1" parent="inner" source="assemble" target="solve">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="in-e2" value="" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;" edge="1" parent="inner" source="solve" target="inner-conv">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="in-e3" value="否" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;" edge="1" parent="inner" source="inner-conv" target="inner-update">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="in-e4" value="" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;dashed=1;" edge="1" parent="inner" source="inner-update" target="solve">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="objective" value="计算目标与约束&lt;br&gt;J(x,u), g(x,u)" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#D5E8D4;strokeColor=#6B8E23;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="420" y="580" width="260" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="outer-conv" value="外层收敛？" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#FFE6CC;strokeColor=#E87722;strokeWidth=1.5;rhombus;perimeter=rhombusPerimeter;" vertex="1" parent="1">
+          <mxGeometry x="455" y="685" width="190" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="design-update" value="优化器更新 xᵏ⁺¹" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#DAE8FC;strokeColor=#2B579A;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="730" y="695" width="210" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="output" value="输出最优方案 x*" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#D5E8D4;strokeColor=#6B8E23;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="430" y="815" width="240" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;" edge="1" parent="1" source="start" target="init">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;" edge="1" parent="1" source="init" target="inner">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;" edge="1" parent="1" source="inner" target="objective">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;" edge="1" parent="1" source="objective" target="outer-conv">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="是" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;" edge="1" parent="1" source="outer-conv" target="output">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="否" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;" edge="1" parent="1" source="outer-conv" target="design-update">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" value="" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;dashed=1;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="design-update" target="inner">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,93 @@
+{
+  "renderer": "Chromium with local diagrams.net viewer; SVGs rendered natively",
+  "layout_checks": [
+    {
+      "layout": "double",
+      "panels": 2,
+      "preview_size": [
+        850,
+        281
+      ]
+    },
+    {
+      "layout": "grid-2x2",
+      "panels": 4,
+      "preview_size": [
+        850,
+        569
+      ]
+    },
+    {
+      "layout": "grid-2x3",
+      "panels": 6,
+      "preview_size": [
+        850,
+        459
+      ]
+    },
+    {
+      "layout": "main-grid",
+      "panels": 7,
+      "preview_size": [
+        850,
+        668
+      ]
+    },
+    {
+      "layout": "main-side",
+      "panels": 3,
+      "preview_size": [
+        850,
+        492
+      ]
+    },
+    {
+      "layout": "main-three",
+      "panels": 4,
+      "preview_size": [
+        781,
+        700
+      ]
+    },
+    {
+      "layout": "top-two-bottom",
+      "panels": 3,
+      "preview_size": [
+        850,
+        599
+      ]
+    },
+    {
+      "layout": "triple",
+      "panels": 3,
+      "preview_size": [
+        850,
+        209
+      ]
+    },
+    {
+      "layout": "vertical",
+      "panels": 2,
+      "preview_size": [
+        485,
+        700
+      ]
+    }
+  ],
+  "input_svgs_unchanged": true,
+  "groups": [
+    {
+      "kind": "logic",
+      "actual_previews": 24
+    },
+    {
+      "kind": "research",
+      "actual_previews": 19
+    },
+    {
+      "kind": "layouts",
+      "actual_previews": 9
+    }
+  ],
+  "visual_review": "Contact sheets and representative full-size panels require visual inspection"
+}

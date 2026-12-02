@@ -1,0 +1,52 @@
+<mxfile host="app.diagrams.net" agent="research-figures" version="24.0.0">
+  <diagram name="L3.1 概念关系图" id="diagram-1">
+    <mxGraphModel dx="1400" dy="1000" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="661" pageHeight="430" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="n1" value="信息不对称" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#DDDDDD;strokeColor=#333333;fontSize=9;strokeWidth=1.1;" vertex="1" parent="1">
+          <mxGeometry x="274" y="45" width="112" height="42" as="geometry"/>
+        </mxCell>
+        <mxCell id="n2" value="信号传递" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#DDDDDD;strokeColor=#333333;fontSize=9;strokeWidth=1.1;" vertex="1" parent="1">
+          <mxGeometry x="463" y="119" width="112" height="42" as="geometry"/>
+        </mxCell>
+        <mxCell id="n3" value="合法性" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#DDDDDD;strokeColor=#333333;fontSize=9;strokeWidth=1.1;" vertex="1" parent="1">
+          <mxGeometry x="463" y="267" width="112" height="42" as="geometry"/>
+        </mxCell>
+        <mxCell id="n4" value="融资约束" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#DDDDDD;strokeColor=#333333;fontSize=9;strokeWidth=1.1;" vertex="1" parent="1">
+          <mxGeometry x="274" y="341" width="112" height="42" as="geometry"/>
+        </mxCell>
+        <mxCell id="n5" value="代理成本" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#DDDDDD;strokeColor=#333333;fontSize=9;strokeWidth=1.1;" vertex="1" parent="1">
+          <mxGeometry x="86" y="267" width="112" height="42" as="geometry"/>
+        </mxCell>
+        <mxCell id="n6" value="企业价值" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#DDDDDD;strokeColor=#333333;fontSize=9;strokeWidth=1.1;" vertex="1" parent="1">
+          <mxGeometry x="86" y="119" width="112" height="42" as="geometry"/>
+        </mxCell>
+        <mxCell id="er0" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#4A4A4A;strokeWidth=2.0;" edge="1" source="n1" target="n2" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="er1" style="endArrow=classic;html=1;strokeColor=#4A4A4A;strokeWidth=1.4;" edge="1" source="n2" target="n3" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="er2" style="endArrow=classic;html=1;strokeColor=#4A4A4A;strokeWidth=1.4;" edge="1" source="n3" target="n4" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="er3" style="endArrow=classic;html=1;strokeColor=#4A4A4A;strokeWidth=1.4;" edge="1" source="n4" target="n5" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="er4" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#4A4A4A;strokeWidth=2.0;" edge="1" source="n5" target="n6" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="er5" style="endArrow=classic;html=1;strokeColor=#4A4A4A;strokeWidth=1.4;" edge="1" source="n6" target="n1" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ec1" style="endArrow=classic;html=1;strokeColor=#A8622A;strokeWidth=1.3;dashed=1;" edge="1" source="n1" target="n3" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ec2" style="endArrow=classic;html=1;strokeColor=#A8622A;strokeWidth=1.3;dashed=1;" edge="1" source="n4" target="n6" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

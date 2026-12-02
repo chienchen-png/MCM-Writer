@@ -1,0 +1,64 @@
+<mxfile host="app.diagrams.net" agent="research-figures" version="24.0.0">
+  <diagram name="L1.2 循环流程" id="diagram-1">
+    <mxGraphModel dx="1400" dy="1000" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="661" pageHeight="660" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="n1" value="读取初值" style="whiteSpace=wrap;html=1;rounded=1;arcSize=50;fillColor=#FFFFFF;strokeColor=#666666;fontSize=9;strokeWidth=1.1;" vertex="1" parent="1">
+          <mxGeometry x="260" y="30" width="140" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="c-outer" value="外层迭代" style="whiteSpace=wrap;html=1;rounded=0;fillColor=none;strokeColor=#666666;fontSize=11;strokeWidth=1.1;dashed=1;verticalAlign=top;fontStyle=1;align=left;spacingLeft=8;spacingTop=4;" role="container" vertex="1" parent="1">
+          <mxGeometry x="140" y="120" width="380" height="300" as="geometry"/>
+        </mxCell>
+        <mxCell id="o1" value="更新总体参数" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#DDDDDD;strokeColor=#333333;fontSize=9;strokeWidth=1.1;" vertex="1" parent="c-outer">
+          <mxGeometry x="24" y="40" width="332" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="c-inner" value="内层求解" style="whiteSpace=wrap;html=1;rounded=0;fillColor=none;strokeColor=#666666;fontSize=11;strokeWidth=1.1;dashed=1;verticalAlign=top;fontStyle=1;align=left;spacingLeft=8;spacingTop=4;" role="container" vertex="1" parent="c-outer">
+          <mxGeometry x="40" y="112" width="300" height="130" as="geometry"/>
+        </mxCell>
+        <mxCell id="i1" value="求解当期均衡" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#DDDDDD;strokeColor=#333333;fontSize=9;strokeWidth=1.1;" vertex="1" parent="c-inner">
+          <mxGeometry x="20" y="40" width="260" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="i2" value="修正边界条件" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#DDDDDD;strokeColor=#333333;fontSize=9;strokeWidth=1.1;" vertex="1" parent="c-inner">
+          <mxGeometry x="20" y="82" width="260" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="n2" value="总体是否收敛" style="whiteSpace=wrap;html=1;rhombus;perimeter=rhombusPerimeter;fillColor=#E7E7E7;strokeColor=#333333;fontSize=9;strokeWidth=1.1;" vertex="1" parent="1">
+          <mxGeometry x="256" y="464" width="148" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="n3" value="输出均衡结果" style="whiteSpace=wrap;html=1;shape=parallelogram;perimeter=parallelogramPerimeter;fillColor=#F1F1F1;strokeColor=#333333;fontSize=9;strokeWidth=1.1;" vertex="1" parent="1">
+          <mxGeometry x="260" y="586" width="140" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#6c6c6c;strokeWidth=1.3;exitX=0.50;exitY=1.00;entryX=0.50;entryY=0.00;" edge="1" source="n1" target="o1" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#6c6c6c;strokeWidth=1.3;exitX=0.50;exitY=1.00;entryX=0.50;entryY=0.00;" edge="1" source="o1" target="i1" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#6c6c6c;strokeWidth=1.3;exitX=0.50;exitY=1.00;entryX=0.50;entryY=0.00;" edge="1" source="i1" target="i2" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e4" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#6c6c6c;strokeWidth=1.3;exitX=0.50;exitY=1.00;entryX=0.50;entryY=0.00;" edge="1" source="i2" target="n2" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e5" value="是" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#6c6c6c;strokeWidth=1.3;fontSize=8;labelBackgroundColor=#FFFFFF;exitX=0.50;exitY=1.00;entryX=0.50;entryY=0.00;" role="semantic" edge="1" source="n2" target="n3" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e6" value="否" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#A8622A;strokeWidth=1.3;dashed=1;fontSize=8;labelBackgroundColor=#FFFFFF;exitX=1.00;exitY=0.50;entryX=1.00;entryY=0.50;" role="semantic" edge="1" source="n2" target="o1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="560" y="503"/>
+              <mxPoint x="560" y="177"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" value="否" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#6c6c6c;strokeWidth=1.1;dashed=1;fontSize=8;labelBackgroundColor=#FFFFFF;exitX=1.00;exitY=0.00;entryX=1.00;entryY=0.00;" role="semantic" edge="1" source="i2" target="i1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="360" y="314"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

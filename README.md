@@ -1,455 +1,396 @@
-# 🎓 MCM Writer Agent（CN）
+# MCM Writer · 数学建模论文写作插件
 
-> **可控写作工作台**
-> 为中国大学生数学建模竞赛（CUMCM）打造的 AI 写作智能体，**需求驱动、先方案后执行**
-> 6 大 Skill · MinerU PDF 识别 · draw.io 流程图 · matplotlib 3D 绘图 · CNKI 知网集成 · LaTeX 自动排版 · 去 AI 味防护
+> 从建模思路到论文成稿，让团队积累的写作方法、科研图件和交接规范在 Codex 中继续复用。
+>
+> **5 大 Skill · 40 份 Draw.io 母版 · 35 类数据图入口 · 9 套组图版式 · 建模审计 · LaTeX 编译**
+
+![MCM Writer 数学建模与论文写作插件封面](plugins/mcm-writer/assets/branding/cover.png)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-2.0-blue" alt="Version 2.0">
-  <img src="https://img.shields.io/badge/platform-VS%20Code-purple" alt="VS Code">
-  <img src="https://img.shields.io/badge/Python-3.8+-green" alt="Python 3.8+">
-  <img src="https://img.shields.io/badge/LaTeX-XeLaTeX-orange" alt="XeLaTeX">
+  <img src="https://img.shields.io/badge/version-0.1.0-155A5A" alt="Version 0.1.0">
+  <img src="https://img.shields.io/badge/platform-Codex-222222" alt="Codex">
+  <img src="https://img.shields.io/badge/Python-3.9%2B-3776AB" alt="Python 3.9+">
+  <img src="https://img.shields.io/badge/LaTeX-XeLaTeX-BB573E" alt="XeLaTeX">
 </p>
 
----
+[项目定位](#项目定位) · [五大 Skill 架构](#五大-skill-架构) · [图库索引与示例](#图库索引与示例) · [预置资源](#预置资源) · [快速开始](#快速开始)
 
-## Agent定位
+## 项目定位
 
-**MCM Writer Agent (CN)** 是一套完全基于 VS Code + Markdown 的工程化数模写作辅助系统。
+**MCM Writer 是面向数学建模团队的论文协作插件。** 建模手提供模型和符号，编程手提供程序与结果，写作手借助 Codex 将这些材料组织成有推导、有证据、有图表的论文，并持续完成审阅、修订、排版和交付。
 
-- **总控 Agent 驱动**：由一个总控智能体统一协调 6 个**VS Code 原生 Skill**（`.github/skills/`），支持斜杠命令 `/` 快速调用，用户只需一句口语化指令即可触发对应能力
-- **可控确认制**：所有执行性工作**先输出方案、经用户确认后才执行**（画图先给设计方案 → 确认 → 才绘制），杜绝自动化流水线，用户可多次修改、反复琢磨
-- **工作前置内置**：模板/颜色库/样式基座/图型推荐器已**内置**（`mcmplot` 包 + `templates/` + `chart-types.md` + `color-schemes.md`），遇到需求直接调用内置资产高质量完成，无需重复交代格式细节
-- **中文原生**：所有文件夹、Skill 名、指令均为中文，零学习成本
-- **端到端输出**：从文献检索 → 大纲规划 → 分章节写作 → 图表设计+绘制 → 评委模拟 → LaTeX 排版 → 最终 PDF，全链路覆盖
+这套工作方法积累自团队参加美赛、国赛、校赛及多轮训练赛的实践，经过实际使用、赛后复盘和队内复用。本次将原 VS Code/Copilot 工程中逐步打磨的技能、模板、图件与操作规范迁移为 Codex 插件，让这些经验可以随安装包调用，在新的比赛目录继续使用。当前预置写作流程重点面向国赛 A/B 题，并保留 C 题写作参考。
 
----
+多轮实战中，团队反复处理过公式与代码不一致、章节修订超出范围、图表分析重复、空间图透视失真、SVG 标注裁剪、组图排版和附录编号等问题。这些经验已经落实到本版的任务规则、辅助脚本、可编辑资源和回归案例中。
 
-## 功能总览
+### 核心特点
 
-| 能力           | 说明                                                                                                                    |
-| -------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| 原生Skill架构  | 6 个 VS Code 原生 Skill（`.github/skills/`），支持 `/` 斜杠命令 + 自动激活 + 渐进加载                               |
-| 文献检索       | CNKI 知网摘要检索 + GB/T 7714 引用格式自动生成                                                                          |
-| 范文识别       | MinerU 本地高精度识别往届数模优秀论文 PDF→MD（公式/表格/图片）                                                         |
-| 大纲规划       | 结合范文模板 + 建模思路，自动生成论文骨架（含图表需求数量管控）                                                         |
-| 分章写作       | 严格依据建模数据，LaTeX 公式 + 学术风格 + 去 AI 味防护                                                                  |
-| 图表设计与绘制 | 设计+绘制双模式：matplotlib 数据图（含 3D）+ draw.io 流程图；**先出方案用户确认后才绘制**（可控确认制）           |
-| 图型推荐器     | `chart-types.md` 根据数据特征+论证意图自动推荐合适图型（模型判断+规则兜底）                                           |
-| 全局配色库     | `color-schemes.md` 全文统一主色板 + 章节色板映射 + 同一实体固定同色                                                   |
-| 官方模板库     | `templates/` 8 个现成科研图模板（均值+CI/Spaghetti/剂量响应/学习曲线/Event-study/分面/多Y轴/顶刊style）               |
-| 统一样式基座   | `mcmplot` 可安装包（统一字体/中文字体回退/配色/DPI），脚本 `from mcmplot.style import fig_style` 即用               |
-| 论文评审       | 双模式：格式质检 + 国赛评委模拟打分                                                                                     |
-| LaTeX 排版     | 模板填充 → 格式合规检查 → XeLaTeX 编译 → 自动修复                                                                    |
-| 去 AI 味防护   | 写作规范（禁用词表+标点约束+句式多样性+数值推理）+ 评审检测（7项自动扫描+人工抽查）；范文驱动的语言指纹复现，不制造语病 |
+| 特点 | 落在什么地方 |
+|---|---|
+| **题目、模型、程序、论文相互对照** | 写作和审计前读取本问材料，核对目标、方程、符号、结果与结论，给出问题所在的具体文件位置 |
+| **任务按需进入，团队分工衔接** | 可从审计第三问、润色摘要、修改单图等任意任务开始，向建模手和编程手交付明确的补算与绘图需求 |
+| **已有论文可以精确修订** | 保留当前正稿，对指定段落和字段修改，核对范围外文字、公式、数字、引用及队员手动标点 |
+| **图件有源文件、有成图、有数据接口** | 40 份 Draw.io 母版、35 类参数化数据图、九套组图版式、本队及科研论文案例随包提供，保留原配方与变体 |
+| **写作规则来自章节实践** | 首次建模给出必要推导，后续引用已有公式，表格交代数值，图片解释趋势、分布和机制 |
+| **插件与比赛资料分开管理** | 安装资源从插件包读取，赛题资料留在用户工作目录；已有范文、图库和 LaTeX 工程可挂接复用 |
 
----
+## 五大 Skill 架构
 
-## 6 大 Skill 详解
+五个 Skill 按任务调用，共用写作规则、资源库和工程脚本。用户可以直接用自然语言描述目标。
 
-### lit-review — 文献阅读与整理
+| 模块 | Skill | 主要工作 | 典型交付 |
+|---|---|---|---|
+| **环境检查与项目部署** | [`mcm-project`](plugins/mcm-writer/skills/mcm-project/SKILL.md) | 检查环境与服务，部署或接管比赛目录，按清单迁移资料，续接项目与定位正稿 | 环境报告、中文比赛目录、资料迁移记录与正稿路径 |
+| **模型与结果审计** | [`mcm-model-review`](plugins/mcm-writer/skills/mcm-model-review/SKILL.md) | 对照题目、模型、代码和结果，检查物理边界、目标约束、终止判据、检验与灵敏度需求 | 有出处的审计意见、计算与验证需求清单 |
+| **论文写作与精修** | [`mcm-paper`](plugins/mcm-writer/skills/mcm-paper/SKILL.md) | 大纲与分章写作，摘要、假设及总结，范文学习，字段级修订，图表互补分析 | 指定章节正稿、精确修订与待补项 |
+| **科研图件与组图** | [`mcm-figures`](plugins/mcm-writer/skills/mcm-figures/SKILL.md) | 图型选用、绘图需求、母版复用、SVG 编辑、Draw.io 组图和视觉检查 | 绘图需求单、独立图件、可编辑组图 |
+| **排版与最终交付** | [`mcm-delivery`](plugins/mcm-writer/skills/mcm-delivery/SKILL.md) | LaTeX 转写、编译诊断、图表引用与文献核查、附录编号、提交材料索引 | LaTeX 正稿、PDF、诊断与提交清单 |
 
-| 项目               | 说明                                                                                                                                                                                               |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **原生名称** | `lit-review`（`/` 斜杠命令 + 自动激活）                                                                                                                                                        |
-| **触发词**   | "学习范文"、"提取风格"、"识别PDF"、"PDF转MD"                                                                                                                                                       |
-| **输入**     | 范文存档（A/B/C 题 Markdown）或 PDF 论文                                                                                                                                                           |
-| **输出**     | 范文模板更新 + 索引清单 / PDF→Markdown 识别结果                                                                                                                                                   |
-| **核心能力** | ① 提取论文题目、摘要关键词、架构逻辑、高频动词、图表风格、专业句式 ② MinerU PDF 高精度识别（公式→LaTeX、表格→HTML、图片分析）；渐进加载：SKILL.md (~80行) + references/mineru-guide.md（按需） |
+### mcm-project 的两项任务
 
-### outline-planner — 论文大纲规划
+| 任务 | 具体内容 | 执行入口 |
+|---|---|---|
+| **检查环境** | Python、pip、Git、Codex、绘图库、中文字体、XeLaTeX 与宏包、Draw.io、插件和 MCP；可选实际编译与选定 MCP 握手 | workspace.py doctor |
+| **部署项目与迁移资料** | 创建或接管比赛目录，部署论文模板，挂接资源，预览并复制资料，登记当前正稿 | workspace.py init / adopt / import / library / bind |
 
-| 项目               | 说明                                                                                                                                                                                     |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **原生名称** | `outline-planner`（`/` 斜杠命令 + 自动激活）                                                                                                                                         |
-| **触发词**   | "生成大纲"、"规划结构"                                                                                                                                                                   |
-| **输入**     | 建模思路文档 + 范文模板                                                                                                                                                                  |
-| **输出**     | `论文大纲_草稿.md`（含图表文字设计方案）                                                                                                                                               |
-| **核心能力** | 自动规划章节编号、子标题、预计篇幅，每张图表均附带完整文字设计方案（名称/类型/维度/内容/绘制工具）＋**图表数量管控**（篇幅反推建议上限，避免图表过多）；单文件 Skill，无需渐进加载 |
+首次使用先只读检查，再询问是否补齐工具，以及直接在当前项目工作、原地登记管理还是新建规范目录。用户确认后才执行所选项，未答复就保持现状。迁移资料另行确认来源与目标。具体命令与交互见[项目部署与环境](plugins/mcm-writer/references/项目部署与环境.md)。
 
-### paper-writer — 论文写作
+### 四层工程支撑
 
-| 项目               | 说明                                                                                                                                                                                                                                                                                                                                                                     |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **原生名称** | `paper-writer`（`/` 斜杠命令 + 自动激活）                                                                                                                                                                                                                                                                                                                            |
-| **触发词**   | "写第X问"、"撰写XX部分"                                                                                                                                                                                                                                                                                                                                                  |
-| **输入**     | 建模文档 + 编程计算结果 + 范文模板                                                                                                                                                                                                                                                                                                                                       |
-| **输出**     | `分章节/` 下的 Markdown 草稿                                                                                                                                                                                                                                                                                                                                           |
-| **核心能力** | 数据严格来自编程结果（不编造），公式 LaTeX 语法，变量符号与建模一致；已有图表直插 MD，缺失图表用【图表占位】标注；内置去 AI 味写作规范（6 条子规则），全程控制 AI 检测率；**范文模板内嵌学校素材**（题目/摘要/关键词/评价通用门面 + 各题国奖摘要样板，AI 直接仿写）；渐进加载：SKILL.md (~220行) + references/（ai-defense + citation-rules + writing-guide 按需） |
-
-### chart-designer — 图表设计与绘制
-
-| 项目                     | 说明                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **原生名称**       | `chart-designer`（`/` 斜杠命令 + 自动激活）                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| **触发词（设计）** | "配什么图"、"设计图表"                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| **触发词（绘制）** | "画图"、"画3D图"、"画流程图"、"出图"                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| **输入**           | 建模文档 + 运行结果 + 配色模板 + 图表设计方案                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| **输出**           | 设计模式→`图X-Y_设计方案.md`；绘制模式→数据图 `.png` / 流程图 `.drawio`                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| **核心能力**       | 双模式：① 设计模式输出文字方案（名称/类型/维度/配色/数据来源/设计说明）② 绘制模式——数据图用 Python matplotlib（含 3D projection='3d'，中文标注，紧凑布局，DPI≥300），逻辑流程图用 draw.io（生成 .drawio 文件，VS Code 双击编辑）；**可控确认制**——方案先请用户确认，通过后才绘制；**图型推荐器**（`chart-types.md`）自动推荐合适图型；**统一样式**（`mcmplot` 包 `fig_style()`）；渐进加载：SKILL.md (~150行) + references/（matplotlib-guide + drawio-guide + chart-types + color-schemes + templates/ 按需） |
-
-### paper-reviewer — 论文评审
-
-| 项目               | 说明                                                                                                                                                                                               |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **原生名称** | `paper-reviewer`（`/` 斜杠命令 + 自动激活）                                                                                                                                                    |
-| **触发词**   | "检查初稿"、"模拟评委打分"                                                                                                                                                                         |
-| **输入**     | 论文草稿 + 国赛评分细则 + 历史评审意见                                                                                                                                                             |
-| **输出**     | 格式质检报告 + 评委模拟评分                                                                                                                                                                        |
-| **核心能力** | 三模式：格式质检（公式/图表编号连续性）+ AI 味专项检测（7 项自动扫描+人工抽查）+ 评委模式（预估国赛名次 + 改进方向）；渐进加载：SKILL.md (~120行) + references/（checklist + scoring-rubric 按需） |
-
-### latex-builder — LaTeX 模板填充与排版
-
-| 项目               | 说明                                                                                                                                                                                          |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **原生名称** | `latex-builder`（`/` 斜杠命令 + 自动激活）                                                                                                                                                |
-| **触发词**   | "填充LaTeX"、"生成PDF"、"修复LaTeX语法"                                                                                                                                                       |
-| **输入**     | LaTeX 模板（.cls）+ 论文草稿章节 + 格式要求                                                                                                                                                   |
-| **输出**     | 编译后的 PDF + 格式检查报告                                                                                                                                                                   |
-| **核心能力** | 三模式：A-填充（MD→LaTeX 转换 + 编译 + 自动修复） / B-检查（格式合规审查） / C-修复（.log 诊断 11 种常见错误）；渐进加载：SKILL.md (~160行) + references/（md2latex + error-diagnosis 按需） |
-
-**工作流程**：
-
-```
-论文草稿 → 读取 LaTeX 模板 → 格式合规检查（16项）
-→ MD→LaTeX 章节映射转换 → XeLaTeX 编译
-→ 编译失败？→ 自动读取 .log → 诊断修复（最多3轮）→ 重新编译
-→ 输出 PDF
+```text
+任务层   skills/       五大 Skill，按本轮交付目标调用
+规则层   references/   写作规范、图形选型、审计与团队交接约定
+资源层   assets/       母版、论文实图、组图版式、风格模板、LaTeX 源文件
+执行层   scripts/      项目初始化、资源定位、SVG 检查、组图、修订比对、编译
 ```
 
----
+比赛侧的 `.mcm/project.json` 保存题号、正稿与资源定位信息。公式与数值从团队的原始材料读取。队伍修改过的本场资源优先于插件预置资源，新的比赛可以继续复用团队自己的写作与绘图习惯。
 
-## 环境配置
+## 图库索引与示例
 
-> **Agent 自动配置**：启动后 Agent 会自动检测缺失的组件，并通过 `winget` / `pip` 命令行一键安装，无需手动下载。你只需说"配置环境"即可。
+**图库分为两类。流程图表达模型、关系与步骤，数据分析图表达数值、分布与规律。** 组图版式是图件共用的排版工具。每类先列已纳入的图型，再展示对应示例。
 
-### 自动配置项
+### 一、流程图与模型示意图
 
-| 组件                           | Agent 自动安装命令                                         |
-| ------------------------------ | ---------------------------------------------------------- |
-| Python 包（matplotlib/Pillow） | `pip install ...`                                        |
-| mcmplot（绘图样式包）          | `cd MCM_Agent_CN && python -m pip install -e .`（项目自有包，`from mcmplot.style import fig_style` 即用） |
-| draw.io VS Code 扩展           | `code --install-extension hediet.vscode-drawio`          |
-| TeX Live（XeLaTeX）            | `winget install TeXLive.TeXLive --silent`                |
-| MinerU（PDF→MD）              | `git clone` + `pip install -e .`（Agent 自动引导配置） |
+包含 **16 份通用 Draw.io 母版**，以及 **10 类逻辑骨架的 12 份彩色、12 份灰度母版**，共 40 份母版文件。另保留本队与科研论文的实际成图。
 
-### 需手动安装
+| 分类 | 已纳入的图型 | 索引与源件 |
+|---|---|---|
+| 算法与回环 | 算法步骤、循环与判断、嵌套求解与优化 | L1.1、L1.2，见[逻辑索引](plugins/mcm-writer/assets/logic/gallery.md)；[嵌套求解](plugins/mcm-writer/assets/figures/nested-optimization-flow.drawio) |
+| 架构与技术路线 | 分层、模块、中心辐射、技术路线、模块扩展与递进 | L2.1、L2.2、L2.3，见[逻辑索引](plugins/mcm-writer/assets/logic/gallery.md)；[递进架构](plugins/mcm-writer/assets/figures/modular-expansion-architecture.drawio) |
+| 关系与分类 | 概念关系、逻辑树、二乘二与三乘三矩阵分类 | L3.1、L4.1、L4.2，见[逻辑索引](plugins/mcm-writer/assets/logic/gallery.md) |
+| 协作与时序 | 泳道、时间线对照、多主体任务时序 | L5.1、L5.2，见[逻辑索引](plugins/mcm-writer/assets/logic/gallery.md)；[多主体时序](plugins/mcm-writer/assets/figures/multi-agent-schedule-swimlane.drawio) |
+| 决策与状态转移 | 序贯抽样接收决策、生产装配与拆解回流、动态规划状态网络 | [抽样决策](plugins/mcm-writer/assets/figures/sequential-sampling-decision.drawio)、[装配回流](plugins/mcm-writer/assets/figures/assembly-disassembly-recycle.drawio)、[状态转移](plugins/mcm-writer/assets/figures/dynamic-programming-state-network.drawio) |
+| 物理域与边界 | PDE 计算域、轴对称径向分层、变半径域与材料域映射 | [计算域](plugins/mcm-writer/assets/figures/pde-domain-boundaries.drawio)、[径向分层](plugins/mcm-writer/assets/figures/radial-domain-rings.drawio)、[移动边界](plugins/mcm-writer/assets/figures/moving-boundary-mapping.drawio) |
+| 力学与空间几何 | 受力与力矩、投影与角度、分层介质光路、覆盖带与扫描截面 | [受力](plugins/mcm-writer/assets/figures/free-body-and-moment.drawio)、[投影](plugins/mcm-writer/assets/figures/geometric-projection-angles.drawio)、[光路](plugins/mcm-writer/assets/figures/layered-optical-path.drawio)、[覆盖带](plugins/mcm-writer/assets/figures/survey-coverage-section.drawio) |
+| 不确定性与检验 | 不确定性传播、模型验证闭环 | [验证闭环](plugins/mcm-writer/assets/figures/uncertainty-validation-loop.drawio) |
+| 空间构图参考 | 锥体与截面、三维轨迹与作用域，两份历史空间草图 | [锥体截面](plugins/mcm-writer/assets/figures/spatial-cone-section.drawio)、[轨迹作用域](plugins/mcm-writer/assets/figures/spatial-trajectory-effective-zone.drawio)；精确几何主体使用[参数化源码](plugins/mcm-writer/assets/geometry/cylinder-section.tex) |
 
-| 组件              | 用途     | 说明       |
-| ----------------- | -------- | ---------- |
-| **VS Code** | 主编辑器 | 一次性安装 |
+**示例一　问题递进与技术路线**
 
-### LaTeX 中文字体（CUMCM 官方模板要求）
+<table>
+  <tr>
+    <td width="50%" valign="top"><strong>四问模型递进 · 本队论文案例</strong><br><img src="plugins/mcm-writer/assets/previews/fig1-1.png" alt="四问模型扩展与递进关系" width="100%"><br>以分支与承接关系组织基础模型、物性耦合和收缩修正。</td>
+    <td width="50%" valign="top"><strong>L2.3 技术路线图 · 逻辑母版</strong><br><img src="plugins/mcm-writer/assets/logic/previews/color/L2.3_技术路线图.png" alt="L2.3 技术路线母版" width="100%"><br>分阶段组织问题、方法与结果，保留反馈关系。</td>
+  </tr>
+</table>
 
-- **SimSun**（宋体）- 正文
-- **SimHei**（黑体）- 标题
-- **SimKai**（楷体）- 摘要
+**示例二　物理模型与坐标映射**
 
-Windows 系统自带以上字体，无需额外安装。
+<table>
+  <tr>
+    <td width="50%" valign="top"><strong>轴对称径向模型 · 本队论文案例</strong><br><img src="plugins/mcm-writer/assets/previews/fig4-1.png" alt="圆柱物理域与径向截面" width="100%"><br>圆柱主体、截面放大与径向边界组合表达。</td>
+    <td width="50%" valign="top"><strong>变半径域与材料域 · 本队论文案例</strong><br><img src="plugins/mcm-writer/assets/previews/fig7-1.png" alt="圆柱径向收缩与固定材料域映射" width="100%"><br>外部收缩、横截面和固定坐标相互对应。</td>
+  </tr>
+</table>
 
----
+[通用母版逐件预览](plugins/mcm-writer/assets/gallery.md) · [逻辑图彩色与灰度版本](plugins/mcm-writer/assets/logic/gallery.md) · [结构选型与替换要素](plugins/mcm-writer/references/图形选型.md)
+
+### 二、数据分析图
+
+当前有 **35 类可接入本场数据的生成入口**，下表列出全部入口。原科研库的 28 份 Python 配方、32 份 SVG 和 32 张预览独立保留，包含部分图型的不同变体。另有 30 条待扩展思路，可在[完整索引](plugins/mcm-writer/assets/plots/gallery.md)查看。
+
+| 分类 | 已纳入的图型与 ID | 主要输入与用途 |
+|---|---|---|
+| 分布与联合关系 | D1.6 雨云图，D2.4 二维密度与六边形计数 | 一个数值量及分组，或两个连续量，展示分布与集中区域 |
+| 相关结构 | D3.1 相关矩阵连线，D3.4 相关矩阵，D3.5 相关棒棒糖 | 相关矩阵或相关汇总，外部关联连线由已有结果提供 |
+| 效应与区间 | D4.1 森林图，D4.3 火山图 | 点估计及区间，或效应量及 p 值，比较效应与筛查结果 |
+| 时序与事件响应 | D5.4 处理时点趋势，N1 时序响应与区间带 | 时间、响应、分组与可选区间，事件图另需明确事件时点 |
+| 模型归因与特征依赖 | D6.1 SHAP 蜜蜂，D6.2 特征重要性，D6.3 SHAP 热图，D6.11 特征依赖，D6.13 叠加摘要，D8.7 主图加网格，D8.8 归因三联图 | 已计算的贡献值、重要性或特征矩阵，联系全局排序与局部响应 |
+| 主效应与交互 | D6.4 主效应与交互分解，D6.5 交互强度矩阵，D6.6 交互网络 | 已计算的分解结果或交互矩阵，展示组成与关联结构 |
+| 预测与诊断 | D6.7 性能诊断面板，D6.14 真值预测对照，D6.15 拟合散点 | 真实值、预测值及可选分组，展示拟合、残差与组间误差 |
+| 构成与占比 | D6.12 径向占比，D6.16 环形占比 | 有整体含义的非负量，展示组成比例 |
+| 时空场与数值建模 | N2 时空热图与等值线，N3 多时刻剖面，N4 网格收敛，N5 参数扰动，N6 灵敏度，N7 算法性能，N8 多目标权衡与已知 Pareto 前沿 | 时空矩阵、剖面、误差、扰动或目标值，按计算结果表达模型规律 |
+| 地理与空间分布 | D8.12 双区域图配散点，D9.1 面量图，D9.2 地理格网，D9.3 空间散点 | 授权边界与区域值、已确定的格网位置或经纬度 |
+
+每个 ID 都能在[数据图库](plugins/mcm-writer/assets/plots/gallery.md)找到生成预览、输入要求、示例配置及原配方。Skill 按**论证目标、变量类型与数量、分组结构、统计口径**检索，确定候选后再核对字段。正式入口读取 CSV、JSON 或 NPZ，演示配置使用 mode=demo。
+
+**示例一　分布、效应、拟合与归因**
+
+以下四图由本版参数化入口生成，均为带水印的合成演示。
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><strong>D1.6 雨云图</strong><br><img src="plugins/mcm-writer/assets/plots/generated/D1.6.png" alt="D1.6 参数化雨云图合成演示" width="100%"><br>原始观测、箱线与半幅密度组合。</td>
+    <td width="50%" valign="top"><strong>D4.3 火山图</strong><br><img src="plugins/mcm-writer/assets/plots/generated/D4.3.png" alt="D4.3 参数化火山图合成演示" width="100%"><br>效应量、显著性与预设阈值对应。</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><strong>D6.15 拟合散点</strong><br><img src="plugins/mcm-writer/assets/plots/generated/D6.15.png" alt="D6.15 参数化拟合散点图合成演示" width="100%"><br>真实值与预测值对照，结合误差与拟合指标。</td>
+    <td width="50%" valign="top"><strong>D8.7 归因总览与依赖图</strong><br><img src="plugins/mcm-writer/assets/plots/generated/D8.7.png" alt="D8.7 参数化归因主图加网格合成演示" width="100%"><br>全局贡献与多个局部特征响应同页呈现。</td>
+  </tr>
+</table>
+
+**示例二　数学建模中的论文组图**
+
+以下为本队论文案例，展示独立数据图如何组合为一张论文图。
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><strong>时空场与局部过程</strong><br><img src="plugins/mcm-writer/assets/previews/fig6-2.png" alt="水分时空场、剖面与达标过程组图" width="100%"><br>主图展示整体分布，副图联系剖面与达标进程。</td>
+    <td width="50%" valign="top"><strong>参数响应与灵敏度</strong><br><img src="plugins/mcm-writer/assets/previews/fig8-2.png" alt="参数扰动响应与灵敏度排序组图" width="100%"><br>曲线表达影响方向，排序比较相对强弱。</td>
+  </tr>
+</table>
+
+[数据图完整索引与变体](plugins/mcm-writer/assets/plots/gallery.md) · [变量与图型适配](plugins/mcm-writer/references/数据图选型.md) · [真实输入要求](plugins/mcm-writer/assets/plots/schemas/input-contract.md) · [科研论文案例](plugins/mcm-writer/assets/research-examples/index.md)
+
+**组图怎样组织**
+
+九套版式包括双栏、三栏、左主右双辅、二乘二、二上一下、左主右三辅、上下、二乘三和主图加六格。共享坐标或色阶用 Python 原生组合，独立 SVG 用 Draw.io 组装，短标题单独编辑。按主图比例选择槽位，纵向归因与横向物理场分别匹配合适布局。
+
+<details>
+<summary><b>查看九套版式的插图效果</b></summary>
+
+![九套组图版式实际插图预览](plugins/mcm-writer/assets/layouts/overview.png)
+
+</details>
+
+[九套可编辑画布](plugins/mcm-writer/assets/layouts/index.md) · [原生组合与 SVG 组装规则](plugins/mcm-writer/references/科研组图.md)
+
+## 预置资源
+
+| 资源 | 包内内容 | 复用方式 |
+|---|---|---|
+| [科研绘图样式](plugins/mcm-writer/assets/mcmplot) | `mcmplot` 的字体、配色、样式与辅助函数 | 在本场绘图脚本中复用，再按论文版心与物理量调整 |
+| [参数化几何](plugins/mcm-writer/assets/geometry) | TikZ 圆柱与截面源码 | 在统一坐标投影下调整参数，生成几何主体 |
+| [写作风格模板](plugins/mcm-writer/assets/writing) | A/B/C 简明参考、三份原版详细模板，标题、摘要、总结讨论、公式编号及原创写作片段 | 按题型和目标章节加载，沿用论述方法，再依据本场模型和结果写作 |
+| [中文 LaTeX 模板](plugins/mcm-writer/assets/latex) | 唯一 `main.tex` 入口与分章文件，公式编号、中文附录编号 | 确认新建并采用预置模板后部署，按本场需要填写正文和格式 |
+| [范文索引](plugins/mcm-writer/assets/writing/范文索引.md) | 原知识库 A/B/C 各 3 篇的阅读索引与学习重点 | 挂接本地范文库，按章节学习开头、推导、结果分析和总结的写法 |
+
+**预置资源都可以保留、编辑或替换。** 对 Codex 说“将 A 题写作模板复制到本场，按我们队的风格修改”，它会将副本放入 `数学建模/项目资源/writing/`。后续优先使用该副本。整套团队图库、范文库和现有 LaTeX 工程也可以登记现有路径。
+
+### 原工程资源怎样保留
+
+本地交付目录的 `local-resources/` 集中保存原知识库、9 篇范文全文、原定制类、旧技能资料与 `doc` 教程。公开插件包提供上表资源及范文索引。`local-resources/` 作为本地迁移资料由 Git 忽略，队伍可自行挂接或导入自己的资料库。逐项来源与保留范围见[迁移清单](docs/迁移资产清单.md)。
+
+科研来源的地理边界数据、案例绘图输入与调试探针在本地迁移资料中保留。地图入口使用用户授权的 GeoJSON，随包演示只使用合成地块。新迁移的 166 个来源文件逐件登记，158 个进入插件，8 个进入本地归档，哈希见[科研资源清单](docs/research-resource-inventory.json)。
+
+## 一场比赛怎样协作
+
+| 阶段 | 团队提供 | 插件参与的工作 |
+|---|---|---|
+| 读题与规划 | 原文、附件、格式要求 | 梳理各问目标与递进关系，规划章节、图表和材料分工 |
+| 建模与求解 | 方程、假设、代码、结果 | 对照四类材料审计，整理待确认项与补算需求 |
+| 分章写作 | 已确认的建模稿与结果 | 沿用符号和数据，组织推导、求解与结果分析，缺图处用图注占位 |
+| 绘图与回填 | 编程手回传的 SVG 和数据 | 检查轴、单位、裁剪与数学标注，合并组图，更新正文中的引用和分析 |
+| 检验与讨论 | 收敛、对照、扰动等补充计算 | 形成检验与灵敏度章节，区分验证证据、结果规律和模型适用范围 |
+| 精修与提交 | 队员审阅意见与当前正稿 | 按范围修改，核对公式图表引用，编译 PDF，整理附录与支撑材料 |
+
+你可以只要求设计方案，也可以直接指定执行范围。常见任务包括先出绘图需求、仅插入 SVG、只改两个字段、只更新当前 LaTeX 正稿。收到新结果或新图件后，继续处理对应位置。
 
 ## 快速开始
 
-### 1. 克隆项目
+### 1. 把这段话发给 Codex，检查并引导部署
 
-```bash
-git clone <your-repo-url>
-cd "MCM agent"
+在你准备存放比赛资料的文件夹打开具备联网与终端执行能力的 Codex，将下面的提示词交给它。
+
+```text
+请从 https://github.com/chienchen-png/MCM-Writer 安装 MCM Writer Codex 插件，我准备用它开展 A 题数学建模。
+
+请先确认本机 Codex CLI 与 Python，读取仓库的新版插件说明。缺少前置工具时先问我是否安装及安装位置。具备条件后通过插件源机制添加该 GitHub 仓库，安装 mcm-writer@mcm-tools，并核对五个 Skill 与随包模板。
+
+安装后请告诉我实际安装状态。若需要新会话加载插件，先给出启动指令。插件可用后调用 mcm-project，只读检查 Python、绘图库、中文字体、LaTeX、Draw.io、插件和 MCP，区分必需缺项与可选项。
+
+检查后先问我是否安装缺少的工具，以及使用现有环境还是项目虚拟环境。再问我选择直接在当前项目工作并保持结构、不建管理状态，原地登记管理，还是在指定位置新建规范目录。列明完整目标路径，等待我答复后再执行。我选择新建并使用预置模板后，再部署唯一的 LaTeX 主文件。需要挂接或复制已有资料时，另行确认来源、目标和范围。试编译、连接 MCP 和保存环境报告也按我的选择执行，未确认的事项先不做。
 ```
 
-### 2. 在 VS Code 中打开，让 Agent 自动配置环境
+GitHub 插件源采用下方命令安装。离线开发时也可将源地址替换为本地仓库的绝对路径。
 
-用 VS Code 打开项目根目录，总控 Agent 自动加载并执行环境自检，缺失组件会通过命令行自动安装。
+<details>
+<summary><b>手动安装命令与本地候选版安装</b></summary>
 
-### 3. 放入你自己的资料（手动）
+GitHub 新版发布后，可以直接添加插件源并安装，无需先将整套比赛工程下载到工作目录。
 
-Agent 提供写作辅助，但以下内容需要你**自行放入对应文件夹**：
-
-| 你需要放的          | 放到哪里                                                                | 说明                           |
-| ------------------- | ----------------------------------------------------------------------- | ------------------------------ |
-| 范文 PDF            | 对 Agent 说"识别PDF" → 自动输出到`知识库/文献库/范文存档/{A,B,C}题/` | 供 lit-review 学习风格         |
-| 赛题原文            | `赛题01/赛题原文/问题陈述.md`                                         | 供 paper-writer 每次写作前读取 |
-| 格式规范            | `赛题01/赛题原文/赛题规范要求.md`                                                                 | 供 latex-builder 格式合规检查  |
-| 建模思路 & 计算结果 | `赛题01/建模思路/`、`编程计算结果/`                                 | Agent 只读，绝不篡改           |
-
-### 4. 说一句话开始
-
-在 VS Code Copilot Chat 中输入以下任意指令即可启动（所有 Skill 均支持 `/` 斜杠命令 + 中文触发词双模式）：
-
-| 你想做什么               | 斜杠命令             | 或直接说                             |
-| ------------------------ | -------------------- | ------------------------------------ |
-| 学习优秀范文             | `/lit-review`      | "学习范文风格"                       |
-| PDF 论文转 Markdown      | `/lit-review`      | "识别PDF"、"PDF转MD"                 |
-| 规划论文结构             | `/outline-planner` | "生成大纲"                           |
-| 写正文                   | `/paper-writer`    | "写第一问的模型建立"                 |
-| 设计图表                 | `/chart-designer`  | "设计图表"、"配什么图"               |
-| 画图                     | `/chart-designer`  | "画图"、"画3D图"、"画流程图"、"出图" |
-| 一键成稿                 | —                   | "写全文"                             |
-| 检查论文（含 AI 味检测） | `/paper-reviewer`  | "检查初稿"                           |
-| 生成 PDF                 | `/latex-builder`   | "生成PDF"                            |
-| 修复 LaTeX 报错          | `/latex-builder`   | "修复LaTeX语法"                      |
-
----
-
-## PDF 转 Markdown 指南
-
-### 为什么用 Markdown？
-
-本项目全部使用 `.md` 格式而非 PDF，原因有二：
-
-1. **节省 Token** — MD 纯文本比 PDF 页面描述小几十倍，大幅降低 AI 调用成本
-2. **提升准确度** — 纯文本无 OCR 噪音，Agent 直接阅读结构化内容，不会误读
-
-### 推荐方案：MinerU（已集成到 Agent）⭐
-
-[MinerU](https://github.com/opendatalab/MinerU) 是 OpenDataLab 开源的高精度 PDF 提取工具。Agent 已完整集成，只需一句指令即可完成识别。
-
-**Agent 自动完成的工作**：
-
-1. 检测 GPU → 自动选择 `pipeline`（CPU）或 `hybrid-engine`（GPU 高精度）
-2. 执行识别（公式→LaTeX、表格→HTML、图片分析）
-3. 整理输出：仅保留 Markdown 到 `知识库/文献库/范文存档/{A,B,C}题/`
-4. 清理临时中间文件
-
-**一句话触发**：
-
-```
- "帮我识别这篇 PDF"
-"PDF转MD"
-"识别论文PDF"
+```sh
+codex plugin marketplace add chienchen-png/MCM-Writer
+codex plugin add mcm-writer@mcm-tools
+codex plugin list --json
 ```
 
-**首次使用需部署 MinerU**（Agent 会引导完成，`F:\MinerU` 仅为示例部署路径，可自定义到任意盘符/目录）：
+本地候选版请在本 README 所在的 `mcm-writer-codex/` 目录执行。
 
-```bash
-git clone https://github.com/opendatalab/MinerU.git F:\MinerU   # 可改自定义位置
-cd F:\MinerU
-python -m venv venv
-.\venv\Scripts\activate
-pip install -e .
-mineru --download-models
+```sh
+codex plugin marketplace add .
+codex plugin add mcm-writer@mcm-tools
+codex plugin list --json
 ```
 
-> 💡 部署完成后，`mineru` 命令即进入 venv 的 Scripts 目录。调用时**激活 venv 后直接用 `mineru` 命令**即可，无需固定绝对路径。
+安装后打开新的 Codex 会话。自建 GitHub 插件源的用法见 [OpenAI 官方打包说明](https://developers.openai.com/plugins/build/plugins)，CLI 命令见[官方命令说明](https://learn.chatgpt.com/docs/developer-commands)。官方目录收录作为后续发布渠道，当前采用自建插件源。
 
-**识别的功能特性**：
+</details>
 
-| 功能          | 支持情况   | 说明                      |
-| ------------- | ---------- | ------------------------- |
-| 公式识别      | LaTeX 格式 | 行内公式 + 块级公式       |
-| 表格识别      | HTML 格式  | 保留表格结构              |
-| 图片/图表分析 | GPU 模式下 | 需要 NVIDIA GPU 8GB+ 显存 |
-| 多语言 OCR    | 109 种语言 | 中英文混合文档            |
-| 页眉页脚      | 自动移除   | 仅保留正文内容            |
+### 2. 一句话开赛，或接管已有工程
 
-**两种精度模式**：
+```text
+在这里开始一场数学建模比赛，选 A 题，使用预置论文模板。
+```
 
-| 模式                        | 命令                                                               | 适用场景                    |
-| --------------------------- | ------------------------------------------------------------------ | --------------------------- |
-| `pipeline`（默认）        | `mineru -p <PDF> -o <输出> -b pipeline -l ch -m auto`            | CPU / 低显存，公式+表格     |
-| `hybrid-engine`（高精度） | `mineru -p <PDF> -o <输出> -b hybrid-engine -l ch --effort high` | NVIDIA GPU 8GB+，含图片分析 |
+已有比赛资料时，可以直接说。
 
-> 💡 Agent 会自动检测硬件并选择最优模式，无需手动指定。
+```text
+接管当前赛题目录，继续使用我们现有的 LaTeX 正稿，先审计第三问。
+```
 
-### 备选方案二：多模态 AI 网页工具（免费）
+首次开赛先确认项目使用方式和目标路径。可以直接使用当前结构，也可以选择原地登记或新建工程。确认登记后，插件记录题号、正稿与资料位置，重复进入时续接已有工程。采用预置模板的新建工程统一使用 `数学建模/LaTeX正文/main.tex`，模板采用 ctexart、Fandol 字体与 XeLaTeX，包含分章、公式编号和中文附录编号。
 
-如果不想折腾本地部署，可以把 PDF 上传到支持多模态的 AI 网页（如 ChatGPT、Claude、Kimi 等），让它直接输出 Markdown 文本，复制粘贴保存为 `.md` 即可。
+### 3. 放入材料，开始本轮任务
 
-- 免费、零配置
-- 需要手动逐篇操作，公式可能失真
+| 团队材料 | 默认位置 | 用途 |
+|---|---|---|
+| 赛题原文、附件、当年格式要求 | `数学建模/赛题原文/` | 确定每问任务、输入、输出及提交规范 |
+| 建模文档 | `数学建模/建模思路/` | 确定假设、方程、符号与求解思路 |
+| 程序、结果表、计算说明 | `数学建模/编程计算结果/` | 作为结果写作与图表分析的数据来源 |
+| 章节草稿、队员修改意见 | `数学建模/论文草稿/分章节/` | 分章写作、审阅与定点修订 |
+| 独立 SVG、组图、示意图 | `数学建模/论文草稿/图表/` | 图件检查、可编辑组版和论文回填 |
 
----
+## 常用指令
 
-## CNKI 知网集成 + 国际论文检索
+| 你想做什么 | 可以直接这样说 |
+|---|---|
+| 对照模型与计算审计 | 对照题目、第二问建模文档和程序结果，列出方程、符号、边界与结论中的问题 |
+| 向编程手交接补算 | 为模型检验与灵敏度分析写一份执行清单，逐项给出工况、变量、输出表列和绘图需求 |
+| 规划正文 | 参照我们挂接的范文，设计第三问章节结构，先给方案 |
+| 撰写章节 | 按已确认的第三问模型和计算结果写正文，沿用符号，缺图处用图注占位 |
+| 精简摘要 | 阅读当前正文与摘要模板，精简各问方法和结果，补充最后一段 |
+| 精确修订 | 只改这两处终止条件表述，保留原公式、结果和我手动添加的冒号 |
+| 复用模型示意图 | 参考图库中的径向传热与移动边界图，设计本题示意图，保持全文配色一致 |
+| 按数据选图 | 先看这份 CSV 的变量含义、数量、分组与结果口径，再从数据图库选适合支撑本段结论的图型 |
+| 用真实数据出图 | 采用森林图，读取我们提供的点估计和区间，不重新估计统计量，保留本场输入配置和生成记录 |
+| 原生组图 | 这三个时空场使用同一物理量、单位与色阶，请用 Python 原生组合，再在最终论文宽度下检查 |
+| 制定绘图需求 | 给图 6-2 设计三幅子图，按六段式给编程手列要求，图片分析与表格分析互补 |
+| 合并 SVG | 将这三份 SVG 放入左主右双辅版式，子图短标题仿照前文，仅插入，不导出 |
+| 修改原图 | 只把图 6-1c 的横轴标题移近坐标轴，直接修改原 SVG，保留独立文件 |
+| 接收成图后回填 | 检查编程手回传的图片，再更新本章图注、引用和分析表述 |
+| 编译与提交 | 从当前 LaTeX 正稿编译 PDF，核对文献引用、中文附录编号和提交材料 |
 
-项目内置双 MCP 工具链，通过 Agent 的 `tools` 字段绑定（`cnki/*` + `paper-find/*`），**启动 Agent 后自动启用，无需每次手动勾选**：
+<details>
+<summary><b>脚本调用与自有资源挂接</b></summary>
 
-| 能力           | 说明                                                  |
-| -------------- | ----------------------------------------------------- |
-| 摘要检索       | 按关键词搜索中文论文，获取标题、作者、摘要、期刊信息  |
-| 引用格式生成   | 自动输出 GB/T 7714 标准引用格式，直接用于论文参考文献 |
-| 文献真实性验证 | 验证用户提供的引用是否在 CNKI 数据库中真实存在        |
+日常使用直接向 Codex 描述任务即可。需要手动调用时，将 `/安装包路径` 换成实际缓存包根目录，比赛路径换成自己的目录。
 
-> CNKI 工具不涉及 PDF 全文下载和全文识别。往届数模竞赛优秀论文的 PDF 识别由 MinerU（lit-review Skill 内置）负责。
+```sh
+python "/安装包路径/scripts/workspace.py" init "." --track A
+python "/安装包路径/scripts/workspace.py" doctor "./数学建模" --tex-smoke --save
+python "/安装包路径/scripts/workspace.py" import "./数学建模" --manifest "资料映射.json"
+python "/安装包路径/scripts/workspace.py" import "./数学建模" --manifest "资料映射.json" --apply
+python "/安装包路径/scripts/workspace.py" resource "./数学建模" --key "writing/A题.md"
+python "/安装包路径/scripts/workspace.py" resource "./数学建模" --key "layouts/main-side.drawio"
+python "/安装包路径/scripts/workspace.py" library "./数学建模" --kind 范文 --source "/本地路径/范文存档"
+python "/安装包路径/scripts/workspace.py" library "./数学建模" --kind 风格 --source "/本地路径/范文模板"
+python "/安装包路径/scripts/workspace.py" adopt "/本地路径/已有赛题"
+python "/安装包路径/scripts/workspace.py" bind "/本地路径/已有赛题" Q3 --current "论文草稿/分章节/06_问题三模型的建立与求解.md"
+python "/安装包路径/scripts/build_tex.py" "./数学建模/LaTeX正文/main.tex"
+```
 
----
+</details>
 
 ## 目录结构
 
-> **为何 `.github/skills/` 与 `mcmplot/` 分处两处？** 两者定位不同：
-> - **`.github/skills/` 里的配置**（`chart-types.md`、`color-schemes.md`、`templates/`）是 **Markdown 说明文案**，供 AI 阅读、决策用；
-> - **`mcmplot/` 是可安装的 Python 代码包**，供绘图脚本真正 `from mcmplot.style import fig_style` 调用。它必须在 Python 的 `sys.path` 中才能被 import，故作为 `MCM_Agent_CN/` 下的可安装包，用 `pyproject.toml` 声明、`pip install -e .` 装入 `.venv`。
-> - **分工逻辑**：Skill 负责「讲清楚怎么画」，`mcmplot` 负责「真正能画」。
+安装包保存通用能力，比赛目录保存本场材料。
 
 ```text
-仓库根目录/
-├── .github/
-│   ├── agents/
-│   │   └── MCM Writer.agent.md  # 精简总控 Agent（环境自检+路由+MCP自动启用）
-│   └── skills/                    # 🆕 6 个 VS Code 原生 Skill
-│       ├── lit-review/            # 文献阅读与整理 + MinerU PDF识别
-│       │   ├── SKILL.md
-│       │   └── references/
-│       │       └── mineru-guide.md
-│       ├── outline-planner/       # 论文大纲规划
-│       │   └── SKILL.md
-│       ├── paper-writer/          # 论文写作 + 去AI味 + CNKI引用
-│       │   ├── SKILL.md
-│       │   └── references/
-│       │       ├── ai-defense.md
-│       │       ├── citation-rules.md
-│       │       └── writing-guide.md
-│       ├── chart-designer/        # 图表设计+绘制（matplotlib/draw.io）
-│       │   ├── SKILL.md
-│       │   └── references/
-│       │       ├── matplotlib-guide.md
-│       │       ├── drawio-guide.md
-│       │       ├── chart-types.md          # 图型推荐器（数据特征→图型）
-│       │       ├── color-schemes.md        # 全局色板 + 章节色板映射
-│       │       └── templates/              # 官方图表模板库(8个+README)
-│       ├── paper-reviewer/        # 论文评审（质检+评委）
-│       │   ├── SKILL.md
-│       │   └── references/
-│       │       ├── checklist.md
-│       │       └── scoring-rubric.md
-│       └── latex-builder/         # LaTeX 填充/检查/修复 → PDF
-│           ├── SKILL.md
-│           └── references/
-│               ├── md2latex.md
-│               └── error-diagnosis.md
-├── .vscode/
-│   └── settings.json              # LaTeX Workshop 配方（XeLaTeX 绝对路径）
-├── doc/                           # 论文摘要/标题/总结等写作文档
-├── MCM_Agent_CN/
-│   ├── mcmplot/                   # 🆕 可安装绘图样式包（统一字体/配色/DPI）
-│   │   ├── __init__.py
-│   │   ├── style.py               # fig_style() + 中文字体回退
-│   │   ├── colors.py              # COLOR_SCHEMES 配色字典
-│   │   └── helpers.py             # 子图编号/置信带/多Y轴
-│   ├── pyproject.toml             # mcmplot 打包配置
-│   ├── 知识库/
-│   │   ├── 文献库/               # 范文存档 + 索引
-│   │   ├── 模板与规范/           # 评分细则 + 范文模板
-│   │   └── 评委记忆/             # 历史评审意见
-│   └── 赛题01/                   # 每道题独立隔离
-│       ├── 进度日志.md
-│       ├── 赛题配置.md            # 赛题基本信息与进度追踪
-│       ├── 赛题原文/
-│       │   ├── 问题陈述.md
-│       │   └── 赛题规范要求.md       # CUMCM 官方格式规范（用户按当年赛题通知填写）
-│       ├── 建模思路/
-│       ├── 编程计算结果/
-│       ├── 论文草稿/
-│       │   ├── 分章节/
-│       │   └── 图表/
-│       ├── 支撑材料/              # 🆕 参赛支撑材料（源代码+数据+中间结果+AI详情）
-│       └── LaTeX正文/
-│           ├── LaTeX目录说明.md  # 中文文件说明
-│           ├── *.tex              # LaTeX 源文件
-│           ├── *.cls              # 模板格式文件
-│           └── figures/           # 图表素材
-└── .gitignore
+插件包 mcm-writer/
+  plugin.json                  插件身份、展示图标与开赛入口
+  skills/                      五大 Skill
+  references/                  写作、绘图、审计和交接规范
+  assets/
+    branding/                  原创封面与配套图标
+    figures/                   16 份通用 Draw.io 母版
+    logic/                     彩色与灰度配对逻辑母版
+    plots/                     数据图索引、原配方、参数化预览、字段与示例
+    research-examples/         科研论文成图与绘制、拼装源码
+    examples/                  12 张论文实图、PDF 与 SVG
+    previews/                  母版与实图预览
+    layouts/                   九套可编辑组图版式
+    writing/                   题型、章节写法与详细风格模板
+    mcmplot/                   科研绘图样式
+    geometry/                  参数化几何源码
+    latex/                     唯一默认论文模板
+  scripts/                     初始化、检查、组图与编译
+
+数学建模/                      在用户工作目录创建
+  .mcm/project.json            题号、正稿与资源定位
+  赛题原文/
+  建模思路/
+  编程计算结果/
+  论文草稿/
+    分章节/
+    图表/
+  LaTeX正文/
+    main.tex                   本场编译入口
+    chapter/
+  项目资源/                    本场采用的模板与图库副本
+  提交材料/
 ```
 
----
+## 环境与可选扩展
+
+依赖随任务检查。首次使用先询问是否补齐工具、是否部署目录与模板，也可以保持当前项目结构开展工作。
+
+| 任务 | 所需环境 |
+|---|---|
+| 安装与使用插件 | 支持插件机制的 Codex 客户端；从 GitHub 安装需具备相应网络与 Git 环境 |
+| 环境检查、项目部署和资料迁移 | Python 3.9 或更高版本，由 mcm-project 统一处理 |
+| 生成数据分析图 | Matplotlib 及本场程序需要的计算库 |
+| 编辑或预览 Draw.io | diagrams.net 或支持该格式的本地图形编辑器 |
+| 编译中文论文或 TikZ | XeLaTeX，含 ctex、Fandol 字体与本场所用宏包的 TeX 环境 |
+| 外部文献检索 | 团队配置并授权的 MCP 服务，或已有 DOI、出版页、BibTeX 和本地范文；可选实际握手用 Python 3.11+ 与[检查依赖](plugins/mcm-writer/requirements-mcp.txt) |
+
+外部检索按需接入。当前保留知网与国际文献检索的[候选服务说明](plugins/mcm-writer/references/文献检索.md)及[版本固定的配置示例](plugins/mcm-writer/references/mcp-options.json)。本轮已验证知网服务的握手与工具发现，实际文献查询和国际检索连接仍需进一步验收。日常写作也可直接使用团队提供的资料。
+
+数据图基础依赖见 [requirements-plot.txt](plugins/mcm-writer/requirements-plot.txt)，地图扩展见 [requirements-spatial.txt](plugins/mcm-writer/requirements-spatial.txt)。SciencePlots 是[可选样式依赖](plugins/mcm-writer/requirements-style.txt)，使用 style=science 启用，默认仍采用团队样式与实际可用的中文字体。
+
+mcm-project 统一执行环境检查和项目部署。默认检查不安装依赖、不改配置，按本场任务解释缺项，等待用户选定工具、环境和项目使用方式后才执行相应部署。MCP 配置与实际连接分别报告，资料按原字节导入，同内容跳过、冲突停止。详细说明见[项目部署与环境](plugins/mcm-writer/references/项目部署与环境.md)。
 
 ## 常见问题
 
 <details>
-<summary><b>Q: 如何开始一个新赛题？</b></summary>
+<summary><b>必须先进入官方插件目录才能用吗</b></summary>
 
-手动创建 `赛题02/`（复制 `赛题01/` 结构），将赛题原文放入 `赛题原文/`，然后对 Agent 说 "开启新赛题02" 即可。
-
-</details>
-
-<details>
-<summary><b>Q: LaTeX 编译失败怎么办？</b></summary>
-
-说 "修复LaTeX语法"，latex-builder Skill 会自动读取 `.log` 文件，诊断 11 种常见错误并逐一修复。模板要求必须使用 **XeLaTeX** 编译器。
+当前分发方式是 GitHub 自建插件源。Codex 可以按快速开始中的提示词注册来源并安装。官方目录收录是后续渠道。
 
 </details>
 
 <details>
-<summary><b>Q: 论文 AI 味太重 / 查重率过高怎么办？</b></summary>
+<summary><b>已经有论文、LaTeX 模板和图库，能继续用吗</b></summary>
 
-Agent 内置了完整的「去 AI 味」三层防护体系：
-
-1. **写作规范**（paper-writer）：禁用词替换表（10组AI高频词）、标点符号约束（引号/破折号上限）、句式多样性规则（句长节奏+段首变化）、数值推理规范（禁止"数值→模糊结论"跳跃）
-2. **范文对齐**：写作后量化对比范文的"语言指纹"（连接词密度、句长方差、标点使用率），偏离则重写
-3. **专项检测**（paper-reviewer）：评审时自动扫描 7 项 AI 味指标（逻辑连接词密度、破折号密度、术语引号密度、对称句式、虚词冗余、的字符密度、句长均匀度），标记可疑段落
+可以。直接要求接管已有赛题目录，再明确本场正稿和资源位置。多份候选正稿并存时，插件会列出路径供选择。预置模板可作为起点，自有模板和本场修改过的资源继续保留。
 
 </details>
 
 <details>
-<summary><b>Q: 如何确保 AI 不编造数据？</b></summary>
+<summary><b>图件是否还要手动从头拼</b></summary>
 
-paper-writer Skill 被严格约束：所有表格数据必须来自`编程计算结果/`，公式变量符号必须与建模文档一致。Agent 对建模结果目录只有**只读**权限。
-
-</details>
-
-<details>
-<summary><b>Q: CNKI 工具能下载论文全文吗？</b></summary>
-
-CNKI 工具**仅用于摘要检索和 GB/T 7714 引用格式生成**，不涉及 PDF 全文下载。如需识别往届数模优秀论文 PDF，请使用 lit-review Skill 内置的 MinerU 功能（说"识别PDF"即可）。
+可以选母版改图元，也可以把编程手提供的 SVG 自动嵌入组图版式。双栏适合并列比较，左主右双辅适合整体场与局部指标互相解释。组图保留独立短标题，源 SVG 也继续保存。
 
 </details>
 
 <details>
-<summary><b>Q: draw.io 流程图怎么用？</b></summary>
+<summary><b>怎样控制写作风格和修改范围</b></summary>
 
-Agent 自动安装 `hediet.vscode-drawio` 扩展并生成 `.drawio` 文件到 `论文草稿/图表/`。双击文件即可在 VS Code 中用 draw.io 图形化编辑器打开，可手动微调布局、颜色和连线。流程图配色已预设学术风格。
-
-</details>
-
-<details>
-<summary><b>Q: 格式要求有哪些？</b></summary>
-
-完整的 CUMCM 官方格式规范见 `赛题01/赛题原文/赛题规范要求.md`（用户按当年赛题通知填写）。latex-builder Skill 内置 16 项格式合规检查清单（A4 纸、页边距 25mm、行距 1.38 倍、正文宋体 12pt、标题黑体、摘要楷体、三线表、编号规范等），自动比对 `.cls` 模板与官方要求。
+指定目标章节、参考范文与执行范围即可。可以要求先给方案、只改文字、保留公式和数值、沿用队员手动标点。字段级修订配有范围和数学内容比对脚本，完成后结合材料来源与上下文复核。
 
 </details>
 
-<details>
-<summary><b>Q: 如何在 PDF 和源码之间快速跳转？（SyncTeX）</b></summary>
+## 许可
 
-项目已配置 SyncTeX 正反向搜索，点击即可跳转：
-
-| 操作                  | 快捷键/方式                         | 说明                                         |
-| --------------------- | ----------------------------------- | -------------------------------------------- |
-| **源码 → PDF** | `Ctrl+Alt+J`                      | 光标在`.tex` 源码某处，跳转到 PDF 对应位置 |
-| **PDF → 源码** | `Ctrl + 鼠标左键` 点击 PDF 中文字 | 在 PDF 预览器中，直接跳回`.tex` 源码对应行 |
-
-> 💡 也可在 PDF 预览器中右键 → "SyncTeX from cursor" 实现反向跳转。
-
-</details>
-
-<details>
-<summary><b>Q: LaTeX Workshop 编译按钮在哪里？</b></summary>
-
-打开 `.tex` 文件后：
-
-- **左侧工具栏**：点击 TeX 图标 → "Build LaTeX project"
-- **快捷键**：`Ctrl+Alt+B`
-- **配方选择**：首次编译会弹出配方列表，选 **"xelatex ×2（解决交叉引用）"** 后点编译按钮即可
-- 配方已保存在 `.vscode/settings.json`，后续自动使用上次选择
-
-</details>
-
----
-
-## 版本历史
-
-| 版本             | 日期                 | 变更                                                                                                                                                                                                                                                                                                                                                                                                              |
-| ---------------- | -------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| V1.0             | 2026-07-15           | 初始架构：5 Skill + 总控 Agent + 知识库                                                                                                                                                                                                                                                                                                                                                                           |
-| V1.3             | 2026-07-18           | CNKI MCP 集成 + 进度日志 + 赛题隔离                                                                                                                                                                                                                                                                                                                                                                               |
-| V1.4             | 2026-07              | 🆕 06-LaTeX 模板填充与排版 Skill + CUMCM 格式规范 + 格式合规自动检查                                                                                                                                                                                                                                                                                                                                              |
-| **V1.5**   | **2026-07-20** | 🆕 MinerU PDF→MD 识别集成到 01-Skill + 总控环境自检 + pipeline/hybrid-engine 双模式                                                                                                                                                                                                                                                                                                                              |
-| **V1.6**   | **2026-07-20** | 🆕 04-Skill 升级为「设计+绘制」双模式：数据图用 matplotlib（含 3D）+ 流程图用 draw.io；03-Skill 图表处理改为查已有/加占位；移除 diagram_utils 流程图依赖；新增 draw.io VS Code 扩展                                                                                                                                                                                                                               |
-| **V1.7**   | **2026-07-21** | 🛡️ 去 AI 味三层防护体系：paper-writer 新增「去 AI 味写作规范」（6 条子规则）+ paper-reviewer 新增「AI 味专项检测」（7项扫描）+ Agent 新增「去 AI 味全局策略」；全文 14 项修复（目录重命名/文件名统一/路由表修正/编号一致性）；README 功能表合并精简                                                                                                                                                             |
-| **V2.0**   | **2026-07-26** | 🏗️**Skill 架构全面升级**：6 个 Skill 从文件阅读模式迁移为 VS Code 原生 Skill（`.github/skills/<name>/SKILL.md`），支持 `/` 斜杠命令、自动激活、渐进加载；巨型 Skill 文件拆分至 `references/` 子目录（共 10 个按需加载文件）；总控 Agent 从 680+ 行精简为 ~280 行                                                                                                                                    |
-| **V2.0.1** | **2026-07-26** | 🔧 Agent 修复：文件名改为`*.agent.md` + 添加 YAML frontmatter（description + tools）+ 清理旧 Skill 编号引用 + 补全 8 个 VS Code 集成工具 + MCP 服务器（cnki/paper-find）绑定至 tools 字段，自动启用无需手动勾选                                                                                                                                                                                                 |
-| **V2.1**   | **2026-08-29** | 🗑️ 清理：删除已废弃的`技能核心库/`（内容已 100% 迁移至 `.github/skills/`），同步更新总控 Agent 路径说明                                                                                                                                                                                                                                                                                                     |
-| **V2.2**   | **2026-08-30** | 🎨**图表架构全面升级**：① chart-designer 新增 `chart-types.md`（图型推荐器）、`color-schemes.md`（全局色板）、`templates/`（8 个官方模板+README）；② 新增可安装包 `mcmplot`（统一样式/字体回退/配色 DPI，`pip install -e .` 进 .venv）；③ 知识库旧 `图标模板/` 配色文件已清，配色唯一来源改为 skill 内 `color-schemes.md`；④ 三份范文模板（A/B/C）内嵌学校素材通用门面 + 各篇国奖摘要样板 |
-
----
+自有代码、模板与原创图件采用 [MIT 许可](LICENSE)。素材来源、原始资料范围与上游依赖见[随包说明](plugins/mcm-writer/NOTICE.md)。范文全文及原始研究数据不随公开包分发。

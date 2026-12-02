@@ -1,0 +1,43 @@
+<mxfile host="app.diagrams.net" agent="research-figures" version="24.0.0">
+  <diagram name="L2.2 模块架构" id="diagram-1">
+    <mxGraphModel dx="1400" dy="1000" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="661" pageHeight="420" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="core" value="研究设计" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#E7E7E7;strokeColor=#333333;fontSize=11;strokeWidth=1.1;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="256" y="182" width="150" height="56" as="geometry"/>
+        </mxCell>
+        <mxCell id="r1" value="样本筛选" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#DDDDDD;strokeColor=#333333;fontSize=9;strokeWidth=1.1;" vertex="1" parent="1">
+          <mxGeometry x="272" y="40" width="118" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="er1" style="endArrow=classic;html=1;strokeColor=#4A4A4A;strokeWidth=1.4;" edge="1" source="core" target="r1" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="r2" value="变量构造" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#DDDDDD;strokeColor=#333333;fontSize=9;strokeWidth=1.1;" vertex="1" parent="1">
+          <mxGeometry x="492" y="142" width="118" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="er2" style="endArrow=classic;html=1;strokeColor=#4A4A4A;strokeWidth=1.4;" edge="1" source="core" target="r2" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="r3" value="模型设定" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#DDDDDD;strokeColor=#333333;fontSize=9;strokeWidth=1.1;" vertex="1" parent="1">
+          <mxGeometry x="408" y="308" width="118" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="er3" style="endArrow=classic;html=1;strokeColor=#4A4A4A;strokeWidth=1.4;" edge="1" source="core" target="r3" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="r4" value="检验设计" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#DDDDDD;strokeColor=#333333;fontSize=9;strokeWidth=1.1;" vertex="1" parent="1">
+          <mxGeometry x="135" y="308" width="118" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="er4" style="endArrow=classic;html=1;strokeColor=#4A4A4A;strokeWidth=1.4;" edge="1" source="core" target="r4" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="r5" value="稳健性" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#DDDDDD;strokeColor=#333333;fontSize=9;strokeWidth=1.1;" vertex="1" parent="1">
+          <mxGeometry x="51" y="142" width="118" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="er5" style="endArrow=classic;html=1;strokeColor=#4A4A4A;strokeWidth=1.4;" edge="1" source="core" target="r5" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,59 +1,16 @@
-# LaTeX 编译辅助文件
-*.aux
-*.bbl
-*.blg
-*.idx
-*.ind
-*.lof
-*.lot
-*.out
-*.toc
-*.nav
-*.snm
-*.vrb
-*.synctex.gz
-*.fls
-*.fdb_latexmk
-*.bcf
-*.run.xml
-
-# Python
 __pycache__/
 *.pyc
-*.pyo
-*.egg-info/
-*.so
-.Python
+dist/
+local-resources/
+docs/research-previews/
+docs/main-side.png
 .venv/
-venv/
-ENV/
-env/
-
-# VS Code
-.vscode/
-*.code-workspace
-
-# Git 便携版本
-mingit/
-mingit.zip
-git-installer.exe
-
-# 系统
-Thumbs.db
-.DS_Store
-*.tmp
-*.temp
-
-# 生成的 PDF（每次编译会重新生成，不纳入版本控制）
-*.pdf
-
-# 环境
 .env
-
-# 赛题01 具体内容（保留 LaTeX 正文作为模板）
-MCM_Agent_CN/赛题01/论文草稿/
-MCM_Agent_CN/赛题01/建模思路/
-MCM_Agent_CN/赛题01/编程计算结果/
-MCM_Agent_CN/赛题01/进度日志.md
-MCM_Agent_CN/赛题01/赛题原文/
-MCM_Agent_CN/赛题01/支撑材料.zip
+.env.*
+auth.json
+credentials.json
+*.aux
+*.log
+*.out
+*.synctex.gz
+!plugins/mcm-writer/assets/examples/*.pdf

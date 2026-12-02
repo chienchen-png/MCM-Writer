@@ -1,0 +1,67 @@
+<mxfile host="app.diagrams.net" agent="research-figures" version="24.0.0">
+  <diagram name="L4.2 矩阵分类" id="diagram-1">
+    <mxGraphModel dx="1400" dy="1000" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="661" pageHeight="450" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="c1_1" value="低 · 强" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#FFFFFF;strokeColor=none;fontSize=11;strokeWidth=1.1;" vertex="1" parent="1">
+          <mxGeometry x="150" y="62" width="150" height="108" as="geometry"/>
+        </mxCell>
+        <mxCell id="c1_2" value="中 · 强" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#FFFFFF;strokeColor=none;fontSize=11;strokeWidth=1.1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="62" width="150" height="108" as="geometry"/>
+        </mxCell>
+        <mxCell id="c1_3" value="高 · 强" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#D8E1E9;strokeColor=none;fontSize=11;strokeWidth=1.1;" vertex="1" parent="1">
+          <mxGeometry x="449" y="62" width="150" height="108" as="geometry"/>
+        </mxCell>
+        <mxCell id="c2_1" value="低 · 中" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#FFFFFF;strokeColor=none;fontSize=11;strokeWidth=1.1;" vertex="1" parent="1">
+          <mxGeometry x="150" y="170" width="150" height="108" as="geometry"/>
+        </mxCell>
+        <mxCell id="c2_2" value="中 · 中" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#D8E1E9;strokeColor=none;fontSize=11;strokeWidth=1.1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="170" width="150" height="108" as="geometry"/>
+        </mxCell>
+        <mxCell id="c2_3" value="高 · 中" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#FFFFFF;strokeColor=none;fontSize=11;strokeWidth=1.1;" vertex="1" parent="1">
+          <mxGeometry x="449" y="170" width="150" height="108" as="geometry"/>
+        </mxCell>
+        <mxCell id="c3_1" value="低 · 弱" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#D8E1E9;strokeColor=none;fontSize=11;strokeWidth=1.1;" vertex="1" parent="1">
+          <mxGeometry x="150" y="278" width="150" height="108" as="geometry"/>
+        </mxCell>
+        <mxCell id="c3_2" value="中 · 弱" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#FFFFFF;strokeColor=none;fontSize=11;strokeWidth=1.1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="278" width="150" height="108" as="geometry"/>
+        </mxCell>
+        <mxCell id="c3_3" value="高 · 弱" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#FFFFFF;strokeColor=none;fontSize=11;strokeWidth=1.1;" vertex="1" parent="1">
+          <mxGeometry x="449" y="278" width="150" height="108" as="geometry"/>
+        </mxCell>
+        <mxCell id="gx1" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#c9c9c9;strokeColor=none;fontSize=9;strokeWidth=1.1;" role="decor" vertex="1" parent="1">
+          <mxGeometry x="299" y="62" width="2" height="324" as="geometry"/>
+        </mxCell>
+        <mxCell id="gy1" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#c9c9c9;strokeColor=none;fontSize=9;strokeWidth=1.1;" role="decor" vertex="1" parent="1">
+          <mxGeometry x="150" y="169" width="449" height="2" as="geometry"/>
+        </mxCell>
+        <mxCell id="gx2" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#c9c9c9;strokeColor=none;fontSize=9;strokeWidth=1.1;" role="decor" vertex="1" parent="1">
+          <mxGeometry x="448" y="62" width="2" height="324" as="geometry"/>
+        </mxCell>
+        <mxCell id="gy2" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#c9c9c9;strokeColor=none;fontSize=9;strokeWidth=1.1;" role="decor" vertex="1" parent="1">
+          <mxGeometry x="150" y="277" width="449" height="2" as="geometry"/>
+        </mxCell>
+        <mxCell id="bt" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#6c6c6c;strokeColor=none;fontSize=9;strokeWidth=1.1;" role="decor" vertex="1" parent="1">
+          <mxGeometry x="150" y="61" width="449" height="2" as="geometry"/>
+        </mxCell>
+        <mxCell id="bb" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#6c6c6c;strokeColor=none;fontSize=9;strokeWidth=1.1;" role="decor" vertex="1" parent="1">
+          <mxGeometry x="150" y="385" width="449" height="2" as="geometry"/>
+        </mxCell>
+        <mxCell id="bl" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#6c6c6c;strokeColor=none;fontSize=9;strokeWidth=1.1;" role="decor" vertex="1" parent="1">
+          <mxGeometry x="149" y="62" width="2" height="324" as="geometry"/>
+        </mxCell>
+        <mxCell id="br" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#6c6c6c;strokeColor=none;fontSize=9;strokeWidth=1.1;" role="decor" vertex="1" parent="1">
+          <mxGeometry x="598" y="62" width="2" height="324" as="geometry"/>
+        </mxCell>
+        <mxCell id="xl" value="市场化程度" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;strokeColor=none;fillColor=none;" role="decor" vertex="1" parent="1">
+          <mxGeometry x="314" y="400" width="120" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="yl" value="环境规制强度" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;strokeColor=none;fillColor=none;rotation=270;" role="decor" vertex="1" parent="1">
+          <mxGeometry x="46" y="214" width="120" height="20" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

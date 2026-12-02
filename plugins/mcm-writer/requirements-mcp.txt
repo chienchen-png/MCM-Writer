@@ -1,0 +1,2 @@
+# Optional live MCP checks, Python 3.11 or newer.
+mcp>=2.3,<3

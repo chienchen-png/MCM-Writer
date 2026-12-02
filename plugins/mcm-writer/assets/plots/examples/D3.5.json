@@ -1,0 +1,25 @@
+{
+  "type": "D3.5",
+  "mode": "demo",
+  "values": {
+    "value": [
+      -0.618,
+      -0.20600000000000002,
+      0.10300000000000001,
+      0.4635,
+      0.721
+    ],
+    "labels": [
+      "Feature 1",
+      "Feature 2",
+      "Feature 3",
+      "Feature 4",
+      "Feature 5"
+    ]
+  },
+  "options": {
+    "width_mm": 180,
+    "height_mm": 110,
+    "xlabel": "Correlation"
+  }
+}

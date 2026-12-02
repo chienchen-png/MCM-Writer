@@ -1,0 +1,38 @@
+{
+  "type": "D2.4",
+  "layout": null,
+  "mode": "demo",
+  "provenance": {
+    "kind": "synthetic demonstration",
+    "seed": 42,
+    "inputs": []
+  },
+  "data_sha256": "5d5bfefc7266df49e9f7411544cc89f37e78d7a6d52ffa84674624f7d608b09b",
+  "options": {
+    "width_mm": 180,
+    "height_mm": 110,
+    "xlabel": "Variable A",
+    "ylabel": "Variable B",
+    "color_label": "Count"
+  },
+  "font": "Microsoft YaHei",
+  "versions": {
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "networkx": "3.6.1",
+    "statsmodels": "0.15.0",
+    "geopandas": "1.1.4",
+    "pyproj": "3.8.0",
+    "SciencePlots": null
+  },
+  "axes": 2,
+  "figure_size_inches": [
+    7.086614173228347,
+    4.330708661417323
+  ],
+  "warnings": [],
+  "methods": {
+    "density": "Matplotlib violin KDE / SciPy gaussian_kde / counted hexbin, according to selected variant"
+  }
+}

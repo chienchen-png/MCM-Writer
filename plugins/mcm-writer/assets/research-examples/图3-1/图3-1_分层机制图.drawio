@@ -1,0 +1,101 @@
+<mxfile host="65bd71144e">
+    <diagram name="候选A 分层机制图" id="diagram-1">
+        <mxGraphModel dx="686" dy="277" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="661" pageHeight="330" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="source" value="绿色债券发行" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=SimSun;fontSize=11;fontStyle=1;strokeWidth=1.5;spacing=5;" parent="1" vertex="1">
+                    <mxGeometry x="20" y="136" width="105" height="58" as="geometry"/>
+                </mxCell>
+                <mxCell id="outcome" value="发行信用利差" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=SimSun;fontSize=11;fontStyle=1;strokeWidth=1.5;spacing=5;" parent="1" vertex="1">
+                    <mxGeometry x="536" y="136" width="105" height="58" as="geometry"/>
+                </mxCell>
+                <mxCell id="lp" value="投资者偏好渠道（&lt;font face=&quot;Times New Roman&quot; color=&quot;#000000&quot; style=&quot;font-size:11px;&quot;&gt;H2a&lt;/font&gt;）" style="whiteSpace=wrap;html=1;rounded=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=SimSun;fontSize=11;fontStyle=1;align=left;verticalAlign=middle;" parent="1" vertex="1">
+                    <mxGeometry x="166" y="34" width="138" height="22" as="geometry"/>
+                </mxCell>
+                <mxCell id="p1" value="绿色偏好与配置需求" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=SimSun;fontSize=11;strokeWidth=1.0;spacing=5;" parent="1" vertex="1">
+                    <mxGeometry x="166" y="60" width="145" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="p2" value="非基金机构与基金配置变化" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=SimSun;fontSize=11;strokeWidth=1.0;spacing=5;" parent="1" vertex="1">
+                    <mxGeometry x="338" y="60" width="145" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="lf" value="基本面渠道（&lt;font face=&quot;Times New Roman&quot; color=&quot;#000000&quot; style=&quot;font-size:11px;&quot;&gt;H2b&lt;/font&gt;）" style="whiteSpace=wrap;html=1;rounded=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=SimSun;fontSize=11;fontStyle=1;align=left;verticalAlign=middle;" parent="1" vertex="1">
+                    <mxGeometry x="166" y="120" width="111" height="22" as="geometry"/>
+                </mxCell>
+                <mxCell id="f1" value="绿色项目投入与经营调整" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=SimSun;fontSize=11;strokeWidth=1.0;spacing=5;" parent="1" vertex="1">
+                    <mxGeometry x="166" y="142" width="145" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="2" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="f2" target="outcome" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="f2" value="盈利能力与绿色创新变化" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=SimSun;fontSize=11;strokeWidth=1.0;spacing=5;" parent="1" vertex="1">
+                    <mxGeometry x="338" y="142" width="146" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="li" value="直接信息效应（&lt;font face=&quot;Times New Roman&quot; color=&quot;#000000&quot; style=&quot;font-size:11px;&quot;&gt;H3&lt;/font&gt;）" style="whiteSpace=wrap;html=1;rounded=0;fillColor=none;strokeColor=none;fontColor=#000000;fontFamily=SimSun;fontSize=11;fontStyle=1;align=left;verticalAlign=middle;" parent="1" vertex="1">
+                    <mxGeometry x="166" y="201" width="114" height="22" as="geometry"/>
+                </mxCell>
+                <mxCell id="i1" value="专项披露与第三方认证" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=SimSun;fontSize=11;strokeWidth=1.0;spacing=5;" parent="1" vertex="1">
+                    <mxGeometry x="166" y="225" width="145" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="i2" value="信息可验证性提高&lt;div&gt;与不确定性降低&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontFamily=SimSun;fontSize=11;strokeWidth=1.0;spacing=5;" parent="1" vertex="1">
+                    <mxGeometry x="338" y="225" width="145" height="46" as="geometry"/>
+                </mxCell>
+                <mxCell id="leftHub" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=none;strokeColor=none;opacity=0;" parent="1" vertex="1">
+                    <mxGeometry x="144.5" y="164.5" width="1" height="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="rightHub" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=none;strokeColor=none;opacity=0;" parent="1" vertex="1">
+                    <mxGeometry x="508.5" y="164.5" width="1" height="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_source_split" value="" style="endArrow=none;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.1;exitX=1.00;exitY=0.50;entryX=0.00;entryY=0.50;" parent="1" source="source" target="leftHub" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_split_p" value="" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.1;exitX=0.50;exitY=0.50;entryX=0.00;entryY=0.50;" parent="1" source="leftHub" target="p1" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="145" y="83"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e_split_f" value="" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.1;exitX=0.50;exitY=0.50;entryX=0.00;entryY=0.50;" parent="1" source="leftHub" target="f1" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="151" y="165"/>
+                            <mxPoint x="151" y="165"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e_split_i" value="" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.1;exitX=0.50;exitY=0.50;entryX=0.00;entryY=0.50;" parent="1" source="leftHub" target="i1" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="145" y="248"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="ep2" value="" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.1;" parent="1" source="p1" target="p2" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ef2" value="" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.1;" parent="1" source="f1" target="f2" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ei2" value="" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.1;" parent="1" source="i1" target="i2" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_p_merge" value="" style="endArrow=none;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.1;exitX=1.00;exitY=0.50;" parent="1" source="p2" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="509" y="83"/>
+                        </Array>
+                        <mxPoint x="509" y="165" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e_i_merge" value="" style="endArrow=none;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;strokeWidth=1.1;exitX=1.00;exitY=0.50;entryX=0.50;entryY=0.50;" parent="1" source="i2" target="rightHub" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="509" y="248"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

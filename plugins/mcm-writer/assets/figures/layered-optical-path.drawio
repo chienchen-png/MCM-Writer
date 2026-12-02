@@ -1,0 +1,67 @@
+<mxfile host="app.diagrams.net" agent="MCM Writer Agent" version="24.7.17">
+  <diagram id="layered-optical-path" name="分层介质光路图">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="760" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="air" value="介质 1  n₁" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;rounded=0;fillColor=#F5F5F5;fillOpacity=55;strokeColor=#6c6c6c;strokeWidth=1.5;verticalAlign=top;align=right;spacing=12;fontSize=15;" vertex="1" parent="1" mcmRole="overlay">
+          <mxGeometry x="100" y="90" width="900" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="film" value="薄层  n₂" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;rounded=0;fillColor=#DAE8FC;fillOpacity=55;strokeColor=#6c6c6c;strokeWidth=1.5;verticalAlign=top;align=right;spacing=12;fontSize=15;" vertex="1" parent="1" mcmRole="overlay">
+          <mxGeometry x="100" y="270" width="900" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="base" value="衬底  n₃" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;rounded=0;fillColor=#D5E8D4;fillOpacity=55;strokeColor=#6c6c6c;strokeWidth=1.5;verticalAlign=top;align=right;spacing=12;fontSize=15;" vertex="1" parent="1" mcmRole="overlay">
+          <mxGeometry x="100" y="480" width="900" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="normal" value="法线" style="endArrow=none;html=1;strokeColor=#6c6c6c;strokeWidth=1.2;dashed=1;dashPattern=6 5;fontSize=13;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="520" y="100" as="sourcePoint" />
+            <mxPoint x="520" y="640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="incident" value="入射光" style="endArrow=classic;strokeColor=#E87722;strokeWidth=2;fontSize=14;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="250" y="100" as="sourcePoint" />
+            <mxPoint x="520" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="reflect-1" value="反射光 1" style="endArrow=classic;strokeColor=#E87722;strokeWidth=2;fontSize=14;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="520" y="270" as="sourcePoint" />
+            <mxPoint x="760" y="105" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="refract-1" value="" style="endArrow=classic;strokeColor=#2B579A;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="520" y="270" as="sourcePoint" />
+            <mxPoint x="610" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="reflect-2a" value="" style="endArrow=classic;strokeColor=#2B579A;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="610" y="480" as="sourcePoint" />
+            <mxPoint x="700" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="reflect-2b" value="反射光 2" style="endArrow=classic;strokeColor=#2B579A;strokeWidth=2;fontSize=14;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="270" as="sourcePoint" />
+            <mxPoint x="850" y="110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="thickness" value="厚度 h" style="startArrow=classic;endArrow=classic;strokeColor=#6c6c6c;strokeWidth=1.5;fontSize=14;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="280" as="sourcePoint" />
+            <mxPoint x="180" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="theta-1" value="θ₁" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#E87722;" vertex="1" parent="1">
+          <mxGeometry x="455" y="200" width="45" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="theta-2" value="θ₂" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#2B579A;" vertex="1" parent="1">
+          <mxGeometry x="530" y="300" width="45" height="28" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,9 +1,11 @@
 {
   "version": "0.2.0",
-  "platform": "codex",
+  "platform": "deepseek-harness",
   "desktop_session": "not_tested",
-  "installation": "package_only_not_desktop_install",
-  "verified_files": 511,
+  "installation": "project_suite_applied",
+  "preview_read_only": true,
+  "repeat_changed": 0,
+  "verified_files": 509,
   "entry": true,
   "modules": [
     "mcm-delivery",

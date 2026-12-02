@@ -8,7 +8,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/version-0.2.0-155A5A" alt="Version 0.2.0">
-  <img src="https://img.shields.io/badge/edition-Codex_Desktop-222222" alt="Codex Desktop edition">
+  <img src="https://img.shields.io/badge/edition-DeepSeek_Harness_Desktop-155A5A" alt="DeepSeek Harness Desktop edition">
   <img src="https://img.shields.io/badge/Python-3.9%2B-3776AB" alt="Python 3.9+">
   <img src="https://img.shields.io/badge/LaTeX-XeLaTeX-BB573E" alt="XeLaTeX">
 </p>
@@ -21,7 +21,7 @@
 
 这套工作方法积累自团队参加美赛、国赛、校赛及多轮训练赛的实践，经过实际使用、赛后复盘和队内复用。原 VS Code/Copilot 工程中逐步打磨的技能、模板、图件与操作规范现按三个桌面端分别交付，每个分支都包含完整产品，无需下载其他分支。当前预置写作流程重点面向国赛 A/B 题，并保留 C 题写作参考。
 
-**当前分支为 Codex 桌面版。** 本产品只验收桌面客户端，不将 Codex、CodeBuddy 或 DSH CLI 作为用户安装前提。三端的桌面界面加载与会话验收状态见[适配与验收](docs/桌面端适配与验收.md)。
+**当前分支为 DeepSeek Harness 桌面版。** 将完整套件部署到所选项目的 `.agents/skills/mcm-writer`，通过 AGENTS.md 衔接同一助手和五个内部模块。它是 Skills 资源套件，不安装新的运行时插件。本产品只验收桌面客户端，不将 Codex、CodeBuddy 或 DSH CLI 作为用户安装前提。三端的桌面界面加载与会话验收状态见[适配与验收](docs/桌面端适配与验收.md)。
 
 多轮实战中，团队反复处理过公式与代码不一致、章节修订超出范围、图表分析重复、空间图透视失真、SVG 标注裁剪、组图排版和附录编号等问题。这些经验已经落实到本版的任务规则、辅助脚本、可编辑资源和回归案例中。
 
@@ -310,11 +310,9 @@ python "/安装包路径/scripts/build_tex.py" "./数学建模/LaTeX正文/main.
 
 ```text
 插件包 mcm-writer/
-  plugin.json                  插件身份、展示图标与开赛入口
+  SKILL.md                     DeepSeek 统一技能入口，安装时整体复制包根
   mcm-writer.json               当前桌面平台与套件版本
-  SKILL.md                     统一协作入口
-  skills/mcm-writer/           Codex 版桌面技能入口
-  modules/                     五个内部协作模块
+  modules/                     同一助手按需加载的能力模块
   references/                  写作、绘图、审计和交接规范
   assets/
     branding/                  原创封面与配套图标

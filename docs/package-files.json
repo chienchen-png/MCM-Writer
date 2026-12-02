@@ -468,14 +468,13 @@
   "assets/writing/标题.md": "afa159bc90bb3aac363830e579b240bff71965b721f510a8d442c69d7ae4e33e",
   "assets/writing/范文索引.md": "62c3449cdf4a5d6a2f1e131967a29a3186cfbe4d1bd941d7f37ea8a92776e135",
   "LICENSE": "917a83e6e22df6a1a798e56c626dad373dfd2bf7361e8c36aa7ff89e2fdc455c",
-  "mcm-writer.json": "8c69ee7020cf0085799303eabc46ec1ad39e03a32f13e7e3e034101e52285432",
+  "mcm-writer.json": "5fac1f482a9c1e2cdd4701da2870f7e43cb323b358a7e19d34a4a1cff5032a1a",
   "modules/mcm-delivery/SKILL.md": "7e161bbbebf4605ac748c7a8670a923822d98979066b41c829fa522819790865",
   "modules/mcm-figures/SKILL.md": "958cc60cc5e483c9d5ddd69d0ec80dbb836f59bd2612d7e76aee03328657f4e9",
   "modules/mcm-model-review/SKILL.md": "282041b8537be44b4da7541c498412523abb88beea6a8a8cbaade001d6515143",
   "modules/mcm-paper/SKILL.md": "fa8c91b72674a06ed17d421c7730b7831514daf1d5cc8ed9bf4935483ed590b4",
   "modules/mcm-project/SKILL.md": "3f201e8b4c018286e4d9b0cbf46dedb0e0860be4deb247252795caf84cd7e341",
   "NOTICE.md": "47de124620f4dfae20bf0566202ac9ba62f355301f9560bbcedfc4d62c5b1f9e",
-  "plugin.json": "dd9cd20ba0350959ed6b0fc503cec8e72c63359f95393011c21c47e66fdef1ec",
   "references/mcp-options.json": "609bc3833953c43e89ad49b0f285374b9f77823a2285251c40e715ec422a764c",
   "references/交接.md": "fe3e329473cc1839ce49ddba21aac2f3ef88de752b214c492ca5d0113a5345f5",
   "references/协作路由.md": "08db0b4ddf7be5c89924848c9ef68bd94eee0fe699017784fa39ac2dce9d51ed",
@@ -508,6 +507,5 @@
   "scripts/project_import.py": "1f205b516458287f2eabda04e163639813600f95cfdb0054e2130601b480092c",
   "scripts/validate_drawio.py": "1141469748c824f02351b9fb98d25ff3f0597c825bd818c220b9860ca151a7c3",
   "scripts/workspace.py": "a759779e6194eb2b2f62249bb07027eaeff3bb4ef9e39a86d6f6c65576cbccb4",
-  "SKILL.md": "59ae63510313609b804911c5ad1042cd993de507d1a460ae7112a5cc27651ff8",
-  "skills/mcm-writer/SKILL.md": "af54c4a1909d1bab1cf54a1bee0c91e64f2d395a3decd0ea0b92e56d0a5fb7e5"
+  "SKILL.md": "59ae63510313609b804911c5ad1042cd993de507d1a460ae7112a5cc27651ff8"
 }

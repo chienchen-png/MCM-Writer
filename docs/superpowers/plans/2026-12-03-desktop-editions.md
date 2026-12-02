@@ -33,7 +33,7 @@
 - [x] Update packaging, release checks, README and desktop acceptance instructions.
 - [x] Run regression, isolated suite installation, plot/composition and TeX checks.
 - [x] Create complete WorkBuddy and DeepSeek branches with their own configuration and docs.
-- [ ] Verify asset hashes across branches, push the editions and check CI.
+- [x] Verify asset hashes across branches, push the editions and check CI.
 
 ## Acceptance
 

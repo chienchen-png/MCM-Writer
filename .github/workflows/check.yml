@@ -19,8 +19,8 @@ jobs:
             python: "3.11"
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: ${{ matrix.python }}
       - run: python -X utf8 tools/check_release.py
@@ -29,10 +29,10 @@ jobs:
   plots:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.11"
-      - run: sudo apt-get update && sudo apt-get install -y fonts-noto-cjk texlive-xetex texlive-lang-chinese texlive-latex-extra
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends fonts-noto-cjk texlive-xetex texlive-lang-chinese texlive-latex-extra
       - run: pip install -r plugins/mcm-writer/requirements-spatial.txt -r plugins/mcm-writer/requirements-mcp.txt
       - run: python -X utf8 -m unittest discover -s tests -v

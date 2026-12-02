@@ -15,6 +15,7 @@
   "compile": "通过",
   "desktop": "待客户端实测",
   "marketplace": "isolated local source",
+  "verified_package_files": 506,
   "branding_packaged": true,
   "single_tex_template": true,
   "environment_checked": true,

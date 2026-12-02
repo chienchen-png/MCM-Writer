@@ -1,5 +1,6 @@
 """Install from an isolated local marketplace and exercise the cached plugin."""
 import argparse
+import hashlib
 import json
 import os
 import queue
@@ -90,6 +91,12 @@ def main():
         package = Path(installed["installedPath"])
         report["install"] = (package / "plugin.json").is_file()
         manifest = json.loads((package / "plugin.json").read_text(encoding="utf8"))
+        expected = json.loads((ROOT / "docs/package-files.json").read_text(encoding="utf8"))
+        for name, checksum in expected.items():
+            path = package / name
+            if not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest() != checksum:
+                raise RuntimeError("安装包与已审发布文件不符 " + name)
+        report["verified_package_files"] = len(expected)
         interface = manifest["extensions"]["com.openai"]["interface"]
         report["branding_packaged"] = all((package / interface[key]).is_file() for key in ("logo", "composerIcon")) and (package / "assets/branding/cover.png").is_file()
         if not report["branding_packaged"]:

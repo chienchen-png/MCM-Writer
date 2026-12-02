@@ -32,7 +32,7 @@
 - [x] Add desktop edition metadata, read-only checks and a preview-first project installer.
 - [x] Update packaging, release checks, README and desktop acceptance instructions.
 - [x] Run regression, isolated suite installation, plot/composition and TeX checks.
-- [ ] Create complete WorkBuddy and DeepSeek branches with their own configuration and docs.
+- [x] Create complete WorkBuddy and DeepSeek branches with their own configuration and docs.
 - [ ] Verify asset hashes across branches, push the editions and check CI.
 
 ## Acceptance

@@ -7,7 +7,7 @@ import time
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from file_ops import atomic_write, file_lock
-from process_ops import run_capture
+from process_ops import run_capture, configure_stdio
 
 
 def log_issues(log):
@@ -117,6 +117,7 @@ def compile_locked(main, executable):
 
 
 if __name__ == "__main__":
+    configure_stdio()
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("main", type=Path)
     parser.add_argument("--engine", default="xelatex")

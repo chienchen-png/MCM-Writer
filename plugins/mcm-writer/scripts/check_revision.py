@@ -4,6 +4,7 @@ import difflib
 import json
 import re
 from pathlib import Path
+from process_ops import configure_stdio
 
 
 MATH = re.compile(
@@ -37,6 +38,7 @@ def check_revision(before, after, ranges, preserve_numbers=True):
 
 
 if __name__ == "__main__":
+    configure_stdio()
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--before", required=True, type=Path)
     parser.add_argument("--after", required=True, type=Path)

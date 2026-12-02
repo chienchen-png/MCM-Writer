@@ -5,6 +5,7 @@ import math
 import re
 import xml.etree.ElementTree as ET
 from pathlib import Path
+from process_ops import configure_stdio
 
 
 def inspect_svg(path, expected=()):
@@ -51,6 +52,7 @@ def inspect_svg(path, expected=()):
 
 
 if __name__ == "__main__":
+    configure_stdio()
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("svg", type=Path)
     parser.add_argument("--expect", action="append", default=[])

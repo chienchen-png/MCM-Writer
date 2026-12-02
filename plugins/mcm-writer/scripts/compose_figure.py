@@ -7,6 +7,7 @@ import re
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from file_ops import atomic_write, file_lock
+from process_ops import configure_stdio
 from inspect_svg import inspect_svg
 from workspace import load, parent_project, resolve_resource
 
@@ -65,6 +66,7 @@ def compose_locked(out, layout, panels, template, project):
 
 
 if __name__ == "__main__":
+    configure_stdio()
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--output", required=True, type=Path)
     p.add_argument("--layout", choices=tuple(path.stem for path in sorted(LAYOUTS.glob("*.drawio"))), default="main-side")

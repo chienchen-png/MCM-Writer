@@ -8,6 +8,7 @@ import sys
 import warnings
 from pathlib import Path
 from file_ops import atomic_write, file_lock
+from process_ops import configure_stdio
 from plot_catalog import PLOTS, load_catalog, recommend, get_type
 from plot_inputs import read_spec
 
@@ -163,6 +164,7 @@ def main():
 
 
 if __name__ == "__main__":
+    configure_stdio()
     try:
         main()
     except (ValueError, OSError, KeyError, TypeError, ImportError) as error:

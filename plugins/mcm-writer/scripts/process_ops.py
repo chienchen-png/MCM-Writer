@@ -2,6 +2,13 @@
 import os
 import signal
 import subprocess
+import sys
+
+
+def configure_stdio():
+    for stream in (sys.stdin, sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf8")
 
 
 def run_capture(command, *, timeout, cwd=None, env=None, input=None):

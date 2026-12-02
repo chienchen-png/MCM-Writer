@@ -4,6 +4,7 @@ import json
 import re
 from pathlib import Path
 from file_ops import atomic_write, file_lock
+from process_ops import configure_stdio
 
 ASSETS = Path(__file__).resolve().parents[1] / "assets"
 DIRS = ("赛题原文", "建模思路", "编程计算结果", "论文草稿/分章节", "论文草稿/图表", "LaTeX正文", "提交材料", "项目资源")
@@ -243,6 +244,7 @@ def main():
 
 
 if __name__ == "__main__":
+    configure_stdio()
     try:
         main()
     except (OSError, ValueError) as error:

@@ -134,4 +134,6 @@ def main() -> int:
 
 
 if __name__ == "__main__":
+    from process_ops import configure_stdio
+    configure_stdio()
     sys.exit(main())

@@ -35,7 +35,7 @@ class Workflows(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
-        self.base = Path(self.temp.name) / "含 空格"
+        self.base = Path(self.temp.name).resolve() / "含 空格"
         self.base.mkdir()
 
     def test_init_resume_and_custom_resources(self):
@@ -80,6 +80,13 @@ class Workflows(unittest.TestCase):
         self.assertEqual(result["libraries"], {})
         run("library", self.base, "--kind", "范文", "--source", knowledge / "文献库/范文存档")
         self.assertIn("范文", json.loads(run("status", self.base))["libraries"])
+
+    def test_cli_json_uses_utf8_on_non_chinese_windows(self):
+        result = subprocess.run([sys.executable, str(PACKAGE / "scripts/workspace.py"), "init", str(self.base)],
+                                env={**os.environ, "PYTHONUTF8": "0", "PYTHONIOENCODING": "cp1252"},
+                                capture_output=True, encoding="utf8")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(json.loads(result.stdout)["root"], str(self.base / "数学建模"))
 
     def test_workspace_rejects_mutations_inside_installed_package(self):
         from workspace import main

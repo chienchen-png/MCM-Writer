@@ -145,7 +145,7 @@ class SuiteInstallation(unittest.TestCase):
         before = receipt.read_bytes()
         (self.source / "new.txt").write_text("new", encoding="utf8")
         def write(path, content):
-            if path == rules:
+            if path.resolve() == rules.resolve():
                 raise OSError("fixture disk failure")
             return atomic_write(path, content)
         with patch("install_desktop.atomic_write", side_effect=write), self.assertRaises(OSError):

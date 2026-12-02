@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "platform": "codex",
+  "desktop_session": "not_tested",
+  "installation": "package_only_not_desktop_install",
+  "verified_files": 511,
+  "entry": true,
+  "modules": [
+    "mcm-delivery",
+    "mcm-figures",
+    "mcm-model-review",
+    "mcm-paper",
+    "mcm-project"
+  ],
+  "cli_required": false,
+  "check_did_not_register_project": true,
+  "single_template": true,
+  "composition": true,
+  "compile": true
+}

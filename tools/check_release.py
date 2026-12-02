@@ -26,7 +26,7 @@ def check(root):
     package = root / "plugins/mcm-writer"
     files = public_files(root)
     errors = []
-    for name in ("LICENSE", ".gitattributes", "README.md", ".agents/plugins/marketplace.json",
+    for name in ("LICENSE", ".gitattributes", "README.md",
                  "plugins/mcm-writer/LICENSE", "plugins/mcm-writer/NOTICE.md"):
         if not (root / name).is_file():
             errors.append("Missing release file: " + name)
@@ -71,16 +71,28 @@ def check(root):
               for path in files if path.is_relative_to(package)}
     if expected != actual:
         errors.append("Package differs from reviewed SHA-256 inventory")
-    manifest = json.loads((package / "plugin.json").read_text(encoding="utf8"))
-    marketplace = json.loads((root / ".agents/plugins/marketplace.json").read_text(encoding="utf8"))
+    manifest = json.loads((package / "mcm-writer.json").read_text(encoding="utf8"))
     if manifest.get("name") != "mcm-writer" or not re.fullmatch(r"\d+\.\d+\.\d+", manifest.get("version", "")):
         errors.append("Plugin name or release version is invalid")
-    if marketplace.get("name") != "mcm-tools" or len(marketplace.get("plugins", [])) != 1:
-        errors.append("Marketplace must expose the single mcm-writer plugin")
-    elif marketplace["plugins"][0].get("source") != {"source": "local", "path": "./plugins/mcm-writer"}:
-        errors.append("Marketplace does not point to the bundled plugin")
-    if {path.parent.name for path in (package / "skills").glob("*/SKILL.md")} != SKILLS:
-        errors.append("The five supported Skill entrypoints are incomplete")
+    if manifest.get("client") != "desktop" or manifest.get("platform") not in {"codex", "workbuddy", "deepseek-harness"}:
+        errors.append("Unknown desktop edition")
+    if manifest.get("platform") == "codex":
+        marketplace = json.loads((root / ".agents/plugins/marketplace.json").read_text(encoding="utf8"))
+        plugin = json.loads((package / "plugin.json").read_text(encoding="utf8"))
+        if marketplace.get("name") != "mcm-tools" or len(marketplace.get("plugins", [])) != 1:
+            errors.append("Marketplace must expose the single mcm-writer plugin")
+        elif marketplace["plugins"][0].get("source") != {"source": "local", "path": "./plugins/mcm-writer"}:
+            errors.append("Marketplace does not point to the bundled plugin")
+        if plugin.get("version") != manifest["version"] or plugin.get("extensions", {}).get("com.openai", {}).get("onboardingSkill") != "./skills/mcm-writer/SKILL.md":
+            errors.append("Codex must start the unified entry at the current edition version")
+        if {p.parent.name for p in (package / "skills").glob("*/SKILL.md")} != {"mcm-writer"}:
+            errors.append("Codex must expose one unified skill")
+    elif (package / "plugin.json").exists() or (root / ".agents/plugins/marketplace.json").exists():
+        errors.append("Non-Codex desktop edition contains a Codex installation entry")
+    if {path.parent.name for path in (package / "modules").glob("*/SKILL.md")} != SKILLS:
+        errors.append("The five internal modules are incomplete")
+    if not (package / "SKILL.md").is_file() or not (package / "references/协作路由.md").is_file():
+        errors.append("Unified entry or handoff contract is missing")
     if (root / "LICENSE").read_bytes() != (package / "LICENSE").read_bytes():
         errors.append("Repository and plugin licenses differ")
     readme = (root / "README.md").read_text(encoding="utf8")

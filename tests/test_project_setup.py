@@ -19,7 +19,7 @@ from project_health import command_check, summarize_mcp, summarize_plugins, insp
 
 class OnboardingInstructions(unittest.TestCase):
     def test_setup_guidance_preserves_user_choices(self):
-        skill = (PACKAGE / "skills/mcm-project/SKILL.md").read_text(encoding="utf8")
+        skill = (PACKAGE / "modules/mcm-project/SKILL.md").read_text(encoding="utf8")
         reference = (PACKAGE / "references/项目部署与环境.md").read_text(encoding="utf8")
         readme = (PACKAGE.parents[1] / "README.md").read_text(encoding="utf8")
         for document in (skill, reference, readme):
@@ -171,18 +171,18 @@ class EnvironmentChecks(unittest.TestCase):
         self.assertEqual([row["name"] for row in result["plugins"]], ["mcm-writer"])
         self.assertNotIn("secret", json.dumps(result))
 
-    def test_failed_inventory_does_not_echo_credentials(self):
-        from project_health import codex_inventory
-        result = subprocess.CompletedProcess(["codex"], 1, "TOKEN=secret", "Authorization: secret")
-        with patch("project_health.shutil.which", return_value="codex"), patch("project_health.run_capture", return_value=result):
-            report = codex_inventory("mcp", Path.cwd())
-        self.assertEqual(report["status"], "failed")
-        self.assertNotIn("secret", json.dumps(report))
+    def test_desktop_inventory_never_reads_private_configuration(self):
+        from project_health import desktop_inventory
+        with patch("project_health.run_capture") as command:
+            report = desktop_inventory({"platform": "workbuddy"}, ["papers"])
+        command.assert_not_called()
+        self.assertEqual(report["mcp"]["status"], "client_check_required")
+        self.assertNotIn("token", json.dumps(report).lower())
 
     def test_environment_report_is_read_only_without_save(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
-            with patch("project_health.command_check", return_value={"status": "missing"}), patch("project_health.python_packages", return_value={}), patch("project_health.codex_inventory", return_value={"status": "missing"}), patch("project_health.font_check", return_value={"status": "missing"}):
+            with patch("project_health.command_check", return_value={"status": "missing"}), patch("project_health.python_packages", return_value={}), patch("project_health.font_check", return_value={"status": "missing"}):
                 result = inspect_environment(root)
             self.assertIn("python", result)
             self.assertEqual(list(root.iterdir()), [])

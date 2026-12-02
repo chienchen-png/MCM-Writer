@@ -1,0 +1,8 @@
+{
+  "name": "mcm-writer",
+  "version": "0.2.0",
+  "platform": "codex",
+  "client": "desktop",
+  "entry": "SKILL.md",
+  "modules": ["mcm-project", "mcm-model-review", "mcm-paper", "mcm-figures", "mcm-delivery"]
+}

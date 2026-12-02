@@ -3,7 +3,7 @@ name: mcm-figures
 description: 按数据结构与论证目标选图，生成科研数据图与示意图，编写绘图清单、编辑 SVG、原生组图或 Draw.io 组装并检查。
 ---
 
-按请求选择设计、制图、编辑原件、组图或导出。先读 assets/gallery.md，并检查项目资源/figures、examples 的覆盖。示意图选母版，定量数据图按变量和必要比较关系选型；空间截面使用统一坐标投影。默认白底，版式、色彩与前章一致。
+先遵循 references/协作路由.md 的统一交接合同，再按请求选择设计、制图、编辑原件、组图或导出。先读 assets/gallery.md，并检查项目资源/figures、examples 的覆盖。示意图选母版，定量数据图按变量和必要比较关系选型；空间截面使用统一坐标投影。默认白底，版式、色彩与前章一致。
 
 逻辑图查 assets/logic/catalog.json，科学示意沿用 assets/figures。数据图先读 references/数据图选型.md，再用 scripts/plot_data.py list 或 recommend 按目标、变量类型与数量、分组和数据结构查索引。show ID 核对输入合同并查看本版参数化预览，必要时再看原配方变体。65 条索引中只有带 engine 的 35 类可执行，其他是保留的选型思路。数据的科学角色优先于 CSV 列数。
 

@@ -207,14 +207,17 @@ class Workflows(unittest.TestCase):
             self.assertTrue((root / ref).is_file(), ref)
         self.assertEqual(len(list((root / "figures").glob("*.drawio"))), 16)
         self.assertEqual(len(list((root / "examples").glob("*.drawio"))), 12)
-        self.assertEqual(len(list((PACKAGE / "skills").glob("*/SKILL.md"))), 5)
+        self.assertEqual(len(list((PACKAGE / "modules").glob("*/SKILL.md"))), 5)
+        self.assertTrue((PACKAGE / "SKILL.md").is_file())
         for path in (root / "figures").glob("*.drawio"):
             self.assertTrue((root / "previews" / path.with_suffix(".png").name).is_file())
             self.assertGreater(len(list(ET.parse(path).iter("mxCell"))), 2)
 
     def test_single_tex_template_and_packaged_branding(self):
         self.assertFalse((PACKAGE / "assets/competition/main.tex").exists())
-        interface = json.loads((PACKAGE / "plugin.json").read_text(encoding="utf8"))["extensions"]["com.openai"]["interface"]
+        interface = {"composerIcon": "./assets/branding/icon.png", "logo": "./assets/branding/icon.png"}
+        if (PACKAGE / "plugin.json").is_file():
+            interface = json.loads((PACKAGE / "plugin.json").read_text(encoding="utf8"))["extensions"]["com.openai"]["interface"]
         for key in ("composerIcon", "logo"):
             asset = PACKAGE / interface[key]
             data = asset.read_bytes()

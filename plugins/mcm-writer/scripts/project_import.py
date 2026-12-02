@@ -10,7 +10,7 @@ from file_ops import atomic_write
 from workspace import DIRS, inside, project_lock
 
 PACKAGE = Path(__file__).resolve().parents[1]
-EXCLUDED = {".git", ".codex", ".mcm", ".venv", "venv", "node_modules", "__pycache__", ".env", "auth.json", "credentials.json", "id_rsa", "id_ed25519"}
+EXCLUDED = {".git", ".codex", ".codebuddy", ".dsh", ".agents", ".mcm", ".venv", "venv", "node_modules", "__pycache__", ".env", "auth.json", "credentials.json", "id_rsa", "id_ed25519"}
 DESTINATIONS = {Path(name).parts[0] for name in DIRS}
 
 

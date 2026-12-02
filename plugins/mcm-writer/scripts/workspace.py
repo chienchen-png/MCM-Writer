@@ -180,7 +180,7 @@ def main():
     parser.add_argument("--apply", action="store_true", help="Copy the explicitly mapped files; import defaults to preview")
     parser.add_argument("--save", action="store_true", help="Save an environment report in the registered project")
     parser.add_argument("--tex-smoke", action="store_true", help="Compile the default template in a temporary directory")
-    parser.add_argument("--probe-mcp", action="append", default=[], metavar="NAME", help="Initialize and list tools of one selected configured server")
+    parser.add_argument("--probe-mcp", action="append", default=[], metavar="NAME", help="List a selected service for desktop client verification; never starts it")
     args = parser.parse_args()
     path = args.path.resolve()
     if args.action not in ("doctor", "status", "resolve") and path.is_relative_to(ASSETS.parent):

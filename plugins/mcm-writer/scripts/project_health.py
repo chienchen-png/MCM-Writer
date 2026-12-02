@@ -106,30 +106,14 @@ def summarize_plugins(data):
     return {"status": "checked", "plugins": rows}
 
 
-def codex_inventory(kind, directory, probes=()):
-    executable = shutil.which("codex")
-    if not executable:
-        return {"status": "missing"}
-    try:
-        result = run_capture([executable, kind, "list", "--json"], cwd=directory, timeout=20)
-        if result.returncode:
-            return {"status": "failed", "exit_code": result.returncode}
-        raw = json.loads(result.stdout)
-        report = summarize_mcp(raw) if kind == "mcp" else summarize_plugins(raw)
-        if kind == "mcp" and probes:
-            from mcp_health import probe_server
-            by_name = {entry["name"]: entry for entry in raw}
-            for name in probes:
-                record = next((row for row in report["servers"] if row["name"] == name), None)
-                if record is None:
-                    report.setdefault("probes", []).append({"name": name, "connection": "not_configured"})
-                else:
-                    record.update(probe_server(by_name[name], directory))
-        return report
-    except subprocess.TimeoutExpired:
-        return {"status": "timeout"}
-    except (OSError, ValueError, TypeError):
-        return {"status": "failed", "reason": "inventory_unavailable_or_unsupported_format"}
+def desktop_inventory(edition, probes=()):
+    return {
+        "client": {"status": "client_check_required", "platform": edition["platform"],
+                   "surface": "desktop", "cli_required": False},
+        "plugins": {"status": "client_check_required", "entry": "mcm-writer"},
+        "mcp": {"status": "client_check_required", "servers": [],
+                "probes": [{"name": name, "connection": "client_check_required"} for name in probes]},
+    }
 
 
 def font_check():
@@ -192,17 +176,19 @@ def inspect_environment(directory, tex_smoke=False, probes=()):
     directory = Path(directory).resolve(strict=True)
     if not directory.is_dir():
         raise ValueError("Environment check requires an existing directory")
-    manifest = json.loads((PACKAGE / "plugin.json").read_text(encoding="utf8"))
+    manifest = json.loads((PACKAGE / "mcm-writer.json").read_text(encoding="utf8"))
+    desktop = desktop_inventory(manifest, probes)
     return {"version": 1, "checked_at": datetime.now(timezone.utc).isoformat(), "platform": platform.system(),
             "plugin_package": {"name": manifest["name"], "version": manifest["version"],
-                               "skills": sorted(path.parent.name for path in (PACKAGE / "skills").glob("*/SKILL.md")),
+                               "entry": "mcm-writer",
+                               "skills": sorted(path.parent.name for path in (PACKAGE / "modules").glob("*/SKILL.md")),
                                "default_template": (PACKAGE / "assets/latex/main.tex").is_file()},
             "python": {"status": "available" if sys.version_info >= (3, 9) else "upgrade_required",
                        "version": platform.python_version(), "executable": sys.executable,
                        "virtual_environment": sys.prefix != sys.base_prefix},
             "pip": command_check(sys.executable, ["-m", "pip", "--version"]),
-            "git": command_check("git"), "codex": command_check("codex"),
+            "git": command_check("git"), "desktop_client": desktop["client"],
             "packages": python_packages(), "chinese_fonts": font_check(),
             "latex": tex_check(directory, tex_smoke), "drawio": drawio_check(),
-            "plugins": codex_inventory("plugin", directory), "mcp": codex_inventory("mcp", directory, probes),
+            "plugins": desktop["plugins"], "mcp": desktop["mcp"],
             "actions": {"installed_dependencies": False, "changed_configuration": False, "queried_literature": False}}

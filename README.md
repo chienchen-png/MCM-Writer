@@ -1,14 +1,14 @@
-# MCM Writer · 数学建模论文写作插件
+# MCM Writer · 数学建模论文协作助手
 
-> 从建模思路到论文成稿，让团队积累的写作方法、科研图件和交接规范在 Codex 中继续复用。
+> 从建模思路到论文成稿，让团队积累的写作方法、科研图件和交接规范在桌面智能体中继续复用。
 >
-> **5 大 Skill · 40 份 Draw.io 母版 · 35 类数据图入口 · 9 套组图版式 · 建模审计 · LaTeX 编译**
+> **1 个统一入口 · 5 个协作模块 · 40 份 Draw.io 母版 · 35 类数据图入口 · 9 套组图版式**
 
 ![MCM Writer 数学建模与论文写作插件封面](plugins/mcm-writer/assets/branding/cover.png)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-0.1.0-155A5A" alt="Version 0.1.0">
-  <img src="https://img.shields.io/badge/platform-Codex-222222" alt="Codex">
+  <img src="https://img.shields.io/badge/version-0.2.0-155A5A" alt="Version 0.2.0">
+  <img src="https://img.shields.io/badge/edition-Codex_Desktop-222222" alt="Codex Desktop edition">
   <img src="https://img.shields.io/badge/Python-3.9%2B-3776AB" alt="Python 3.9+">
   <img src="https://img.shields.io/badge/LaTeX-XeLaTeX-BB573E" alt="XeLaTeX">
 </p>
@@ -17,9 +17,11 @@
 
 ## 项目定位
 
-**MCM Writer 是面向数学建模团队的论文协作插件。** 建模手提供模型和符号，编程手提供程序与结果，写作手借助 Codex 将这些材料组织成有推导、有证据、有图表的论文，并持续完成审阅、修订、排版和交付。
+**MCM Writer 是面向数学建模团队的论文协作助手。** 建模手提供模型和符号，编程手提供程序与结果，写作手借助同一助手将这些材料组织成有推导、有证据、有图表的论文，并持续完成审阅、修订、排版和交付。用户只需描述本轮任务，助手按需衔接内部模块。
 
-这套工作方法积累自团队参加美赛、国赛、校赛及多轮训练赛的实践，经过实际使用、赛后复盘和队内复用。本次将原 VS Code/Copilot 工程中逐步打磨的技能、模板、图件与操作规范迁移为 Codex 插件，让这些经验可以随安装包调用，在新的比赛目录继续使用。当前预置写作流程重点面向国赛 A/B 题，并保留 C 题写作参考。
+这套工作方法积累自团队参加美赛、国赛、校赛及多轮训练赛的实践，经过实际使用、赛后复盘和队内复用。原 VS Code/Copilot 工程中逐步打磨的技能、模板、图件与操作规范现按三个桌面端分别交付，每个分支都包含完整产品，无需下载其他分支。当前预置写作流程重点面向国赛 A/B 题，并保留 C 题写作参考。
+
+**当前分支为 Codex 桌面版。** 本产品只验收桌面客户端，不将 Codex、CodeBuddy 或 DSH CLI 作为用户安装前提。三端的桌面界面加载与会话验收状态见[适配与验收](docs/桌面端适配与验收.md)。
 
 多轮实战中，团队反复处理过公式与代码不一致、章节修订超出范围、图表分析重复、空间图透视失真、SVG 标注裁剪、组图排版和附录编号等问题。这些经验已经落实到本版的任务规则、辅助脚本、可编辑资源和回归案例中。
 
@@ -36,29 +38,30 @@
 
 ## 五大 Skill 架构
 
-五个 Skill 按任务调用，共用写作规则、资源库和工程脚本。用户可以直接用自然语言描述目标。
+五个模块共同组成一个 MCM Writer 助手，共用写作规则、资源库、当前正稿与项目状态。统一入口先定位材料，再进入本轮需要的模块；模块间交接来源、符号、结果和待补项，不要求用户逐一调用。完整规则见[统一入口](plugins/mcm-writer/SKILL.md)和[协作路由](plugins/mcm-writer/references/协作路由.md)。
 
 | 模块 | Skill | 主要工作 | 典型交付 |
 |---|---|---|---|
-| **环境检查与项目部署** | [`mcm-project`](plugins/mcm-writer/skills/mcm-project/SKILL.md) | 检查环境与服务，部署或接管比赛目录，按清单迁移资料，续接项目与定位正稿 | 环境报告、中文比赛目录、资料迁移记录与正稿路径 |
-| **模型与结果审计** | [`mcm-model-review`](plugins/mcm-writer/skills/mcm-model-review/SKILL.md) | 对照题目、模型、代码和结果，检查物理边界、目标约束、终止判据、检验与灵敏度需求 | 有出处的审计意见、计算与验证需求清单 |
-| **论文写作与精修** | [`mcm-paper`](plugins/mcm-writer/skills/mcm-paper/SKILL.md) | 大纲与分章写作，摘要、假设及总结，范文学习，字段级修订，图表互补分析 | 指定章节正稿、精确修订与待补项 |
-| **科研图件与组图** | [`mcm-figures`](plugins/mcm-writer/skills/mcm-figures/SKILL.md) | 图型选用、绘图需求、母版复用、SVG 编辑、Draw.io 组图和视觉检查 | 绘图需求单、独立图件、可编辑组图 |
-| **排版与最终交付** | [`mcm-delivery`](plugins/mcm-writer/skills/mcm-delivery/SKILL.md) | LaTeX 转写、编译诊断、图表引用与文献核查、附录编号、提交材料索引 | LaTeX 正稿、PDF、诊断与提交清单 |
+| **环境检查与项目部署** | [`mcm-project`](plugins/mcm-writer/modules/mcm-project/SKILL.md) | 检查环境与服务，部署或接管比赛目录，按清单迁移资料，续接项目与定位正稿 | 环境报告、中文比赛目录、资料迁移记录与正稿路径 |
+| **模型与结果审计** | [`mcm-model-review`](plugins/mcm-writer/modules/mcm-model-review/SKILL.md) | 对照题目、模型、代码和结果，检查物理边界、目标约束、终止判据、检验与灵敏度需求 | 有出处的审计意见、计算与验证需求清单 |
+| **论文写作与精修** | [`mcm-paper`](plugins/mcm-writer/modules/mcm-paper/SKILL.md) | 大纲与分章写作，摘要、假设及总结，范文学习，字段级修订，图表互补分析 | 指定章节正稿、精确修订与待补项 |
+| **科研图件与组图** | [`mcm-figures`](plugins/mcm-writer/modules/mcm-figures/SKILL.md) | 图型选用、绘图需求、母版复用、SVG 编辑、Draw.io 组图和视觉检查 | 绘图需求单、独立图件、可编辑组图 |
+| **排版与最终交付** | [`mcm-delivery`](plugins/mcm-writer/modules/mcm-delivery/SKILL.md) | LaTeX 转写、编译诊断、图表引用与文献核查、附录编号、提交材料索引 | LaTeX 正稿、PDF、诊断与提交清单 |
 
 ### mcm-project 的两项任务
 
 | 任务 | 具体内容 | 执行入口 |
 |---|---|---|
-| **检查环境** | Python、pip、Git、Codex、绘图库、中文字体、XeLaTeX 与宏包、Draw.io、插件和 MCP；可选实际编译与选定 MCP 握手 | workspace.py doctor |
+| **检查环境** | Python、pip、Git、绘图库、中文字体、XeLaTeX 与宏包、Draw.io 和套件完整性；当前桌面端加载与 MCP 在客户端核实 | workspace.py doctor |
 | **部署项目与迁移资料** | 创建或接管比赛目录，部署论文模板，挂接资源，预览并复制资料，登记当前正稿 | workspace.py init / adopt / import / library / bind |
 
 首次使用先只读检查，再询问是否补齐工具，以及直接在当前项目工作、原地登记管理还是新建规范目录。用户确认后才执行所选项，未答复就保持现状。迁移资料另行确认来源与目标。具体命令与交互见[项目部署与环境](plugins/mcm-writer/references/项目部署与环境.md)。
 
-### 四层工程支撑
+### 统一入口与四层工程支撑
 
 ```text
-任务层   skills/       五大 Skill，按本轮交付目标调用
+入口层   SKILL.md      同一助手的任务识别与协作入口
+任务层   modules/     五个内部能力模块，按本轮交付目标读取
 规则层   references/   写作规范、图形选型、审计与团队交接约定
 资源层   assets/       母版、论文实图、组图版式、风格模板、LaTeX 源文件
 执行层   scripts/      项目初始化、资源定位、SVG 检查、组图、修订比对、编译
@@ -176,7 +179,7 @@
 | [中文 LaTeX 模板](plugins/mcm-writer/assets/latex) | 唯一 `main.tex` 入口与分章文件，公式编号、中文附录编号 | 确认新建并采用预置模板后部署，按本场需要填写正文和格式 |
 | [范文索引](plugins/mcm-writer/assets/writing/范文索引.md) | 原知识库 A/B/C 各 3 篇的阅读索引与学习重点 | 挂接本地范文库，按章节学习开头、推导、结果分析和总结的写法 |
 
-**预置资源都可以保留、编辑或替换。** 对 Codex 说“将 A 题写作模板复制到本场，按我们队的风格修改”，它会将副本放入 `数学建模/项目资源/writing/`。后续优先使用该副本。整套团队图库、范文库和现有 LaTeX 工程也可以登记现有路径。
+**预置资源都可以保留、编辑或替换。** 对助手说“将 A 题写作模板复制到本场，按我们队的风格修改”，它会将副本放入 `数学建模/项目资源/writing/`。后续优先使用该副本。整套团队图库、范文库和现有 LaTeX 工程也可以登记现有路径。
 
 ### 原工程资源怎样保留
 
@@ -199,46 +202,44 @@
 
 ## 快速开始
 
-### 1. 把这段话发给 Codex，检查并引导部署
+### 1. 选择你的桌面客户端
 
-在你准备存放比赛资料的文件夹打开具备联网与终端执行能力的 Codex，将下面的提示词交给它。
+三个分支各自包含完整产品，下载其中一个即可，不需要拼接文件。
+
+| 桌面客户端 | 完整分支 | 下载 | 入口形式 |
+|---|---|---|---|
+| Codex | [codex](https://github.com/chienchen-png/MCM-Writer/tree/codex) | [分支 ZIP](https://github.com/chienchen-png/MCM-Writer/archive/refs/heads/codex.zip) | 一个插件中的统一 MCM Writer 入口 |
+| WorkBuddy | [workbuddy](https://github.com/chienchen-png/MCM-Writer/tree/workbuddy) | [分支 ZIP](https://github.com/chienchen-png/MCM-Writer/archive/refs/heads/workbuddy.zip) | 一个完整技能套件，部署至 .codebuddy/skills/mcm-writer |
+| DeepSeek Harness | [deepseek-harness](https://github.com/chienchen-png/MCM-Writer/tree/deepseek-harness) | [分支 ZIP](https://github.com/chienchen-png/MCM-Writer/archive/refs/heads/deepseek-harness.zip) | 一个完整技能套件，部署至 .agents/skills/mcm-writer |
+
+### 2. 将对应提示词交给桌面助手
+
+**Codex 桌面端**
 
 ```text
-请从 https://github.com/chienchen-png/MCM-Writer 安装 MCM Writer Codex 插件，我准备用它开展 A 题数学建模。
-
-请先确认本机 Codex CLI 与 Python，读取仓库的新版插件说明。缺少前置工具时先问我是否安装及安装位置。具备条件后通过插件源机制添加该 GitHub 仓库，安装 mcm-writer@mcm-tools，并核对五个 Skill 与随包模板。
-
-安装后请告诉我实际安装状态。若需要新会话加载插件，先给出启动指令。插件可用后调用 mcm-project，只读检查 Python、绘图库、中文字体、LaTeX、Draw.io、插件和 MCP，区分必需缺项与可选项。
-
-检查后先问我是否安装缺少的工具，以及使用现有环境还是项目虚拟环境。再问我选择直接在当前项目工作并保持结构、不建管理状态，原地登记管理，还是在指定位置新建规范目录。列明完整目标路径，等待我答复后再执行。我选择新建并使用预置模板后，再部署唯一的 LaTeX 主文件。需要挂接或复制已有资料时，另行确认来源、目标和范围。试编译、连接 MCP 和保存环境报告也按我的选择执行，未确认的事项先不做。
+请读取 https://github.com/chienchen-png/MCM-Writer 的 codex 分支，为我部署 MCM Writer。只使用桌面端插件流程，不要求安装 Codex CLI。先说明下载位置和操作范围，缺少前置工具时先问我，等待答复后再处理。下载后在桌面端打开该仓库，按 README 和官方桌面插件源说明完成安装，需要我操作界面时指出具体步骤。核对统一 mcm-writer 入口、五个内部模块和完整资源，安装状态以当前桌面端实际显示为准。
+安装完成后由 MCM Writer 接续本轮任务。先检查环境，再问我是在当前项目工作并保持结构、不建管理状态，原地登记管理，还是在指定目标新建目录。等待确认后才安装依赖、部署模板或迁移资料，不把安装插件视为同意以上操作。
 ```
 
-GitHub 插件源采用下方命令安装。离线开发时也可将源地址替换为本地仓库的绝对路径。
+Codex 版保留仓库级 `.agents/plugins/marketplace.json`。在桌面端打开下载的 `codex` 分支仓库并重启客户端后，按官方说明在插件目录选择 `mcm-tools` 来源，安装 MCM Writer，再打开比赛工作区。菜单是否可用与实际加载需在本机核对，依据见 [OpenAI 桌面插件源说明](https://developers.openai.com/plugins/build/plugins)。
 
-<details>
-<summary><b>手动安装命令与本地候选版安装</b></summary>
+**WorkBuddy 桌面端**
 
-GitHub 新版发布后，可以直接添加插件源并安装，无需先将整套比赛工程下载到工作目录。
-
-```sh
-codex plugin marketplace add chienchen-png/MCM-Writer
-codex plugin add mcm-writer@mcm-tools
-codex plugin list --json
+```text
+请读取 https://github.com/chienchen-png/MCM-Writer 的 workbuddy 分支，为当前工作区部署完整 MCM Writer 技能套件，不使用 Code CLI。先确认下载位置、比赛工作区和 Python，缺少前置工具时先问我。读取桌面部署说明，运行 install_desktop.py --project 工作区路径只读预览，告诉我套件目标目录以及 CODEBUDDY.md 中将新增的指令。等待我确认后再加 --apply，不覆盖已有规则或用户修改。
+完成后核对当前桌面会话是否发现统一的 mcm-writer，再由它按需衔接五个内部模块。安装套件后先检查环境，再问我项目使用方式、依赖安装和资料迁移的范围，不自动登记管理或新建比赛。
 ```
 
-本地候选版请在本 README 所在的 `mcm-writer-codex/` 目录执行。
+**DeepSeek Harness 桌面端**
 
-```sh
-codex plugin marketplace add .
-codex plugin add mcm-writer@mcm-tools
-codex plugin list --json
+```text
+请读取 https://github.com/chienchen-png/MCM-Writer 的 deepseek-harness 分支，为当前桌面工作区部署完整 MCM Writer 技能套件，不安装新的运行时插件或 CLI。先确认下载位置、工作区根和 Python，缺少前置工具时先问我。读取桌面部署说明，运行 install_desktop.py --project 工作区路径只读预览，说明 .agents/skills/mcm-writer 和 AGENTS.md 的变化。若工作区位于 Git 仓库子目录，请先确认实际技能发现根。等待我确认后再加 --apply，保留已有指令和修改。
+完成后在当前桌面端核对 mcm-writer 是否加载。以同一个助手使用五个内部模块、当前正稿和来源文件。先检查环境，再询问依赖、目录和资料安排，等待答复后执行，不将 .agents 目录当作自动协作或授权机制。
 ```
 
-安装后打开新的 Codex 会话。自建 GitHub 插件源的用法见 [OpenAI 官方打包说明](https://developers.openai.com/plugins/build/plugins)，CLI 命令见[官方命令说明](https://learn.chatgpt.com/docs/developer-commands)。官方目录收录作为后续发布渠道，当前采用自建插件源。
+完整部署步骤、升级冲突处理与桌面验收场景见[桌面端部署](docs/桌面端部署.md)。
 
-</details>
-
-### 2. 一句话开赛，或接管已有工程
+### 3. 一句话开赛，或接管已有工程
 
 ```text
 在这里开始一场数学建模比赛，选 A 题，使用预置论文模板。
@@ -252,7 +253,7 @@ codex plugin list --json
 
 首次开赛先确认项目使用方式和目标路径。可以直接使用当前结构，也可以选择原地登记或新建工程。确认登记后，插件记录题号、正稿与资料位置，重复进入时续接已有工程。采用预置模板的新建工程统一使用 `数学建模/LaTeX正文/main.tex`，模板采用 ctexart、Fandol 字体与 XeLaTeX，包含分章、公式编号和中文附录编号。
 
-### 3. 放入材料，开始本轮任务
+### 4. 放入材料，开始本轮任务
 
 | 团队材料 | 默认位置 | 用途 |
 |---|---|---|
@@ -285,7 +286,7 @@ codex plugin list --json
 <details>
 <summary><b>脚本调用与自有资源挂接</b></summary>
 
-日常使用直接向 Codex 描述任务即可。需要手动调用时，将 `/安装包路径` 换成实际缓存包根目录，比赛路径换成自己的目录。
+日常使用直接向当前桌面助手描述任务即可。需要手动调用脚本时，将 `/安装包路径` 换成实际安装包根目录，比赛路径换成自己的目录。
 
 ```sh
 python "/安装包路径/scripts/workspace.py" init "." --track A
@@ -310,7 +311,10 @@ python "/安装包路径/scripts/build_tex.py" "./数学建模/LaTeX正文/main.
 ```text
 插件包 mcm-writer/
   plugin.json                  插件身份、展示图标与开赛入口
-  skills/                      五大 Skill
+  mcm-writer.json               当前桌面平台与套件版本
+  SKILL.md                     统一协作入口
+  skills/mcm-writer/           Codex 版桌面技能入口
+  modules/                     五个内部协作模块
   references/                  写作、绘图、审计和交接规范
   assets/
     branding/                  原创封面与配套图标
@@ -348,7 +352,7 @@ python "/安装包路径/scripts/build_tex.py" "./数学建模/LaTeX正文/main.
 
 | 任务 | 所需环境 |
 |---|---|
-| 安装与使用插件 | 支持插件机制的 Codex 客户端；从 GitHub 安装需具备相应网络与 Git 环境 |
+| 安装与使用 | 对应分支的桌面客户端；套件下载或本地解压，不要求智能体 CLI |
 | 环境检查、项目部署和资料迁移 | Python 3.9 或更高版本，由 mcm-project 统一处理 |
 | 生成数据分析图 | Matplotlib 及本场程序需要的计算库 |
 | 编辑或预览 Draw.io | diagrams.net 或支持该格式的本地图形编辑器 |
@@ -366,7 +370,7 @@ mcm-project 统一执行环境检查和项目部署。默认检查不安装依�
 <details>
 <summary><b>必须先进入官方插件目录才能用吗</b></summary>
 
-当前分发方式是 GitHub 自建插件源。Codex 可以按快速开始中的提示词注册来源并安装。官方目录收录是后续渠道。
+不需要。Codex 版使用自建桌面插件源；WorkBuddy 和 DeepSeek Harness 版按对应分支部署完整技能套件。五个模块由统一入口协作，不需要分别寻找和安装。
 
 </details>
 

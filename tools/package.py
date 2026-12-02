@@ -32,8 +32,11 @@ def main():
     payloads = {name: (PACKAGE / name).read_bytes() for name in files}
     if any(hashlib.sha256(data).hexdigest() != files[name] for name, data in payloads.items()):
         raise SystemExit("打包期间源文件发生变化，请重试")
-    version = json.loads((PACKAGE / "plugin.json").read_text(encoding="utf8"))["version"]
-    out = ROOT / "dist" / f"mcm-writer-{version}.zip"
+    descriptor = PACKAGE / "mcm-writer.json"
+    manifest = json.loads((descriptor if descriptor.is_file() else PACKAGE / "plugin.json").read_text(encoding="utf8"))
+    version = manifest["version"]
+    suffix = "-" + manifest["platform"] if "platform" in manifest else ""
+    out = ROOT / "dist" / f"mcm-writer-{version}{suffix}.zip"
     out.parent.mkdir(exist_ok=True)
     with tempfile.NamedTemporaryFile(dir=out.parent, delete=False) as stream:
         tmp = Path(stream.name)

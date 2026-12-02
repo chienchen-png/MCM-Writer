@@ -1,11 +1,11 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "mcm-writer",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "数学建模比赛的论文写作、建模审计、组图与定稿",
   "extensions": {
     "com.openai": {
-      "onboardingSkill": "./skills/mcm-project/SKILL.md",
+      "onboardingSkill": "./skills/mcm-writer/SKILL.md",
       "interface": {
         "displayName": "MCM Writer",
         "shortDescription": "开赛、写作、组图、校验与交付",

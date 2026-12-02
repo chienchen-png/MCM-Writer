@@ -3,7 +3,7 @@ name: mcm-delivery
 description: 将定稿转为 LaTeX，核查公式图表、文献、附录和提交材料，编译与诊断。
 ---
 
-从 status 指定的当前正稿读取。用户自备 LaTeX 模板优先，保留主文件、类、章节和现有标点。默认骨架在 assets/latex，可通过 workspace.py resource 取本场副本。转写逐段核对公式、等号、不等号、表列、图注与引用，成功后用 bind 登记正稿。
+先遵循 references/协作路由.md 的统一交接合同。已登记项目从 status 指定的当前正稿读取，未登记项目直接使用用户指定的主文件。用户自备 LaTeX 模板优先，保留主文件、类、章节和现有标点。默认骨架在 assets/latex，可通过 workspace.py resource 取本场副本。转写逐段核对公式、等号、不等号、表列、图注与引用，已获登记授权时用 bind 登记正稿。
 
 在正稿目录运行 scripts/build_tex.py 主文件路径。脚本按需调用 Biber 或 BibTeX，完成至少两轮、至多四轮 XeLaTeX，并检查末轮的引用状态。查看最终 PDF，按项目要求核查页数与具体版心。缺图、未解析或重复标签逐项定位。读取实际提交目录生成附录索引，核查“附录A”等编号。
 

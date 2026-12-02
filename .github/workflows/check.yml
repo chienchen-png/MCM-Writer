@@ -1,4 +1,4 @@
-name: Verify plugin
+name: Verify desktop edition
 on:
   push:
   pull_request:
@@ -25,6 +25,7 @@ jobs:
           python-version: ${{ matrix.python }}
       - run: python -X utf8 tools/check_release.py
       - run: python -X utf8 -m unittest discover -s tests -v
+      - run: python -X utf8 tools/desktop_smoke.py
       - run: python tools/package.py
   plots:
     runs-on: ubuntu-24.04
@@ -36,3 +37,4 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends fonts-noto-cjk texlive-xetex texlive-lang-chinese texlive-latex-extra texlive-fonts-recommended
       - run: pip install -r plugins/mcm-writer/requirements-spatial.txt -r plugins/mcm-writer/requirements-mcp.txt
       - run: python -X utf8 -m unittest discover -s tests -v
+      - run: python -X utf8 tools/desktop_smoke.py --compile

@@ -359,7 +359,7 @@ python "/安装包路径/scripts/build_tex.py" "./数学建模/LaTeX正文/main.
 | 编译中文论文或 TikZ | XeLaTeX，含 ctex、Fandol 字体与本场所用宏包的 TeX 环境 |
 | 外部文献检索 | 团队配置并授权的 MCP 服务，或已有 DOI、出版页、BibTeX 和本地范文；可选实际握手用 Python 3.11+ 与[检查依赖](plugins/mcm-writer/requirements-mcp.txt) |
 
-外部检索按需接入。当前保留知网与国际文献检索的[候选服务说明](plugins/mcm-writer/references/文献检索.md)及[版本固定的配置示例](plugins/mcm-writer/references/mcp-options.json)。本轮已验证知网服务的握手与工具发现，实际文献查询和国际检索连接仍需进一步验收。日常写作也可直接使用团队提供的资料。
+外部检索按需接入。当前保留知网与国际文献检索的[候选服务说明](plugins/mcm-writer/references/文献检索.md)及[版本固定的配置示例](plugins/mcm-writer/references/mcp-options.json)。旧版知网握手记录不代表本版桌面端已连接，当前客户端的授权、工具发现与真实查询分别核实。日常写作也可直接使用团队提供的资料。
 
 数据图基础依赖见 [requirements-plot.txt](plugins/mcm-writer/requirements-plot.txt)，地图扩展见 [requirements-spatial.txt](plugins/mcm-writer/requirements-spatial.txt)。SciencePlots 是[可选样式依赖](plugins/mcm-writer/requirements-style.txt)，使用 style=science 启用，默认仍采用团队样式与实际可用的中文字体。
 

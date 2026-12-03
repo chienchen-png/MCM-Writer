@@ -1,0 +1,35 @@
+{
+  "type": "N4",
+  "layout": null,
+  "mode": "demo",
+  "provenance": {
+    "kind": "synthetic demonstration",
+    "seed": 42,
+    "inputs": []
+  },
+  "data_sha256": "2b7f70d2c099b8f33c19ecd8061d53c67e187e30d9f6e8eea10bcb8b70765a94",
+  "options": {
+    "width_mm": 180,
+    "height_mm": 110,
+    "xlabel": "Step size",
+    "ylabel": "Error"
+  },
+  "font": "Microsoft YaHei",
+  "versions": {
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "networkx": "3.6.1",
+    "statsmodels": "0.15.0",
+    "geopandas": "1.1.4",
+    "pyproj": "3.8.0",
+    "SciencePlots": null
+  },
+  "axes": 1,
+  "figure_size_inches": [
+    7.086614173228347,
+    4.330708661417323
+  ],
+  "warnings": [],
+  "methods": {}
+}

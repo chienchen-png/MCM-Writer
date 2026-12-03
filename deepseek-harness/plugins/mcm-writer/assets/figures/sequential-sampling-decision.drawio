@@ -1,0 +1,81 @@
+<mxfile host="app.diagrams.net" agent="MCM Writer Agent" version="24.7.17">
+    <diagram id="sequential-sampling-decision" name="序贯抽样接收决策">
+        <mxGraphModel dx="1011" dy="793" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="860" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="start" value="开始：设定 p₀、α、β" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#F5F5F5;strokeColor=#6c6c6c;strokeWidth=1.5;rounded=1;arcSize=50;" parent="1" vertex="1">
+                    <mxGeometry x="380" y="30" width="240" height="52" as="geometry"/>
+                </mxCell>
+                <mxCell id="sample" value="抽取下一批样本" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#DAE8FC;strokeColor=#2B579A;strokeWidth=1.5;" parent="1" vertex="1">
+                    <mxGeometry x="390" y="125" width="220" height="58" as="geometry"/>
+                </mxCell>
+                <mxCell id="stat" value="更新样本量 n 与统计量 Λₙ" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#DAE8FC;strokeColor=#2B579A;strokeWidth=1.5;" parent="1" vertex="1">
+                    <mxGeometry x="350" y="230" width="300" height="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="upper" value="Λₙ ≥ A？" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#FFE6CC;strokeColor=#E87722;strokeWidth=1.5;rhombus;perimeter=rhombusPerimeter;" parent="1" vertex="1">
+                    <mxGeometry x="400" y="340" width="200" height="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="lower" value="Λₙ ≤ B？" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#FFE6CC;strokeColor=#E87722;strokeWidth=1.5;rhombus;perimeter=rhombusPerimeter;" parent="1" vertex="1">
+                    <mxGeometry x="400" y="495" width="200" height="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="reject" value="拒收 / 判为不合格" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#FFE6CC;strokeColor=#E87722;strokeWidth=1.5;" parent="1" vertex="1">
+                    <mxGeometry x="700" y="355" width="160" height="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="accept" value="接收 / 判为合格" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#D5E8D4;strokeColor=#6B8E23;strokeWidth=1.5;" parent="1" vertex="1">
+                    <mxGeometry x="700" y="510" width="160" height="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="continue" value="继续抽样" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#DAE8FC;strokeColor=#2B579A;strokeWidth=1.5;" parent="1" vertex="1">
+                    <mxGeometry x="390" y="665" width="220" height="58" as="geometry"/>
+                </mxCell>
+                <mxCell id="end" value="记录结论与风险" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#F5F5F5;strokeColor=#6c6c6c;strokeWidth=1.5;rounded=1;arcSize=50;" parent="1" vertex="1">
+                    <mxGeometry x="380" y="770" width="240" height="52" as="geometry"/>
+                </mxCell>
+                <mxCell id="e1" value="" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;" parent="1" source="start" target="sample" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e2" value="" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;" parent="1" source="sample" target="stat" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e3" value="" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;" parent="1" source="stat" target="upper" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e4" value="是" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;" parent="1" source="upper" target="reject" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e5" value="否" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;" parent="1" source="upper" target="lower" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="500" y="490"/>
+                            <mxPoint x="500" y="490"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e6" value="是" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;" parent="1" source="lower" target="accept" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e7" value="否" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;" parent="1" source="lower" target="continue" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e8" value="" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;dashed=1;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" parent="1" source="continue" target="sample" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="290" y="694"/>
+                            <mxPoint x="290" y="154"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e10" value="" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="continue" target="end" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="530" y="590" as="sourcePoint"/>
+                        <mxPoint x="529.9988235294118" y="770" as="targetPoint"/>
+                        <Array as="points">
+                            <mxPoint x="500" y="750"/>
+                            <mxPoint x="500" y="750"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

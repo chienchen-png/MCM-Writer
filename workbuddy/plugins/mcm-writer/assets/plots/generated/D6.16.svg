@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="408.214178pt" height="313.947162pt" viewBox="0 0 408.214178 313.947162" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 313.947162 
+L 408.214178 313.947162 
+L 408.214178 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="matplotlib.axis_1">
+    <g id="text_1">
+     <text style="font-size: 9px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #2b2b2b" x="152.767249" y="306.4532" transform="rotate(-0 152.767249 306.4532)">Value</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2"/>
+   <g id="patch_2">
+    <path d="M 152.767249 32.117882 
+C 131.336317 32.117882 110.312108 38.00859 92.001104 49.14376 
+C 73.6901 60.27893 58.787327 76.235907 48.927707 95.264117 
+C 39.068087 114.292326 34.625859 135.66952 36.088362 157.050491 
+C 37.550865 178.431463 44.862587 199.004662 57.221389 216.513085 
+L 95.439733 189.535616 
+C 88.024452 179.030562 83.637418 166.686643 82.759917 153.85806 
+C 81.882415 141.029477 84.547752 128.203161 90.463524 116.786235 
+C 96.379296 105.369309 105.32096 95.795123 116.307562 89.114021 
+C 127.294164 82.432919 139.90869 78.898494 152.767249 78.898494 
+z
+" style="fill: #527d92; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 57.22138 216.513077 
+C 67.242052 230.709131 80.301732 242.495062 95.44812 251.011445 
+C 110.594504 259.527829 127.450237 264.562486 144.786198 265.748298 
+C 162.122158 266.93411 179.506504 264.24152 195.671457 257.866883 
+C 211.836408 251.492246 226.379297 241.594371 238.239655 228.895015 
+L 204.050693 196.964774 
+C 196.934478 204.584388 188.208744 210.523112 178.509774 214.347895 
+C 168.810802 218.172677 158.380195 219.788231 147.978618 219.076744 
+C 137.577042 218.365257 127.463602 215.344462 118.375771 210.234632 
+C 109.287939 205.124802 101.452131 198.053244 95.439727 189.535611 
+z
+" style="fill: #b56552; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 238.239655 228.895015 
+C 252.867401 213.232509 262.912409 193.846518 267.27265 172.863824 
+C 271.632892 151.881131 270.142886 130.098194 262.966084 109.904664 
+L 218.88655 125.570563 
+C 223.192631 137.686681 224.086635 150.756444 221.47049 163.34606 
+C 218.854345 175.935676 212.82734 187.567271 204.050693 196.964774 
+z
+" style="fill: #548a78; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 262.966084 109.904664 
+C 257.597892 94.800042 249.18106 80.959167 238.239593 69.243733 
+C 227.298126 57.528299 214.063903 48.186566 199.360823 41.800127 
+L 180.723394 84.707841 
+C 189.545241 88.539705 197.485775 94.144744 204.050655 101.174005 
+C 210.615535 108.203265 215.665635 116.50779 218.88655 125.570563 
+z
+" style="fill: #9b855b; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 199.360823 41.800127 
+C 192.028422 38.615221 184.388725 36.190493 176.561698 34.564018 
+C 168.734672 32.937543 160.761496 32.117882 152.767265 32.117882 
+L 152.767259 78.898494 
+C 157.563797 78.898494 162.347703 79.390291 167.043918 80.366176 
+C 171.740134 81.342061 176.323953 82.796897 180.723394 84.707841 
+z
+" style="fill: #7f7796; stroke: #ffffff; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: end" x="38.54375" y="92.086717" transform="rotate(-0 38.54375 92.086717)">Feature 1</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="90.463522" y="118.989363" transform="rotate(-0 90.463522 118.989363)">34.8%</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: end" x="143.988153" y="279.61932" transform="rotate(-0 143.988153 279.61932)">Feature 2</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="147.978651" y="221.279873" transform="rotate(-0 147.978651 221.279873)">28.3%</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="278.723187" y="177.446391" transform="rotate(-0 278.723187 177.446391)">Feature 3</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="221.470488" y="165.549185" transform="rotate(-0 221.470488 165.549185)">17.4%</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="246.786828" y="63.464292" transform="rotate(-0 246.786828 63.464292)">Feature 4</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="204.050655" y="103.377131" transform="rotate(-0 204.050655 103.377131)">13.0%</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: start" x="178.941203" y="25.31662" transform="rotate(-0 178.941203 25.31662)">Feature 5</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: middle" x="167.043951" y="82.56931" transform="rotate(-0 167.043951 82.56931)">6.5%</text>
+   </g>
+  </g>
+  <g id="text_12">
+   <text style="font-size: 6px; font-family: 'Microsoft YaHei', 'DejaVu Sans', sans-serif; text-anchor: end; fill: #888888" x="405.334178" y="309.575599" transform="rotate(-0 405.334178 309.575599)">SYNTHETIC DEMO</text>
+  </g>
+ </g>
+</svg>

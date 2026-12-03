@@ -1,0 +1,25 @@
+{
+  "type": "N7",
+  "mode": "demo",
+  "values": {
+    "value": [
+      1.545,
+      2.2660000000000005,
+      0.8755,
+      3.193,
+      1.236
+    ],
+    "labels": [
+      "Method 1",
+      "Method 2",
+      "Method 3",
+      "Method 4",
+      "Method 5"
+    ]
+  },
+  "options": {
+    "width_mm": 180,
+    "height_mm": 110,
+    "xlabel": "Runtime / s"
+  }
+}

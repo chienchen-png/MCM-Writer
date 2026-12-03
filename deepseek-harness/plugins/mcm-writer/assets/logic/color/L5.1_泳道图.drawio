@@ -1,0 +1,60 @@
+<mxfile host="app.diagrams.net" agent="research-figures" version="24.0.0">
+  <diagram name="L5.1 泳道图" id="diagram-1">
+    <mxGraphModel dx="1400" dy="1000" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="661" pageHeight="400" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="role1" value="研究者" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#F1E6DC;strokeColor=#A8622A;fontSize=11;strokeWidth=1.1;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="58" width="132" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="lane1" style="whiteSpace=wrap;html=1;rounded=0;fillColor=none;strokeColor=#6c6c6c;fontSize=11;strokeWidth=1.1;dashed=1;verticalAlign=top;fontStyle=1;align=left;spacingLeft=8;spacingTop=4;" role="container" vertex="1" parent="1">
+          <mxGeometry x="190" y="30" width="431" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="n1_1" value="界定问题" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#D8E1E9;strokeColor=#2F5C8A;fontSize=9;strokeWidth=1.1;" vertex="1" parent="lane1">
+          <mxGeometry x="20" y="30" width="185" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="n1_2" value="提出假设" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#D8E1E9;strokeColor=#2F5C8A;fontSize=9;strokeWidth=1.1;" vertex="1" parent="lane1">
+          <mxGeometry x="225" y="30" width="185" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="role2" value="数据方" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#F1E6DC;strokeColor=#A8622A;fontSize=11;strokeWidth=1.1;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="170" width="132" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="lane2" style="whiteSpace=wrap;html=1;rounded=0;fillColor=none;strokeColor=#6c6c6c;fontSize=11;strokeWidth=1.1;dashed=1;verticalAlign=top;fontStyle=1;align=left;spacingLeft=8;spacingTop=4;" role="container" vertex="1" parent="1">
+          <mxGeometry x="190" y="142" width="431" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="n2_1" value="采集数据" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#D8E1E9;strokeColor=#2F5C8A;fontSize=9;strokeWidth=1.1;" vertex="1" parent="lane2">
+          <mxGeometry x="20" y="30" width="185" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="n2_2" value="清洗匹配" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#D8E1E9;strokeColor=#2F5C8A;fontSize=9;strokeWidth=1.1;" vertex="1" parent="lane2">
+          <mxGeometry x="225" y="30" width="185" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="role3" value="模型方" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#F1E6DC;strokeColor=#A8622A;fontSize=11;strokeWidth=1.1;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="282" width="132" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="lane3" style="whiteSpace=wrap;html=1;rounded=0;fillColor=none;strokeColor=#6c6c6c;fontSize=11;strokeWidth=1.1;dashed=1;verticalAlign=top;fontStyle=1;align=left;spacingLeft=8;spacingTop=4;" role="container" vertex="1" parent="1">
+          <mxGeometry x="190" y="254" width="431" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="n3_1" value="设定模型" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#D8E1E9;strokeColor=#2F5C8A;fontSize=9;strokeWidth=1.1;" vertex="1" parent="lane3">
+          <mxGeometry x="20" y="30" width="185" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="n3_2" value="估计检验" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#D8E1E9;strokeColor=#2F5C8A;fontSize=9;strokeWidth=1.1;" vertex="1" parent="lane3">
+          <mxGeometry x="225" y="30" width="185" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="x1" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#4A4A4A;strokeWidth=1.2;exitX=0.50;exitY=1.00;entryX=0.50;entryY=0.00;" edge="1" source="n1_2" target="n2_1" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="x2" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#4A4A4A;strokeWidth=1.2;exitX=0.50;exitY=1.00;entryX=0.50;entryY=0.00;" edge="1" source="n2_2" target="n3_1" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="x3" value="反馈" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#A8622A;strokeWidth=1.3;dashed=1;fontSize=8;labelBackgroundColor=#FFFFFF;exitX=0.00;exitY=0.50;entryX=0.00;entryY=0.50;" role="semantic" edge="1" source="n3_2" target="n1_1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="181" y="304"/>
+              <mxPoint x="181" y="80"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

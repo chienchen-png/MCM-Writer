@@ -1,0 +1,65 @@
+{
+  "client": "codex-cli 0.155.1",
+  "install": true,
+  "skills": [
+    "mcm-writer:mcm-delivery",
+    "mcm-writer:mcm-figures",
+    "mcm-writer:mcm-model-review",
+    "mcm-writer:mcm-paper",
+    "mcm-writer:mcm-project"
+  ],
+  "source_independent": true,
+  "init": true,
+  "adopt": true,
+  "compose": true,
+  "compile": "通过",
+  "desktop": "待客户端实测",
+  "marketplace": "chienchen-png/MCM-Writer",
+  "verified_package_files": 506,
+  "branding_packaged": true,
+  "single_tex_template": true,
+  "environment_checked": true,
+  "package_environment": {
+    "name": "mcm-writer",
+    "version": "0.1.0",
+    "skills": [
+      "mcm-delivery",
+      "mcm-figures",
+      "mcm-model-review",
+      "mcm-paper",
+      "mcm-project"
+    ],
+    "default_template": true
+  },
+  "environment_saved": true,
+  "environment_summary": {
+    "plugins": {
+      "status": "checked",
+      "plugins": [
+        {
+          "name": "mcm-writer",
+          "enabled": true,
+          "version": "0.1.0"
+        }
+      ]
+    },
+    "mcp": {
+      "status": "not_configured",
+      "servers": []
+    }
+  },
+  "tex_environment": {
+    "status": "available",
+    "smoke": "passed"
+  },
+  "import_preview_readonly": true,
+  "material_imported": true,
+  "import_idempotent": true,
+  "plot_types": 35,
+  "logic_types": 10,
+  "plot_selection": true,
+  "formal_plot": true,
+  "native_compose": true,
+  "seven_panel_compose": true,
+  "compiled_pages": 1
+}

@@ -1,0 +1,3 @@
+-r requirements-plot.txt
+geopandas>=0.14
+pyproj>=3.5

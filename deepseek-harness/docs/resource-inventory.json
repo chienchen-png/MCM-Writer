@@ -1,0 +1,461 @@
+{
+  "files": [
+    {
+      "source": ".github/skills/chart-designer/assets/drawio-templates/assembly-disassembly-recycle.drawio",
+      "destination": "plugins/mcm-writer/assets/figures/assembly-disassembly-recycle.drawio",
+      "source_sha256": "836889d3d1b391cee2f4bc9ab470808c149041f9a6d6f08030ee13a3027ba11c",
+      "destination_sha256": "836889d3d1b391cee2f4bc9ab470808c149041f9a6d6f08030ee13a3027ba11c",
+      "identical": true
+    },
+    {
+      "source": ".github/skills/chart-designer/assets/drawio-templates/dynamic-programming-state-network.drawio",
+      "destination": "plugins/mcm-writer/assets/figures/dynamic-programming-state-network.drawio",
+      "source_sha256": "6917d744c2b26f922a9e4ca775648d5d08635a6edaad80d3dc002eea785b1d0f",
+      "destination_sha256": "6917d744c2b26f922a9e4ca775648d5d08635a6edaad80d3dc002eea785b1d0f",
+      "identical": true
+    },
+    {
+      "source": ".github/skills/chart-designer/assets/drawio-templates/free-body-and-moment.drawio",
+      "destination": "plugins/mcm-writer/assets/figures/free-body-and-moment.drawio",
+      "source_sha256": "2ef7ef505bc06c2eb94585a24e233ee89a14a5357c7db680d7f7d4ed6656b05b",
+      "destination_sha256": "2ef7ef505bc06c2eb94585a24e233ee89a14a5357c7db680d7f7d4ed6656b05b",
+      "identical": true
+    },
+    {
+      "source": ".github/skills/chart-designer/assets/drawio-templates/geometric-projection-angles.drawio",
+      "destination": "plugins/mcm-writer/assets/figures/geometric-projection-angles.drawio",
+      "source_sha256": "70921a7733bfd7d01234c12c25bbee7eba624d7fc5a0d8885b4540e05648908d",
+      "destination_sha256": "b6dd82ba5652d966bd1d99a4f22152f49731bdaa6dab4aad063279553cc01059",
+      "identical": false
+    },
+    {
+      "source": ".github/skills/chart-designer/assets/drawio-templates/layered-optical-path.drawio",
+      "destination": "plugins/mcm-writer/assets/figures/layered-optical-path.drawio",
+      "source_sha256": "34cb6904ba6c00b62487882e0657e95d3dd3f64034e9b67d6397aa2e519b623f",
+      "destination_sha256": "34cb6904ba6c00b62487882e0657e95d3dd3f64034e9b67d6397aa2e519b623f",
+      "identical": true
+    },
+    {
+      "source": ".github/skills/chart-designer/assets/drawio-templates/modular-expansion-architecture.drawio",
+      "destination": "plugins/mcm-writer/assets/figures/modular-expansion-architecture.drawio",
+      "source_sha256": "272d9b1a0ceb6d3b1d6783e284262ff238578d3c99ede56ccdaf371993eef8b0",
+      "destination_sha256": "272d9b1a0ceb6d3b1d6783e284262ff238578d3c99ede56ccdaf371993eef8b0",
+      "identical": true
+    },
+    {
+      "source": ".github/skills/chart-designer/assets/drawio-templates/moving-boundary-mapping.drawio",
+      "destination": "plugins/mcm-writer/assets/figures/moving-boundary-mapping.drawio",
+      "source_sha256": "353e46ca4b50e6bb93f4d59d92a223eca757fd36b52683283613eaa147fff2f3",
+      "destination_sha256": "353e46ca4b50e6bb93f4d59d92a223eca757fd36b52683283613eaa147fff2f3",
+      "identical": true
+    },
+    {
+      "source": ".github/skills/chart-designer/assets/drawio-templates/multi-agent-schedule-swimlane.drawio",
+      "destination": "plugins/mcm-writer/assets/figures/multi-agent-schedule-swimlane.drawio",
+      "source_sha256": "7d09ea2082cc9a13a45bb46b473b934b1eb037a224efe6ec08aab041d04209b0",
+      "destination_sha256": "7d09ea2082cc9a13a45bb46b473b934b1eb037a224efe6ec08aab041d04209b0",
+      "identical": true
+    },
+    {
+      "source": ".github/skills/chart-designer/assets/drawio-templates/nested-optimization-flow.drawio",
+      "destination": "plugins/mcm-writer/assets/figures/nested-optimization-flow.drawio",
+      "source_sha256": "edc6db08f3572291e8a52f0dbb12b0fb2c3806b6fa748c242955e82af3460595",
+      "destination_sha256": "edc6db08f3572291e8a52f0dbb12b0fb2c3806b6fa748c242955e82af3460595",
+      "identical": true
+    },
+    {
+      "source": ".github/skills/chart-designer/assets/drawio-templates/pde-domain-boundaries.drawio",
+      "destination": "plugins/mcm-writer/assets/figures/pde-domain-boundaries.drawio",
+      "source_sha256": "ee994ada17f42e45f1111c9af0f64f20984ac2662519317a200eecd03ef3f304",
+      "destination_sha256": "ee994ada17f42e45f1111c9af0f64f20984ac2662519317a200eecd03ef3f304",
+      "identical": true
+    },
+    {
+      "source": ".github/skills/chart-designer/assets/drawio-templates/radial-domain-rings.drawio",
+      "destination": "plugins/mcm-writer/assets/figures/radial-domain-rings.drawio",
+      "source_sha256": "485e7a9c7b98fafe728f1487331ec5f2b4e755dd7a30e1faf2595fccb9e5e2fa",
+      "destination_sha256": "485e7a9c7b98fafe728f1487331ec5f2b4e755dd7a30e1faf2595fccb9e5e2fa",
+      "identical": true
+    },
+    {
+      "source": ".github/skills/chart-designer/assets/drawio-templates/sequential-sampling-decision.drawio",
+      "destination": "plugins/mcm-writer/assets/figures/sequential-sampling-decision.drawio",
+      "source_sha256": "0a8c27895fb775e9f4820d596bbec0a937d036822859dfd0cc960c0022e107df",
+      "destination_sha256": "0a8c27895fb775e9f4820d596bbec0a937d036822859dfd0cc960c0022e107df",
+      "identical": true
+    },
+    {
+      "source": ".github/skills/chart-designer/assets/drawio-templates/spatial-cone-section.drawio",
+      "destination": "plugins/mcm-writer/assets/figures/spatial-cone-section.drawio",
+      "source_sha256": "07532574c645e7b8aef497e660493352f6737db34267dd5c572a99026531b643",
+      "destination_sha256": "07532574c645e7b8aef497e660493352f6737db34267dd5c572a99026531b643",
+      "identical": true
+    },
+    {
+      "source": ".github/skills/chart-designer/assets/drawio-templates/spatial-trajectory-effective-zone.drawio",
+      "destination": "plugins/mcm-writer/assets/figures/spatial-trajectory-effective-zone.drawio",
+      "source_sha256": "4299a99d4dd747ab59d6c880378b92479eefbe15a3853fa42e821dfb5b414898",
+      "destination_sha256": "4299a99d4dd747ab59d6c880378b92479eefbe15a3853fa42e821dfb5b414898",
+      "identical": true
+    },
+    {
+      "source": ".github/skills/chart-designer/assets/drawio-templates/survey-coverage-section.drawio",
+      "destination": "plugins/mcm-writer/assets/figures/survey-coverage-section.drawio",
+      "source_sha256": "0ce791073de4582e3f5873f38fb669ac0d7387b3f91876a5ef8d467d717de5c2",
+      "destination_sha256": "0ce791073de4582e3f5873f38fb669ac0d7387b3f91876a5ef8d467d717de5c2",
+      "identical": true
+    },
+    {
+      "source": ".github/skills/chart-designer/assets/drawio-templates/uncertainty-validation-loop.drawio",
+      "destination": "plugins/mcm-writer/assets/figures/uncertainty-validation-loop.drawio",
+      "source_sha256": "c25bd173a9b5e17691f6ead8252f15ebb88e03e5f8056ee7ea8defed21ebeef6",
+      "destination_sha256": "c25bd173a9b5e17691f6ead8252f15ebb88e03e5f8056ee7ea8defed21ebeef6",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/赛题01/论文草稿/图表/图1-1_四个问题的模型扩展与递进关系.drawio",
+      "destination": "plugins/mcm-writer/assets/examples/图1-1_四个问题的模型扩展与递进关系.drawio",
+      "source_sha256": "a20e873eb02a8e8a60916c82a974cd4e4daacc71e8358e44a28fa7cb1295bb46",
+      "destination_sha256": "a20e873eb02a8e8a60916c82a974cd4e4daacc71e8358e44a28fa7cb1295bb46",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/赛题01/论文草稿/图表/图4-1_轴对称径向传热模型示意图.drawio",
+      "destination": "plugins/mcm-writer/assets/examples/图4-1_轴对称径向传热模型示意图.drawio",
+      "source_sha256": "0b388b5df9f558431c7c824e83803d98c1f9bacf2467e4934a4ca3ed8e36360a",
+      "destination_sha256": "0b388b5df9f558431c7c824e83803d98c1f9bacf2467e4934a4ca3ed8e36360a",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/赛题01/论文草稿/图表/图4-2_预热平衡阶段温度场的演化.drawio",
+      "destination": "plugins/mcm-writer/assets/examples/图4-2_预热平衡阶段温度场的演化.drawio",
+      "source_sha256": "9b6bb756d7fe3e2f55457081ba3258cf6b607f60ffdbb18087f704604c1def9d",
+      "destination_sha256": "9b6bb756d7fe3e2f55457081ba3258cf6b607f60ffdbb18087f704604c1def9d",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/赛题01/论文草稿/图表/图4-3_预热平衡阶段水分浓度场的演化.drawio",
+      "destination": "plugins/mcm-writer/assets/examples/图4-3_预热平衡阶段水分浓度场的演化.drawio",
+      "source_sha256": "a63a71df467d2620d7b5fa81bc14d103bf354b41f1b7e44ed71781f474bfd629",
+      "destination_sha256": "a63a71df467d2620d7b5fa81bc14d103bf354b41f1b7e44ed71781f474bfd629",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/赛题01/论文草稿/图表/图5-1_烘干全过程温度场的演化.drawio",
+      "destination": "plugins/mcm-writer/assets/examples/图5-1_烘干全过程温度场的演化.drawio",
+      "source_sha256": "0dcab73b233014757500d788fa67fa3406f163d811f2f78814fde1b5544d2b67",
+      "destination_sha256": "0dcab73b233014757500d788fa67fa3406f163d811f2f78814fde1b5544d2b67",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/赛题01/论文草稿/图表/图5-2_烘干全过程水分浓度场的演化.drawio",
+      "destination": "plugins/mcm-writer/assets/examples/图5-2_烘干全过程水分浓度场的演化.drawio",
+      "source_sha256": "0d8d6e08582ff6b1642fcf4e8d67a4abba72e58ca7587168c2d55aa995dba32f",
+      "destination_sha256": "0d8d6e08582ff6b1642fcf4e8d67a4abba72e58ca7587168c2d55aa995dba32f",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/赛题01/论文草稿/图表/图6-1_关键位置含水率响应临界判定及径向非均匀度.drawio",
+      "destination": "plugins/mcm-writer/assets/examples/图6-1_关键位置含水率响应临界判定及径向非均匀度.drawio",
+      "source_sha256": "729923bcc379c960ee108a15e38ba6351be95fb4fdc41dfacd576c2e5f2d39a0",
+      "destination_sha256": "729923bcc379c960ee108a15e38ba6351be95fb4fdc41dfacd576c2e5f2d39a0",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/赛题01/论文草稿/图表/图6-2_水分浓度场时空演化径向剖面及达标截面占比.drawio",
+      "destination": "plugins/mcm-writer/assets/examples/图6-2_水分浓度场时空演化径向剖面及达标截面占比.drawio",
+      "source_sha256": "b592a79773169f71cbb609e4fe0bc70f0be470398311de78e990c7a76dc76d92",
+      "destination_sha256": "b592a79773169f71cbb609e4fe0bc70f0be470398311de78e990c7a76dc76d92",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/赛题01/论文草稿/图表/图7-1_药材变半径物理域及固定材料域映射示意图.drawio",
+      "destination": "plugins/mcm-writer/assets/examples/图7-1_药材变半径物理域及固定材料域映射示意图.drawio",
+      "source_sha256": "908074183654e0a8145ff8aa4284e092f78758068d007141dfeab3f4e75e0e71",
+      "destination_sha256": "908074183654e0a8145ff8aa4284e092f78758068d007141dfeab3f4e75e0e71",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/赛题01/论文草稿/图表/图7-2_药材收缩及水分浓度场的时空演化.drawio",
+      "destination": "plugins/mcm-writer/assets/examples/图7-2_药材收缩及水分浓度场的时空演化.drawio",
+      "source_sha256": "a7deaccdd285a4f9a7939c965093db844cb821329a1fa061d5254d061524f267",
+      "destination_sha256": "a7deaccdd285a4f9a7939c965093db844cb821329a1fa061d5254d061524f267",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/赛题01/论文草稿/图表/图8-1_问题三与问题四数值解的网格收敛性.drawio",
+      "destination": "plugins/mcm-writer/assets/examples/图8-1_问题三与问题四数值解的网格收敛性.drawio",
+      "source_sha256": "a3f214961cc3743a38a7287fbca6af985852564d826336c1b88ceb8475d98683",
+      "destination_sha256": "a3f214961cc3743a38a7287fbca6af985852564d826336c1b88ceb8475d98683",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/赛题01/论文草稿/图表/图8-2_固定半径与变半径模型的关键参数灵敏度.drawio",
+      "destination": "plugins/mcm-writer/assets/examples/图8-2_固定半径与变半径模型的关键参数灵敏度.drawio",
+      "source_sha256": "3d5a4cbc260f315633561a3c9154a2f629d85324a816c8db69f16917c023309b",
+      "destination_sha256": "3d5a4cbc260f315633561a3c9154a2f629d85324a816c8db69f16917c023309b",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/赛题01/LaTeX正文/figures/fig1-1.pdf",
+      "destination": "plugins/mcm-writer/assets/examples/fig1-1.pdf",
+      "source_sha256": "67e6402b250ecc3d4688585f666286f91d1e966ba01f88b0748b0894c520d262",
+      "destination_sha256": "67e6402b250ecc3d4688585f666286f91d1e966ba01f88b0748b0894c520d262",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/赛题01/LaTeX正文/figures/fig4-1.pdf",
+      "destination": "plugins/mcm-writer/assets/examples/fig4-1.pdf",
+      "source_sha256": "b5c7ee2dadc57bb2d9bc7905997995b75e094a462b60687e2bed3e71460ce7df",
+      "destination_sha256": "b5c7ee2dadc57bb2d9bc7905997995b75e094a462b60687e2bed3e71460ce7df",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/赛题01/LaTeX正文/figures/fig4-2.pdf",
+      "destination": "plugins/mcm-writer/assets/examples/fig4-2.pdf",
+      "source_sha256": "830dd6a86cd54a86acc42107686c783d187e901bea07706199dab5987cf98642",
+      "destination_sha256": "830dd6a86cd54a86acc42107686c783d187e901bea07706199dab5987cf98642",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/赛题01/LaTeX正文/figures/fig4-3.pdf",
+      "destination": "plugins/mcm-writer/assets/examples/fig4-3.pdf",
+      "source_sha256": "89c35156b46ff1788f9872e23f91516370e29b04299ecd75c7ff6188c1e4cfb2",
+      "destination_sha256": "89c35156b46ff1788f9872e23f91516370e29b04299ecd75c7ff6188c1e4cfb2",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/赛题01/LaTeX正文/figures/fig5-1.pdf",
+      "destination": "plugins/mcm-writer/assets/examples/fig5-1.pdf",
+      "source_sha256": "9eb6fba8f873312c324fdcb695b92507a843f7415f71043e72712da70368cdeb",
+      "destination_sha256": "9eb6fba8f873312c324fdcb695b92507a843f7415f71043e72712da70368cdeb",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/赛题01/LaTeX正文/figures/fig5-2.pdf",
+      "destination": "plugins/mcm-writer/assets/examples/fig5-2.pdf",
+      "source_sha256": "34964c4b38a8babebfd87c09e6585700d3f6083b510d531c27e70453feb21812",
+      "destination_sha256": "34964c4b38a8babebfd87c09e6585700d3f6083b510d531c27e70453feb21812",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/赛题01/LaTeX正文/figures/fig6-1.pdf",
+      "destination": "plugins/mcm-writer/assets/examples/fig6-1.pdf",
+      "source_sha256": "e96a984ff48033378405f14e7530523a3a038571133f9f582c075d4d441e7f91",
+      "destination_sha256": "e96a984ff48033378405f14e7530523a3a038571133f9f582c075d4d441e7f91",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/赛题01/LaTeX正文/figures/fig6-2.pdf",
+      "destination": "plugins/mcm-writer/assets/examples/fig6-2.pdf",
+      "source_sha256": "841ef79b1dbb0feb3645b0ed1b9e70d92cfac21c12a0a66e12986d6175b55a96",
+      "destination_sha256": "841ef79b1dbb0feb3645b0ed1b9e70d92cfac21c12a0a66e12986d6175b55a96",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/赛题01/LaTeX正文/figures/fig7-1.pdf",
+      "destination": "plugins/mcm-writer/assets/examples/fig7-1.pdf",
+      "source_sha256": "59f44ee67f5c16ae019c333adb9fb093eb180a6be5c1c3c5908e00cf4fc81572",
+      "destination_sha256": "59f44ee67f5c16ae019c333adb9fb093eb180a6be5c1c3c5908e00cf4fc81572",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/赛题01/LaTeX正文/figures/fig7-2.pdf",
+      "destination": "plugins/mcm-writer/assets/examples/fig7-2.pdf",
+      "source_sha256": "735baf3d73849dad0c3d3f3159b696ec7774357a07faf1e6e394cfecb8558354",
+      "destination_sha256": "735baf3d73849dad0c3d3f3159b696ec7774357a07faf1e6e394cfecb8558354",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/赛题01/LaTeX正文/figures/fig8-1.pdf",
+      "destination": "plugins/mcm-writer/assets/examples/fig8-1.pdf",
+      "source_sha256": "7d04dae85617e728f9e95d2280928c541347725d748980f29645b31a96d73997",
+      "destination_sha256": "7d04dae85617e728f9e95d2280928c541347725d748980f29645b31a96d73997",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/赛题01/LaTeX正文/figures/fig8-2.pdf",
+      "destination": "plugins/mcm-writer/assets/examples/fig8-2.pdf",
+      "source_sha256": "f90ea9babd0f6b33ebb50f19ac4ded595cfe4d2a770ebab50d58c5c200ac47c7",
+      "destination_sha256": "f90ea9babd0f6b33ebb50f19ac4ded595cfe4d2a770ebab50d58c5c200ac47c7",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/mcmplot/__init__.py",
+      "destination": "plugins/mcm-writer/assets/mcmplot/__init__.py",
+      "source_sha256": "07d0f1e586319e3b7363b9e1084b746fc594740d2bafb54fe60ff9c921cabd32",
+      "destination_sha256": "07d0f1e586319e3b7363b9e1084b746fc594740d2bafb54fe60ff9c921cabd32",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/mcmplot/colors.py",
+      "destination": "plugins/mcm-writer/assets/mcmplot/colors.py",
+      "source_sha256": "9c4ac271d22249738035bbd4b5bad596e8a3d120a4f282c1423448a9473f1c34",
+      "destination_sha256": "9c4ac271d22249738035bbd4b5bad596e8a3d120a4f282c1423448a9473f1c34",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/mcmplot/helpers.py",
+      "destination": "plugins/mcm-writer/assets/mcmplot/helpers.py",
+      "source_sha256": "5e2472ccbe411a52e30515f6dea7d75e0f21eebbd1113beedbea9c8683e3222f",
+      "destination_sha256": "5e2472ccbe411a52e30515f6dea7d75e0f21eebbd1113beedbea9c8683e3222f",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/mcmplot/style.py",
+      "destination": "plugins/mcm-writer/assets/mcmplot/style.py",
+      "source_sha256": "7334549d74120e905de6a0f668026bf619a68867fd04479a6a525a5dcc419450",
+      "destination_sha256": "9ff38f94a0f86c670b1df82e08efb5e2eb7706340867e417ef0826af852001ac",
+      "identical": false
+    },
+    {
+      "source": "MCM_Agent_CN/知识库/文献库/索引清单.md",
+      "destination": "local-resources/知识库/文献库/索引清单.md",
+      "source_sha256": "dd88da8a0be6ef8b48099c224896850bbeadb3cbb95d8f1a237572e73d07a7a6",
+      "destination_sha256": "dd88da8a0be6ef8b48099c224896850bbeadb3cbb95d8f1a237572e73d07a7a6",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/知识库/文献库/范文存档/A题/1.md",
+      "destination": "local-resources/知识库/文献库/范文存档/A题/1.md",
+      "source_sha256": "1372cd04abbc649f837f476045ebdaae91cd325ee95dbfeeb892bf8c47db6cbb",
+      "destination_sha256": "1372cd04abbc649f837f476045ebdaae91cd325ee95dbfeeb892bf8c47db6cbb",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/知识库/文献库/范文存档/A题/2.md",
+      "destination": "local-resources/知识库/文献库/范文存档/A题/2.md",
+      "source_sha256": "4e4e6256ca70e8ee1d2ea702e79fd3e7591677610dabf05a0742c839ee0fd432",
+      "destination_sha256": "4e4e6256ca70e8ee1d2ea702e79fd3e7591677610dabf05a0742c839ee0fd432",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/知识库/文献库/范文存档/A题/3.md",
+      "destination": "local-resources/知识库/文献库/范文存档/A题/3.md",
+      "source_sha256": "69aac1ea6a8f8136da7ab59498cbb0dc8571e552c2eba8ee886f3939ca573e53",
+      "destination_sha256": "69aac1ea6a8f8136da7ab59498cbb0dc8571e552c2eba8ee886f3939ca573e53",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/知识库/文献库/范文存档/B题/1.md",
+      "destination": "local-resources/知识库/文献库/范文存档/B题/1.md",
+      "source_sha256": "5d5c115c25e3af28a879cf7d59acb5f38d0fa85ec6a7149eb8a7bb1bb697146c",
+      "destination_sha256": "5d5c115c25e3af28a879cf7d59acb5f38d0fa85ec6a7149eb8a7bb1bb697146c",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/知识库/文献库/范文存档/B题/2.md",
+      "destination": "local-resources/知识库/文献库/范文存档/B题/2.md",
+      "source_sha256": "7e05a05e0a9963682ecd793930a2c2e751deb1bcd5c8a641c96c487b76b67646",
+      "destination_sha256": "7e05a05e0a9963682ecd793930a2c2e751deb1bcd5c8a641c96c487b76b67646",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/知识库/文献库/范文存档/B题/3.md",
+      "destination": "local-resources/知识库/文献库/范文存档/B题/3.md",
+      "source_sha256": "4f373f45520c7195f2cca109f303cdd9d3730ccc90c2fd6b67fe7fe805c957e8",
+      "destination_sha256": "4f373f45520c7195f2cca109f303cdd9d3730ccc90c2fd6b67fe7fe805c957e8",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/知识库/文献库/范文存档/C题/1.md",
+      "destination": "local-resources/知识库/文献库/范文存档/C题/1.md",
+      "source_sha256": "ddccbaa47342d65215e9dc106931f2c1cd0b5ee6c621f42544c782e2e9e6a561",
+      "destination_sha256": "ddccbaa47342d65215e9dc106931f2c1cd0b5ee6c621f42544c782e2e9e6a561",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/知识库/文献库/范文存档/C题/2.md",
+      "destination": "local-resources/知识库/文献库/范文存档/C题/2.md",
+      "source_sha256": "48fe5a5c79c2a0c43cbd52c787c08ccd342fc65329ba094cf1351700ac51f964",
+      "destination_sha256": "48fe5a5c79c2a0c43cbd52c787c08ccd342fc65329ba094cf1351700ac51f964",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/知识库/文献库/范文存档/C题/3.md",
+      "destination": "local-resources/知识库/文献库/范文存档/C题/3.md",
+      "source_sha256": "77637adf622426c210d340728d2cf4cd6b6101ae1db56272ccf97506ed9fa97b",
+      "destination_sha256": "77637adf622426c210d340728d2cf4cd6b6101ae1db56272ccf97506ed9fa97b",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/知识库/模板与规范/公式编号规范.md",
+      "destination": "local-resources/知识库/模板与规范/公式编号规范.md",
+      "source_sha256": "cee1d33d3798af02f085e1173b589ee95f67ffdf79f340cbd90bc465f22b0d03",
+      "destination_sha256": "cee1d33d3798af02f085e1173b589ee95f67ffdf79f340cbd90bc465f22b0d03",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/知识库/模板与规范/国赛评分细则.md",
+      "destination": "local-resources/知识库/模板与规范/国赛评分细则.md",
+      "source_sha256": "e2e108eedc57bc808638601125e2559c4d75bcbdd3d64d5674e0fdf512cf94bf",
+      "destination_sha256": "e2e108eedc57bc808638601125e2559c4d75bcbdd3d64d5674e0fdf512cf94bf",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/知识库/模板与规范/范文模板/A题.md",
+      "destination": "local-resources/知识库/模板与规范/范文模板/A题.md",
+      "source_sha256": "3b9c29aa98695b51a68a7dd455e5b8149e1d41b648da016f4fb2eabcd2cc6952",
+      "destination_sha256": "3b9c29aa98695b51a68a7dd455e5b8149e1d41b648da016f4fb2eabcd2cc6952",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/知识库/模板与规范/范文模板/B题.md",
+      "destination": "local-resources/知识库/模板与规范/范文模板/B题.md",
+      "source_sha256": "37fab8840102e44a8474ae100afd4e8d740dd5d8318e9d679d610afb8a0c7eed",
+      "destination_sha256": "37fab8840102e44a8474ae100afd4e8d740dd5d8318e9d679d610afb8a0c7eed",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/知识库/模板与规范/范文模板/C题.md",
+      "destination": "local-resources/知识库/模板与规范/范文模板/C题.md",
+      "source_sha256": "26e86c195a2fca3a197bce3b6d77d84a8a1c268eaf2c378a29a9a3c3e9639140",
+      "destination_sha256": "26e86c195a2fca3a197bce3b6d77d84a8a1c268eaf2c378a29a9a3c3e9639140",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/知识库/模板与规范/范文模板/模板.md",
+      "destination": "local-resources/知识库/模板与规范/范文模板/模板.md",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "destination_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "identical": true
+    },
+    {
+      "source": "MCM_Agent_CN/知识库/评委记忆/历史评审意见库.md",
+      "destination": "local-resources/知识库/评委记忆/历史评审意见库.md",
+      "source_sha256": "7b7ba8c5a1359ef5bebfd5009839ff5a4b4f1491eb84aca44770e275b8da2a44",
+      "destination_sha256": "7b7ba8c5a1359ef5bebfd5009839ff5a4b4f1491eb84aca44770e275b8da2a44",
+      "identical": true
+    },
+    {
+      "source": "doc/ai使用报告模板.md",
+      "destination": "local-resources/doc/ai使用报告模板.md",
+      "source_sha256": "36a31c1a5ff43e096a03586cebc2f03de290de5b08d1884ae8a5cdc41566bd70",
+      "destination_sha256": "36a31c1a5ff43e096a03586cebc2f03de290de5b08d1884ae8a5cdc41566bd70",
+      "identical": true
+    },
+    {
+      "source": "doc/总结与讨论部分.md",
+      "destination": "local-resources/doc/总结与讨论部分.md",
+      "source_sha256": "eb5657303a168dc3a73484f974927072fddaa342b694104efd4d54cb96282364",
+      "destination_sha256": "eb5657303a168dc3a73484f974927072fddaa342b694104efd4d54cb96282364",
+      "identical": true
+    },
+    {
+      "source": "doc/摘要.md",
+      "destination": "local-resources/doc/摘要.md",
+      "source_sha256": "9b2886c57abe8db803a21ab1ab87a5ec3b9f86783afe6c7d60ed8d5377d01c4b",
+      "destination_sha256": "9b2886c57abe8db803a21ab1ab87a5ec3b9f86783afe6c7d60ed8d5377d01c4b",
+      "identical": true
+    },
+    {
+      "source": "doc/标题.md",
+      "destination": "local-resources/doc/标题.md",
+      "source_sha256": "afa159bc90bb3aac363830e579b240bff71965b721f510a8d442c69d7ae4e33e",
+      "destination_sha256": "afa159bc90bb3aac363830e579b240bff71965b721f510a8d442c69d7ae4e33e",
+      "identical": true
+    }
+  ],
+  "retained_full_style_templates": 3,
+  "local_paper_count": 9
+}

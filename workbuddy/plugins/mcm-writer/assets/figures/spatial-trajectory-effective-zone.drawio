@@ -1,0 +1,111 @@
+<mxfile host="app.diagrams.net" agent="MCM Writer Agent" version="24.7.17">
+  <diagram id="spatial-trajectory-effective-zone" name="三维轨迹与有效作用域">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="780" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- Small, quiet coordinate frame: one origin and one oblique projection convention. -->
+        <mxCell id="axis-x" value="" style="endArrow=classic;endFill=1;html=1;strokeColor=#2B579A;strokeWidth=1.8;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="620" as="sourcePoint"/>
+            <mxPoint x="930" y="620" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="axis-y" value="" style="endArrow=classic;endFill=1;html=1;strokeColor=#6B8E23;strokeWidth=1.8;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="620" as="sourcePoint"/>
+            <mxPoint x="70" y="500" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="axis-z" value="" style="endArrow=classic;endFill=1;html=1;strokeColor=#E87722;strokeWidth=1.8;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="620" as="sourcePoint"/>
+            <mxPoint x="190" y="155" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="origin" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#1A1A1A;strokeColor=#1A1A1A;" vertex="1" parent="1">
+          <mxGeometry x="183" y="613" width="14" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="origin-label" value="O" style="text;html=1;align=center;verticalAlign=middle;resizable=0;fontFamily=Times New Roman;fontSize=14;fontStyle=2;fontColor=#1A1A1A;" vertex="1" parent="1">
+          <mxGeometry x="158" y="630" width="30" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="label-x" value="x" style="text;html=1;align=center;verticalAlign=middle;resizable=0;fontFamily=Times New Roman;fontSize=16;fontStyle=2;fontColor=#2B579A;" vertex="1" parent="1">
+          <mxGeometry x="935" y="598" width="28" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="label-y" value="y" style="text;html=1;align=center;verticalAlign=middle;resizable=0;fontFamily=Times New Roman;fontSize=16;fontStyle=2;fontColor=#6B8E23;" vertex="1" parent="1">
+          <mxGeometry x="42" y="475" width="28" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="label-z" value="z" style="text;html=1;align=center;verticalAlign=middle;resizable=0;fontFamily=Times New Roman;fontSize=16;fontStyle=2;fontColor=#E87722;" vertex="1" parent="1">
+          <mxGeometry x="202" y="128" width="28" height="28" as="geometry"/>
+        </mxCell>
+
+        <!-- The built-in cone is the single visual carrier of the effective field. -->
+        <mxCell id="effect-cone" value="" style="shape=mxgraph.basic.cone2;dx=0.5;dy=0.85;rotation=-90;whiteSpace=wrap;html=1;fillColor=#DAE8FC;fillOpacity=30;strokeColor=#2B579A;strokeWidth=2;" vertex="1" parent="1" mcmRole="container">
+          <mxGeometry x="485" y="150" width="270" height="600" as="geometry"/>
+        </mxCell>
+        <mxCell id="cone-axis" value="作用轴" style="endArrow=classic;endFill=1;html=1;strokeColor=#6c6c6c;strokeWidth=1.2;dashed=1;dashPattern=7 6;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#6c6c6c;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="320" y="450" as="sourcePoint"/>
+            <mxPoint x="900" y="450" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Target cylinder sits at the far end of the cone instead of floating beside it. -->
+        <mxCell id="target-body" value="" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;fillColor=#F5F5F5;fillOpacity=82;strokeColor=#6c6c6c;strokeWidth=2;" vertex="1" parent="1" mcmRole="overlay">
+          <mxGeometry x="805" y="315" width="155" height="270" as="geometry"/>
+        </mxCell>
+        <mxCell id="target-label" value="目标区域" style="text;html=1;align=center;verticalAlign=middle;resizable=0;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;fontColor=#1A1A1A;" vertex="1" parent="1">
+          <mxGeometry x="835" y="425" width="95" height="28" as="geometry"/>
+        </mxCell>
+
+        <!-- The trajectory crosses the cone and remains visually above the field fill. -->
+        <mxCell id="trajectory" value="" style="curved=1;endArrow=classic;endFill=1;html=1;strokeColor=#2B579A;strokeWidth=3;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="320" y="450" as="sourcePoint"/>
+            <mxPoint x="770" y="265" as="targetPoint"/>
+            <Array as="points">
+              <mxPoint x="430" y="425"/>
+              <mxPoint x="555" y="370"/>
+              <mxPoint x="670" y="300"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="trajectory-start" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#2B579A;strokeColor=#2B579A;" vertex="1" parent="1">
+          <mxGeometry x="313" y="443" width="14" height="14" as="geometry"/>
+        </mxCell>
+        <mxCell id="trajectory-label" value="载体 P(t)" style="text;html=1;align=left;verticalAlign=middle;resizable=0;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;fontColor=#2B579A;" vertex="1" parent="1">
+          <mxGeometry x="315" y="465" width="92" height="28" as="geometry"/>
+        </mxCell>
+
+        <!-- A single orange ellipse marks the effective cross-section; its label is kept outside the curve. -->
+        <mxCell id="effective-zone" value="" style="ellipse;whiteSpace=wrap;html=1;rotation=-8;fillColor=#FFE6CC;fillOpacity=58;strokeColor=#E87722;strokeWidth=2.2;" vertex="1" parent="1" mcmRole="overlay">
+          <mxGeometry x="585" y="285" width="210" height="118" as="geometry"/>
+        </mxCell>
+        <mxCell id="zone-label" value="有效作用域" style="text;html=1;align=center;verticalAlign=middle;resizable=0;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;fontColor=#B95A00;" vertex="1" parent="1">
+          <mxGeometry x="630" y="318" width="120" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="zone-center" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E87722;strokeColor=#E87722;" vertex="1" parent="1">
+          <mxGeometry x="685" y="340" width="10" height="10" as="geometry"/>
+        </mxCell>
+        <mxCell id="radius" value="R" style="startArrow=classic;endArrow=classic;html=1;strokeColor=#E87722;strokeWidth=1.5;fontFamily=Times New Roman;fontSize=15;fontStyle=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="695" y="345" as="sourcePoint"/>
+            <mxPoint x="780" y="330" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- One projection guide communicates height without creating a second pseudo-scene. -->
+        <mxCell id="height-projection" value="" style="endArrow=none;html=1;strokeColor=#6c6c6c;strokeWidth=1.1;dashed=1;dashPattern=6 6;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="670" y="300" as="sourcePoint"/>
+            <mxPoint x="670" y="620" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="height-label" value="高度投影" style="text;html=1;align=left;verticalAlign=middle;resizable=0;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#6c6c6c;" vertex="1" parent="1">
+          <mxGeometry x="678" y="575" width="75" height="24" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

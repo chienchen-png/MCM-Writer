@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="65bd71144e">
+    <diagram id="q3-moisture-response-critical-layout" name="main-side">
+        <mxGraphModel dx="857" dy="793" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="640" background="#FFFFFF" math="0" shadow="0">
+            <root>
+                <mxCell id="0" />
+                <mxCell id="1" parent="0" />
+                <mxCell id="panel-a" value="" style="shape=image;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=1;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjQwIj48cmVjdCB3aWR0aD0iNDAwIiBoZWlnaHQ9IjI0MCIgZmlsbD0iI2YyZjRmNSIvPjwvc3ZnPg==;" parent="1" vertex="1">
+                    <mxGeometry x="30" y="20" width="550" height="548" as="geometry" />
+                </mxCell>
+                <mxCell id="panel-b" value="" style="shape=image;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=1;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjQwIj48cmVjdCB3aWR0aD0iNDAwIiBoZWlnaHQ9IjI0MCIgZmlsbD0iI2YyZjRmNSIvPjwvc3ZnPg==;" parent="1" vertex="1">
+                    <mxGeometry x="620" y="20" width="450" height="240" as="geometry" />
+                </mxCell>
+                <mxCell id="panel-c" value="" style="shape=image;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=1;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjQwIj48cmVjdCB3aWR0aD0iNDAwIiBoZWlnaHQ9IjI0MCIgZmlsbD0iI2YyZjRmNSIvPjwvc3ZnPg==;" parent="1" vertex="1">
+                    <mxGeometry x="620" y="322" width="450" height="240" as="geometry" />
+                </mxCell>
+                <mxCell id="caption-a" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;(a) 短标题&lt;/font&gt;" style="text;html=1;whiteSpace=wrap;overflow=visible;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=16;fontColor=#252D34;spacing=0;" parent="1" vertex="1">
+                    <mxGeometry x="30" y="580" width="550" height="28" as="geometry" />
+                </mxCell>
+                <mxCell id="caption-b" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;(b) 短标题&lt;/font&gt;" style="text;html=1;whiteSpace=wrap;overflow=visible;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=16;fontColor=#252D34;spacing=0;" parent="1" vertex="1">
+                    <mxGeometry x="620" y="270" width="450" height="28" as="geometry" />
+                </mxCell>
+                <mxCell id="caption-c" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;(c) 短标题&lt;/font&gt;" style="text;html=1;whiteSpace=wrap;overflow=visible;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=16;fontColor=#252D34;spacing=0;" parent="1" vertex="1">
+                    <mxGeometry x="620" y="580" width="450" height="28" as="geometry" />
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

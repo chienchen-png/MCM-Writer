@@ -1,4 +1,4 @@
-name: Verify desktop edition
+name: Verify desktop editions
 on:
   push:
   pull_request:
@@ -10,6 +10,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
+        edition: [codex, workbuddy, deepseek-harness]
+        os: [ubuntu-22.04, ubuntu-24.04, windows-2022]
         include:
           - os: ubuntu-22.04
             python: "3.9"
@@ -18,20 +20,30 @@ jobs:
           - os: windows-2022
             python: "3.11"
     runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        working-directory: ${{ matrix.edition }}
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
         with:
           python-version: ${{ matrix.python }}
       - run: python -X utf8 tools/check_release.py
       - run: python -X utf8 -m unittest discover -s tests -v
       - run: python -X utf8 tools/desktop_smoke.py
-      - run: python tools/package.py
+      - run: python -X utf8 tools/package.py
   plots:
+    strategy:
+      fail-fast: false
+      matrix:
+        edition: [codex, workbuddy, deepseek-harness]
     runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: ${{ matrix.edition }}
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
         with:
           python-version: "3.11"
       - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends fonts-noto-cjk texlive-xetex texlive-lang-chinese texlive-latex-extra texlive-fonts-recommended

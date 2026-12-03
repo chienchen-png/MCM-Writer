@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+dist/
+local-resources/
+docs/research-previews/
+docs/main-side.png
+.venv/
+.env
+.env.*
+auth.json
+credentials.json
+*.aux
+*.log
+*.out
+*.synctex.gz
+!plugins/mcm-writer/assets/examples/*.pdf

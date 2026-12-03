@@ -1,0 +1,219 @@
+{
+  "parameterized_types": 35,
+  "formal_input_renders": 70,
+  "legacy_python_sources": 28,
+  "logic_color_masters": 12,
+  "logic_gray_masters": 12,
+  "checks": [
+    {
+      "id": "D1.6",
+      "demo": true,
+      "formal_input_fixtures": 2,
+      "warnings": []
+    },
+    {
+      "id": "D2.4",
+      "demo": true,
+      "formal_input_fixtures": 2,
+      "warnings": []
+    },
+    {
+      "id": "D3.1",
+      "demo": true,
+      "formal_input_fixtures": 2,
+      "warnings": []
+    },
+    {
+      "id": "D3.4",
+      "demo": true,
+      "formal_input_fixtures": 2,
+      "warnings": []
+    },
+    {
+      "id": "D3.5",
+      "demo": true,
+      "formal_input_fixtures": 2,
+      "warnings": []
+    },
+    {
+      "id": "D4.1",
+      "demo": true,
+      "formal_input_fixtures": 2,
+      "warnings": []
+    },
+    {
+      "id": "D4.3",
+      "demo": true,
+      "formal_input_fixtures": 2,
+      "warnings": []
+    },
+    {
+      "id": "D5.4",
+      "demo": true,
+      "formal_input_fixtures": 2,
+      "warnings": []
+    },
+    {
+      "id": "D6.1",
+      "demo": true,
+      "formal_input_fixtures": 2,
+      "warnings": []
+    },
+    {
+      "id": "D6.2",
+      "demo": true,
+      "formal_input_fixtures": 2,
+      "warnings": []
+    },
+    {
+      "id": "D6.3",
+      "demo": true,
+      "formal_input_fixtures": 2,
+      "warnings": []
+    },
+    {
+      "id": "D6.4",
+      "demo": true,
+      "formal_input_fixtures": 2,
+      "warnings": []
+    },
+    {
+      "id": "D6.5",
+      "demo": true,
+      "formal_input_fixtures": 2,
+      "warnings": []
+    },
+    {
+      "id": "D6.6",
+      "demo": true,
+      "formal_input_fixtures": 2,
+      "warnings": []
+    },
+    {
+      "id": "D6.7",
+      "demo": true,
+      "formal_input_fixtures": 2,
+      "warnings": []
+    },
+    {
+      "id": "D6.11",
+      "demo": true,
+      "formal_input_fixtures": 2,
+      "warnings": []
+    },
+    {
+      "id": "D6.12",
+      "demo": true,
+      "formal_input_fixtures": 2,
+      "warnings": []
+    },
+    {
+      "id": "D6.13",
+      "demo": true,
+      "formal_input_fixtures": 2,
+      "warnings": []
+    },
+    {
+      "id": "D6.14",
+      "demo": true,
+      "formal_input_fixtures": 2,
+      "warnings": []
+    },
+    {
+      "id": "D6.15",
+      "demo": true,
+      "formal_input_fixtures": 2,
+      "warnings": []
+    },
+    {
+      "id": "D6.16",
+      "demo": true,
+      "formal_input_fixtures": 2,
+      "warnings": []
+    },
+    {
+      "id": "D8.7",
+      "demo": true,
+      "formal_input_fixtures": 2,
+      "warnings": []
+    },
+    {
+      "id": "D8.8",
+      "demo": true,
+      "formal_input_fixtures": 2,
+      "warnings": []
+    },
+    {
+      "id": "D8.12",
+      "demo": true,
+      "formal_input_fixtures": 2,
+      "warnings": []
+    },
+    {
+      "id": "D9.1",
+      "demo": true,
+      "formal_input_fixtures": 2,
+      "warnings": []
+    },
+    {
+      "id": "D9.2",
+      "demo": true,
+      "formal_input_fixtures": 2,
+      "warnings": []
+    },
+    {
+      "id": "D9.3",
+      "demo": true,
+      "formal_input_fixtures": 2,
+      "warnings": []
+    },
+    {
+      "id": "N1",
+      "demo": true,
+      "formal_input_fixtures": 2,
+      "warnings": []
+    },
+    {
+      "id": "N2",
+      "demo": true,
+      "formal_input_fixtures": 2,
+      "warnings": []
+    },
+    {
+      "id": "N3",
+      "demo": true,
+      "formal_input_fixtures": 2,
+      "warnings": []
+    },
+    {
+      "id": "N4",
+      "demo": true,
+      "formal_input_fixtures": 2,
+      "warnings": []
+    },
+    {
+      "id": "N5",
+      "demo": true,
+      "formal_input_fixtures": 2,
+      "warnings": []
+    },
+    {
+      "id": "N6",
+      "demo": true,
+      "formal_input_fixtures": 2,
+      "warnings": []
+    },
+    {
+      "id": "N7",
+      "demo": true,
+      "formal_input_fixtures": 2,
+      "warnings": []
+    },
+    {
+      "id": "N8",
+      "demo": true,
+      "formal_input_fixtures": 2,
+      "warnings": []
+    }
+  ]
+}

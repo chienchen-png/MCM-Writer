@@ -1,0 +1,156 @@
+[
+  {
+    "id": "L1.1",
+    "name": "算法流程",
+    "skeleton": "双列：左列编号步骤纵向排列，右列逐行产出（平行四边形），行内细线、行间粗箭头",
+    "scene": "逐步计算且有中间产出的场合：样本构建、数据清洗与匹配、估计实施、算法步骤；无产出时去掉右列即为单链流程图",
+    "data_requirements": "步骤序列与产出物",
+    "priority": "高",
+    "source_status": "已入库",
+    "color": [
+      "logic/color/L1.1_算法流程.drawio"
+    ],
+    "gray": [
+      "logic/gray/L1.1_算法流程.drawio"
+    ]
+  },
+  {
+    "id": "L1.2",
+    "name": "循环流程",
+    "skeleton": "嵌套虚线容器（外层迭代套内层求解）、判断菱形、两级回流线",
+    "scene": "有迭代或返工的场合：迭代求解与收敛、参数反复校准、内外两层反馈",
+    "data_requirements": "循环体与退出条件",
+    "priority": "中",
+    "source_status": "已入库",
+    "color": [
+      "logic/color/L1.2_循环流程.drawio"
+    ],
+    "gray": [
+      "logic/gray/L1.2_循环流程.drawio"
+    ]
+  },
+  {
+    "id": "L2.1",
+    "name": "分层架构",
+    "skeleton": "三条横向虚线容器纵向堆叠，带内要素等宽并列，带间粗箭头",
+    "scene": "多层构成或三段推进的场合：研究框架、理论框架、分析框架、指标体系、分层体系、总体结构",
+    "data_requirements": "各带名称与带内要素",
+    "priority": "高",
+    "source_status": "已入库",
+    "color": [
+      "logic/color/L2.1_分层架构.drawio"
+    ],
+    "gray": [
+      "logic/gray/L2.1_分层架构.drawio"
+    ]
+  },
+  {
+    "id": "L2.2",
+    "name": "模块架构",
+    "skeleton": "模块等大排成网格，连线标调用方向（双向调用用两端箭头）",
+    "scene": "模块之间有调用或依赖的场合：系统组成、模型组件、变量模块、功能划分",
+    "data_requirements": "模块清单与依赖",
+    "priority": "中",
+    "source_status": "已入库",
+    "color": [
+      "logic/color/L2.2_模块架构.drawio",
+      "logic/color/L2.2_模块架构_中心辐射.drawio"
+    ],
+    "gray": [
+      "logic/gray/L2.2_模块架构.drawio",
+      "logic/gray/L2.2_模块架构_中心辐射.drawio"
+    ]
+  },
+  {
+    "id": "L2.3",
+    "name": "技术路线图",
+    "skeleton": "阶段容器横向并列、各含纵向任务，阶段间箭头必写推进说明，底部留回溯带",
+    "scene": "分阶段推进的场合：技术路线、研究路径、总体方案、实施阶段",
+    "data_requirements": "阶段名与各阶段任务",
+    "priority": "高",
+    "source_status": "已入库",
+    "color": [
+      "logic/color/L2.3_技术路线图.drawio"
+    ],
+    "gray": [
+      "logic/gray/L2.3_技术路线图.drawio"
+    ]
+  },
+  {
+    "id": "L3.1",
+    "name": "概念关系图",
+    "skeleton": "构念绕圆周等分排布，连线以线宽表强弱，跨节点强关联用短对角线",
+    "scene": "构念之间只有理论关联、强弱可辨但不必给数值的场合：理论谱系、概念关联网络、构念关系",
+    "data_requirements": "构念与边清单",
+    "priority": "中",
+    "source_status": "已入库",
+    "color": [
+      "logic/color/L3.1_概念关系图.drawio"
+    ],
+    "gray": [
+      "logic/gray/L3.1_概念关系图.drawio"
+    ]
+  },
+  {
+    "id": "L4.1",
+    "name": "逻辑树",
+    "skeleton": "自上而下递归，同层顶端对齐等距，各分支宽度随内容，层间留白明显",
+    "scene": "逐层分解的场合：问题分解、影响因素拆解、归因树、子问题展开",
+    "data_requirements": "根节点与子节点",
+    "priority": "高",
+    "source_status": "已入库",
+    "color": [
+      "logic/color/L4.1_逻辑树.drawio"
+    ],
+    "gray": [
+      "logic/gray/L4.1_逻辑树.drawio"
+    ]
+  },
+  {
+    "id": "L4.2",
+    "name": "矩阵分类",
+    "skeleton": "象限铺满格网的矩形面，十字轴压在面上，外框闭合，只给「两维度同档」的对角线着色",
+    "scene": "一个或两个维度切分对象的场合：象限归置、类型学划分、策略选择、优先级排布",
+    "data_requirements": "两个维度与类别",
+    "priority": "中",
+    "source_status": "已入库",
+    "color": [
+      "logic/color/L4.2_矩阵分类.drawio",
+      "logic/color/L4.2_矩阵分类_三乘三.drawio"
+    ],
+    "gray": [
+      "logic/gray/L4.2_矩阵分类.drawio",
+      "logic/gray/L4.2_矩阵分类_三乘三.drawio"
+    ]
+  },
+  {
+    "id": "L5.1",
+    "name": "泳道图",
+    "skeleton": "每道一个泳道容器并标角色，角色栏在左、回流线在右，跨道箭头垂直穿越",
+    "scene": "多主体分工的场合：角色与职责分工、数据方与模型方的协作、并行任务的交接",
+    "data_requirements": "角色清单与步骤",
+    "priority": "中",
+    "source_status": "已入库",
+    "color": [
+      "logic/color/L5.1_泳道图.drawio"
+    ],
+    "gray": [
+      "logic/gray/L5.1_泳道图.drawio"
+    ]
+  },
+  {
+    "id": "L5.2",
+    "name": "时间线对照",
+    "skeleton": "两条（或三条）平行时间轴，刻度对齐，同一时点用竖向虚线相连",
+    "scene": "多条线索并行演进的场合：制度演进与研究推进的对照、并行大事记、阶段对照",
+    "data_requirements": "各线事件与时间",
+    "priority": "低",
+    "source_status": "已入库",
+    "color": [
+      "logic/color/L5.2_时间线对照.drawio"
+    ],
+    "gray": [
+      "logic/gray/L5.2_时间线对照.drawio"
+    ]
+  }
+]

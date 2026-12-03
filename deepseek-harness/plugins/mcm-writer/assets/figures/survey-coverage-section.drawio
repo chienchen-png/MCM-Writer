@@ -1,0 +1,103 @@
+<mxfile host="app.diagrams.net" agent="MCM Writer Agent" version="24.7.17">
+  <diagram id="survey-coverage-section" name="覆盖带与扫描截面">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="760" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="surface" value="水面 / 扫描基准" style="endArrow=none;strokeColor=#2B579A;strokeWidth=2;fontSize=14;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="80" y="180" as="sourcePoint" />
+            <mxPoint x="1120" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="terrain" value="倾斜地形 / 海底" style="endArrow=none;strokeColor=#1A1A1A;strokeWidth=3;fontSize=14;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="90" y="650" as="sourcePoint" />
+            <mxPoint x="1110" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="platform-1" value="测线 1" style="rounded=1;arcSize=45;fillColor=#F5F5F5;strokeColor=#6c6c6c;fontSize=13;" vertex="1" parent="1" mcmRole="overlay">
+          <mxGeometry x="245" y="130" width="110" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="beam-l-1" value="" style="endArrow=none;strokeColor=#2B579A;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="180" as="sourcePoint" />
+            <mxPoint x="110" y="645.6470588235294" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="beam-r-1" value="" style="endArrow=none;strokeColor=#2B579A;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="180" as="sourcePoint" />
+            <mxPoint x="490" y="559.6470588235294" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="center-1" value="D" style="endArrow=none;html=1;strokeColor=#6c6c6c;strokeWidth=1.2;dashed=1;dashPattern=6 5;fontSize=12;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="180" as="sourcePoint" />
+            <mxPoint x="300" y="602.6470588235294" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="platform-2" value="测线 2" style="rounded=1;arcSize=45;fillColor=#F5F5F5;strokeColor=#6c6c6c;fontSize=13;" vertex="1" parent="1" mcmRole="overlay">
+          <mxGeometry x="545" y="130" width="110" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="beam-l-2" value="" style="endArrow=none;strokeColor=#2B579A;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="180" as="sourcePoint" />
+            <mxPoint x="410" y="578.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="beam-r-2" value="" style="endArrow=none;strokeColor=#2B579A;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="180" as="sourcePoint" />
+            <mxPoint x="790" y="492.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="center-2" value="D" style="endArrow=none;html=1;strokeColor=#6c6c6c;strokeWidth=1.2;dashed=1;dashPattern=6 5;fontSize=12;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="180" as="sourcePoint" />
+            <mxPoint x="600" y="535.0" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="platform-3" value="测线 3" style="rounded=1;arcSize=45;fillColor=#F5F5F5;strokeColor=#6c6c6c;fontSize=13;" vertex="1" parent="1" mcmRole="overlay">
+          <mxGeometry x="845" y="130" width="110" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="beam-l-3" value="" style="endArrow=none;strokeColor=#2B579A;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="900" y="180" as="sourcePoint" />
+            <mxPoint x="710" y="510.3529411764706" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="beam-r-3" value="" style="endArrow=none;strokeColor=#2B579A;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="900" y="180" as="sourcePoint" />
+            <mxPoint x="1090" y="424.3529411764706" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="center-3" value="D" style="endArrow=none;html=1;strokeColor=#6c6c6c;strokeWidth=1.2;dashed=1;dashPattern=6 5;fontSize=12;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="900" y="180" as="sourcePoint" />
+            <mxPoint x="900" y="467.3529411764706" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="overlap" value="重叠宽度 ΔW" style="startArrow=classic;endArrow=classic;strokeColor=#E87722;strokeWidth=2;fontSize=14;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="485" y="520" as="sourcePoint" />
+            <mxPoint x="610" y="492" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="slope-angle" value="" style="curved=1;endArrow=none;strokeColor=#6B8E23;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="900" y="590" as="sourcePoint" />
+            <mxPoint x="990" y="540" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="950" y="590" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="slope-label" value="坡角 α" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#6B8E23;" vertex="1" parent="1">
+          <mxGeometry x="940" y="560" width="70" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

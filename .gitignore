@@ -13,4 +13,6 @@ credentials.json
 *.log
 *.out
 *.synctex.gz
-!plugins/mcm-writer/assets/examples/*.pdf
+!codex/plugins/mcm-writer/assets/examples/*.pdf
+!workbuddy/plugins/mcm-writer/assets/examples/*.pdf
+!deepseek-harness/plugins/mcm-writer/assets/examples/*.pdf

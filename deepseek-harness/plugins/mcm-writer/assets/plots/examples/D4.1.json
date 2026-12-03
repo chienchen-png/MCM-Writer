@@ -1,0 +1,40 @@
+{
+  "type": "D4.1",
+  "mode": "demo",
+  "values": {
+    "estimate": [
+      -0.618,
+      -0.3605,
+      0.10300000000000001,
+      0.309,
+      0.6695000000000001
+    ],
+    "lower": [
+      -0.8240000000000001,
+      -0.5665000000000001,
+      -0.10300000000000001,
+      0.10299999999999998,
+      0.4635
+    ],
+    "upper": [
+      -0.3605,
+      -0.10299999999999998,
+      0.3605,
+      0.5665000000000001,
+      0.927
+    ],
+    "labels": [
+      "Feature 1",
+      "Feature 2",
+      "Feature 3",
+      "Feature 4",
+      "Feature 5"
+    ]
+  },
+  "options": {
+    "width_mm": 180,
+    "height_mm": 110,
+    "xlabel": "Effect (supplied intervals)",
+    "interval_kind": "synthetic demonstration intervals"
+  }
+}

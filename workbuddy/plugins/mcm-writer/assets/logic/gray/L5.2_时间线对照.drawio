@@ -1,0 +1,67 @@
+<mxfile host="app.diagrams.net" agent="research-figures" version="24.0.0">
+  <diagram name="L5.2 时间线对照" id="diagram-1">
+    <mxGraphModel dx="1400" dy="1000" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="661" pageHeight="400" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="nm1" value="制度演进" style="text;html=1;align=right;verticalAlign=middle;fontSize=9;strokeColor=none;fillColor=none;" role="decor" vertex="1" parent="1">
+          <mxGeometry x="24" y="120" width="120" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="ax1" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#6c6c6c;strokeColor=none;fontSize=9;strokeWidth=1.1;" role="decor" vertex="1" parent="1">
+          <mxGeometry x="156" y="130" width="465" height="2" as="geometry"/>
+        </mxCell>
+        <mxCell id="dt1_1" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#FFFFFF;strokeColor=#6c6c6c;fontSize=9;strokeWidth=1.1;shape=ellipse;" role="decor" vertex="1" parent="1">
+          <mxGeometry x="200" y="127" width="7" height="7" as="geometry"/>
+        </mxCell>
+        <mxCell id="ev1_1" value="2016 绿色债券指引" style="text;html=1;align=center;verticalAlign=middle;fontSize=8;strokeColor=none;fillColor=none;" role="decor" vertex="1" parent="1">
+          <mxGeometry x="144" y="144" width="116" height="18" as="geometry"/>
+        </mxCell>
+        <mxCell id="dt1_2" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#FFFFFF;strokeColor=#6c6c6c;fontSize=9;strokeWidth=1.1;shape=ellipse;" role="decor" vertex="1" parent="1">
+          <mxGeometry x="386" y="127" width="7" height="7" as="geometry"/>
+        </mxCell>
+        <mxCell id="ev1_2" value="2021 碳中和债" style="text;html=1;align=center;verticalAlign=middle;fontSize=8;strokeColor=none;fillColor=none;" role="decor" vertex="1" parent="1">
+          <mxGeometry x="330" y="144" width="116" height="18" as="geometry"/>
+        </mxCell>
+        <mxCell id="dt1_3" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#FFFFFF;strokeColor=#6c6c6c;fontSize=9;strokeWidth=1.1;shape=ellipse;" role="decor" vertex="1" parent="1">
+          <mxGeometry x="548" y="127" width="7" height="7" as="geometry"/>
+        </mxCell>
+        <mxCell id="ev1_3" value="2024 信息披露新规" style="text;html=1;align=center;verticalAlign=middle;fontSize=8;strokeColor=none;fillColor=none;" role="decor" vertex="1" parent="1">
+          <mxGeometry x="493" y="144" width="116" height="18" as="geometry"/>
+        </mxCell>
+        <mxCell id="nm2" value="研究方法" style="text;html=1;align=right;verticalAlign=middle;fontSize=9;strokeColor=none;fillColor=none;" role="decor" vertex="1" parent="1">
+          <mxGeometry x="24" y="270" width="120" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="ax2" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#6c6c6c;strokeColor=none;fontSize=9;strokeWidth=1.1;" role="decor" vertex="1" parent="1">
+          <mxGeometry x="156" y="280" width="465" height="2" as="geometry"/>
+        </mxCell>
+        <mxCell id="dt2_1" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#FFFFFF;strokeColor=#6c6c6c;fontSize=9;strokeWidth=1.1;shape=ellipse;" role="decor" vertex="1" parent="1">
+          <mxGeometry x="246" y="277" width="7" height="7" as="geometry"/>
+        </mxCell>
+        <mxCell id="ev2_1" value="PSM 匹配" style="text;html=1;align=center;verticalAlign=middle;fontSize=8;strokeColor=none;fillColor=none;" role="decor" vertex="1" parent="1">
+          <mxGeometry x="191" y="294" width="116" height="18" as="geometry"/>
+        </mxCell>
+        <mxCell id="dt2_2" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#FFFFFF;strokeColor=#6c6c6c;fontSize=9;strokeWidth=1.1;shape=ellipse;" role="decor" vertex="1" parent="1">
+          <mxGeometry x="409" y="277" width="7" height="7" as="geometry"/>
+        </mxCell>
+        <mxCell id="ev2_2" value="DID 估计" style="text;html=1;align=center;verticalAlign=middle;fontSize=8;strokeColor=none;fillColor=none;" role="decor" vertex="1" parent="1">
+          <mxGeometry x="354" y="294" width="116" height="18" as="geometry"/>
+        </mxCell>
+        <mxCell id="dt2_3" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#FFFFFF;strokeColor=#6c6c6c;fontSize=9;strokeWidth=1.1;shape=ellipse;" role="decor" vertex="1" parent="1">
+          <mxGeometry x="572" y="277" width="7" height="7" as="geometry"/>
+        </mxCell>
+        <mxCell id="ev2_3" value="异质性分析" style="text;html=1;align=center;verticalAlign=middle;fontSize=8;strokeColor=none;fillColor=none;" role="decor" vertex="1" parent="1">
+          <mxGeometry x="516" y="294" width="116" height="18" as="geometry"/>
+        </mxCell>
+        <mxCell id="link1" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#c9c9c9;strokeColor=none;fontSize=9;strokeWidth=1.1;dashed=1;" role="decor" vertex="1" parent="1">
+          <mxGeometry x="202" y="130" width="1" height="150" as="geometry"/>
+        </mxCell>
+        <mxCell id="link2" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#c9c9c9;strokeColor=none;fontSize=9;strokeWidth=1.1;dashed=1;" role="decor" vertex="1" parent="1">
+          <mxGeometry x="388" y="130" width="1" height="150" as="geometry"/>
+        </mxCell>
+        <mxCell id="link3" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#c9c9c9;strokeColor=none;fontSize=9;strokeWidth=1.1;dashed=1;" role="decor" vertex="1" parent="1">
+          <mxGeometry x="551" y="130" width="1" height="150" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

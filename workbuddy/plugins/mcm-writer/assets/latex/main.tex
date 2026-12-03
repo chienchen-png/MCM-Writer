@@ -1,0 +1,23 @@
+% !TeX program = xelatex
+\documentclass[UTF8,12pt,a4paper,fontset=fandol]{ctexart}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,booktabs,graphicx}
+\usepackage[hidelinks]{hyperref}
+\numberwithin{equation}{section}
+\title{论文题目}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+简述研究对象、求解方法、关键结果和适用条件。
+\end{abstract}
+\input{chapter/body}
+\appendix
+\ctexset{section={number={附录\Alph{section}}},
+  subsection={number={\Alph{section}.\arabic{subsection}}}}
+\section{支撑材料清单}
+列出实际提交的文件及其用途。
+\section{程序说明}
+说明运行环境、程序入口和输入输出。
+\end{document}

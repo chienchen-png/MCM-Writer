@@ -1,0 +1,23 @@
+\documentclass{article}
+\usepackage[paperwidth=7cm,paperheight=4cm,margin=0.35cm]{geometry}
+\usepackage{tikz}
+\pagestyle{empty}
+\begin{document}
+\centering
+\begin{tikzpicture}[x={(1cm,0cm)},y={(0.35cm,0.18cm)},z={(0cm,1cm)}]
+% Each ring uses the same radial basis and axial direction.
+\def\ring#1#2{\draw[#2,variable=\u,domain=0:360,samples=100]
+  plot ({#1},{cos(\u)},{sin(\u)});}
+\ring{0}{gray}
+\draw[fill=blue!7,draw=none,variable=\u,domain=0:360,samples=100]
+  plot ({2.2},{cos(\u)},{sin(\u)}) -- cycle;
+\ring{2.2}{blue!60!black,dashed}
+\ring{4}{black}
+% The apparent contour touches each ring at a common projected normal.
+\pgfmathsetmacro{\tangent}{atan2(1,0.18)}
+\foreach \v in {\tangent,\tangent+180}{
+  \draw (0,{cos(\v)},{sin(\v)}) -- (4,{cos(\v)},{sin(\v)});
+}
+\draw[->] (4,0,0) -- (4,0,1) node[midway,right] {$R$};
+\end{tikzpicture}
+\end{document}

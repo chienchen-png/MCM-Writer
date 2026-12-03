@@ -1,0 +1,55 @@
+<mxfile host="app.diagrams.net" agent="research-figures" version="24.0.0">
+  <diagram name="L1.1 算法流程" id="diagram-1">
+    <mxGraphModel dx="1400" dy="1000" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="661" pageHeight="470" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="s1" value="1 定义样本区间" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#D8E1E9;strokeColor=#2F5C8A;fontSize=9;strokeWidth=1.1;" vertex="1" parent="1">
+          <mxGeometry x="194" y="44" width="126" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="o1" value="初始样本清单" style="whiteSpace=wrap;html=1;shape=parallelogram;perimeter=parallelogramPerimeter;fillColor=#ECF0E8;strokeColor=#7D9A63;fontSize=9;strokeWidth=1.1;" vertex="1" parent="1">
+          <mxGeometry x="370" y="44" width="98" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="eo1" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#6c6c6c;strokeWidth=1.0;exitX=1.00;exitY=0.50;entryX=0.00;entryY=0.50;" edge="1" source="s1" target="o1" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="s2" value="2 匹配处理组与对照组" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#D8E1E9;strokeColor=#2F5C8A;fontSize=9;strokeWidth=1.1;" vertex="1" parent="1">
+          <mxGeometry x="194" y="136" width="126" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="o2" value="匹配后样本" style="whiteSpace=wrap;html=1;shape=parallelogram;perimeter=parallelogramPerimeter;fillColor=#ECF0E8;strokeColor=#7D9A63;fontSize=9;strokeWidth=1.1;" vertex="1" parent="1">
+          <mxGeometry x="370" y="136" width="98" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="eo2" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#6c6c6c;strokeWidth=1.0;exitX=1.00;exitY=0.50;entryX=0.00;entryY=0.50;" edge="1" source="s2" target="o2" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="s3" value="3 估计处理效应" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#D8E1E9;strokeColor=#2F5C8A;fontSize=9;strokeWidth=1.1;" vertex="1" parent="1">
+          <mxGeometry x="194" y="228" width="126" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="o3" value="效应估计值" style="whiteSpace=wrap;html=1;shape=parallelogram;perimeter=parallelogramPerimeter;fillColor=#ECF0E8;strokeColor=#7D9A63;fontSize=9;strokeWidth=1.1;" vertex="1" parent="1">
+          <mxGeometry x="370" y="228" width="98" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="eo3" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#6c6c6c;strokeWidth=1.0;exitX=1.00;exitY=0.50;entryX=0.00;entryY=0.50;" edge="1" source="s3" target="o3" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="s4" value="4 检验平行趋势" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#D8E1E9;strokeColor=#2F5C8A;fontSize=9;strokeWidth=1.1;" vertex="1" parent="1">
+          <mxGeometry x="194" y="320" width="126" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="o4" value="检验统计量" style="whiteSpace=wrap;html=1;shape=parallelogram;perimeter=parallelogramPerimeter;fillColor=#ECF0E8;strokeColor=#7D9A63;fontSize=9;strokeWidth=1.1;" vertex="1" parent="1">
+          <mxGeometry x="370" y="320" width="98" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="eo4" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#6c6c6c;strokeWidth=1.0;exitX=1.00;exitY=0.50;entryX=0.00;entryY=0.50;" edge="1" source="s4" target="o4" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="es1" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#4A4A4A;strokeWidth=2.0;exitX=0.50;exitY=1.00;entryX=0.50;entryY=0.00;" edge="1" source="s1" target="s2" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="es2" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#4A4A4A;strokeWidth=2.0;exitX=0.50;exitY=1.00;entryX=0.50;entryY=0.00;" edge="1" source="s2" target="s3" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="es3" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#4A4A4A;strokeWidth=2.0;exitX=0.50;exitY=1.00;entryX=0.50;entryY=0.00;" edge="1" source="s3" target="s4" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

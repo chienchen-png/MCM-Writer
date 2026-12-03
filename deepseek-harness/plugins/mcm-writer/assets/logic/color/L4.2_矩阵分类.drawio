@@ -1,0 +1,37 @@
+<mxfile host="app.diagrams.net" agent="research-figures" version="24.0.0">
+  <diagram name="L4.2 矩阵分类" id="diagram-1">
+    <mxGraphModel dx="1400" dy="1000" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="661" pageHeight="450" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="q1" value="低市场化 · 强规制" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#FFFFFF;strokeColor=none;fontSize=11;strokeWidth=1.1;" vertex="1" parent="1">
+          <mxGeometry x="150" y="62" width="224" height="162" as="geometry"/>
+        </mxCell>
+        <mxCell id="q2" value="高市场化 · 强规制" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#D8E1E9;strokeColor=none;fontSize=11;strokeWidth=1.1;" vertex="1" parent="1">
+          <mxGeometry x="374" y="62" width="224" height="162" as="geometry"/>
+        </mxCell>
+        <mxCell id="q3" value="低市场化 · 弱规制" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#D8E1E9;strokeColor=none;fontSize=11;strokeWidth=1.1;" vertex="1" parent="1">
+          <mxGeometry x="150" y="224" width="224" height="162" as="geometry"/>
+        </mxCell>
+        <mxCell id="q4" value="高市场化 · 弱规制" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#FFFFFF;strokeColor=none;fontSize=11;strokeWidth=1.1;" vertex="1" parent="1">
+          <mxGeometry x="374" y="224" width="224" height="162" as="geometry"/>
+        </mxCell>
+        <mxCell id="fr" style="whiteSpace=wrap;html=1;rounded=0;fillColor=none;strokeColor=#6c6c6c;fontSize=9;strokeWidth=2;" role="decor" vertex="1" parent="1">
+          <mxGeometry x="150" y="62" width="449" height="323" as="geometry"/>
+        </mxCell>
+        <mxCell id="ax" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#6c6c6c;strokeColor=none;fontSize=9;strokeWidth=1.1;" role="decor" vertex="1" parent="1">
+          <mxGeometry x="150" y="222" width="449" height="2" as="geometry"/>
+        </mxCell>
+        <mxCell id="ay" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#6c6c6c;strokeColor=none;fontSize=9;strokeWidth=1.1;" role="decor" vertex="1" parent="1">
+          <mxGeometry x="374" y="62" width="2" height="323" as="geometry"/>
+        </mxCell>
+        <mxCell id="xl" value="市场化程度" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;strokeColor=none;fillColor=none;" role="decor" vertex="1" parent="1">
+          <mxGeometry x="314" y="399" width="120" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="yl" value="环境规制强度" style="text;html=1;align=center;verticalAlign=middle;fontSize=10;strokeColor=none;fillColor=none;rotation=270;" role="decor" vertex="1" parent="1">
+          <mxGeometry x="46" y="214" width="120" height="20" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

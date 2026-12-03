@@ -1,0 +1,1052 @@
+[
+  {
+    "source": ".github/skills/research-figures/references/templates/data/D1.6_雨云图.py",
+    "target": "plugins/mcm-writer/assets/plots/recipes/D1.6_雨云图.py",
+    "scope": "package",
+    "sha256": "b293cf47a38fcfb307908ed7fdf535bfe3fc3ac1402a1223bc436792ffd08c00"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/D2.4_二维密度图.py",
+    "target": "plugins/mcm-writer/assets/plots/recipes/D2.4_二维密度图.py",
+    "scope": "package",
+    "sha256": "7f829961b4d1c3f3cd84e8f5048b054e3903d16e3882e5bfe37b795ce54aacad"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/D3.1_双三角相关图.py",
+    "target": "plugins/mcm-writer/assets/plots/recipes/D3.1_双三角相关图.py",
+    "scope": "package",
+    "sha256": "1ab1e1c447c974163240a515d9fa72e1f5cfdcb734d662f8f2b7e006fbdf2605"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/D3.1_相关矩阵连线图.py",
+    "target": "plugins/mcm-writer/assets/plots/recipes/D3.1_相关矩阵连线图.py",
+    "scope": "package",
+    "sha256": "cd73436d17b820de1e31f2c404d581a6d9365b1dfec01af4763d88572ce31473"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/D3.4_相关系数图.py",
+    "target": "plugins/mcm-writer/assets/plots/recipes/D3.4_相关系数图.py",
+    "scope": "package",
+    "sha256": "eee0e4d4906a6fe7c9c712f80ee0ccb15719ec931ae8f7291f5fd3a0d5774b86"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/D3.5_相关系数棒棒糖图.py",
+    "target": "plugins/mcm-writer/assets/plots/recipes/D3.5_相关系数棒棒糖图.py",
+    "scope": "package",
+    "sha256": "89268d837878001f2f1b6a2b53c27936a484a28c063d58b3348e4a25b6b29623"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/D4.1_森林图.py",
+    "target": "plugins/mcm-writer/assets/plots/recipes/D4.1_森林图.py",
+    "scope": "package",
+    "sha256": "4ac8760b86836683585c608e2098a08719b3ae9e91ee00b1e1c766b84b6950ef"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/D4.3_火山图.py",
+    "target": "plugins/mcm-writer/assets/plots/recipes/D4.3_火山图.py",
+    "scope": "package",
+    "sha256": "1d036feac050c0a2e91cdcd850d5f8fcdb8774377028566d1a7e205299cbc555"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/D5.4_处理时点趋势图.py",
+    "target": "plugins/mcm-writer/assets/plots/recipes/D5.4_处理时点趋势图.py",
+    "scope": "package",
+    "sha256": "98dca76d9d5599e3d5ce3ea7c57ae2a96d981d013d528b6f09f6dbaf139a53a5"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/D6.11_特征依赖图.py",
+    "target": "plugins/mcm-writer/assets/plots/recipes/D6.11_特征依赖图.py",
+    "scope": "package",
+    "sha256": "59be7ad3e71ec746f9dd4cea2d80cfc17275e80b962fe30d3f63a157a6e13e81"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/D6.12_径向占比图.py",
+    "target": "plugins/mcm-writer/assets/plots/recipes/D6.12_径向占比图.py",
+    "scope": "package",
+    "sha256": "32e80220198f99477f5958a57014b9ef4f0fe46e80a5cb71bce753a8d953bd9f"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/D6.13_SHAP叠加摘要图.py",
+    "target": "plugins/mcm-writer/assets/plots/recipes/D6.13_SHAP叠加摘要图.py",
+    "scope": "package",
+    "sha256": "024c6070d5efa4523d2d676b7dc03de222d4794eb367aa24b047fd404c0a63c1"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/D6.14_真值与预测值对照图.py",
+    "target": "plugins/mcm-writer/assets/plots/recipes/D6.14_真值与预测值对照图.py",
+    "scope": "package",
+    "sha256": "d7bfa335968ddb002176f6f6e1acf1e84aefccb80383d9c6de9997c51a297b3d"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/D6.15_拟合散点图.py",
+    "target": "plugins/mcm-writer/assets/plots/recipes/D6.15_拟合散点图.py",
+    "scope": "package",
+    "sha256": "a9ed847b35f522666eb708f2a4a58f23300521484686dc10bdec03fd4a373326"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/D6.16_环形占比图.py",
+    "target": "plugins/mcm-writer/assets/plots/recipes/D6.16_环形占比图.py",
+    "scope": "package",
+    "sha256": "d89d233b90e6f1f8245282f0c77f42578b4881f4edca6c7503ddf27b2720bb8f"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/D6.1_SHAP摘要蜜蜂图.py",
+    "target": "plugins/mcm-writer/assets/plots/recipes/D6.1_SHAP摘要蜜蜂图.py",
+    "scope": "package",
+    "sha256": "41d4dedc76db55633fe4fc4c482533d6d0684f5b973d3052090c017bc1ec48a0"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/D6.2_特征重要性图.py",
+    "target": "plugins/mcm-writer/assets/plots/recipes/D6.2_特征重要性图.py",
+    "scope": "package",
+    "sha256": "e4b8da96021472b44bfdd2d66065d6568c6ae1b7526d9de2168c92f09b1f0b83"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/D6.3_SHAP矩阵热图.py",
+    "target": "plugins/mcm-writer/assets/plots/recipes/D6.3_SHAP矩阵热图.py",
+    "scope": "package",
+    "sha256": "6d303adae2a18a50c1ccf84315348c61748be2912b17294650ad0f63eb794434"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/D6.4_主效应与交互效应分解图.py",
+    "target": "plugins/mcm-writer/assets/plots/recipes/D6.4_主效应与交互效应分解图.py",
+    "scope": "package",
+    "sha256": "15b9fe84e755f22725a221e1a998e4d857be96219e3fc0335f9c437ede70277f"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/D6.5_特征交互强度矩阵.py",
+    "target": "plugins/mcm-writer/assets/plots/recipes/D6.5_特征交互强度矩阵.py",
+    "scope": "package",
+    "sha256": "9ea4eab545843ad0ef52918e9d37a22a4ac8ca76e9399097e528c481e6b561b6"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/D6.6_特征交互网络图.py",
+    "target": "plugins/mcm-writer/assets/plots/recipes/D6.6_特征交互网络图.py",
+    "scope": "package",
+    "sha256": "6afb131585b5b9721125ff104c0bebbd9490cc5c86dea1156bd56c85d39f73ac"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/D6.7_模型性能诊断面板.py",
+    "target": "plugins/mcm-writer/assets/plots/recipes/D6.7_模型性能诊断面板.py",
+    "scope": "package",
+    "sha256": "b6df86ee8df0e92407ff1bc7332029064ac35a998fc47bdb15d3eea513956687"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/D8.12_二上一下三联图.py",
+    "target": "plugins/mcm-writer/assets/plots/recipes/D8.12_二上一下三联图.py",
+    "scope": "package",
+    "sha256": "06e1caf27087ba9878ed66c8a14ed2a053c123de2eeae11d7f59da27f08356ec"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/D8.7_主图加网格.py",
+    "target": "plugins/mcm-writer/assets/plots/recipes/D8.7_主图加网格.py",
+    "scope": "package",
+    "sha256": "a813ef484c3f680cf0e27a5d976d12568391baed43efc0a262a4a2fd3440a1fd"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/D8.8_三栏带侧色条.py",
+    "target": "plugins/mcm-writer/assets/plots/recipes/D8.8_三栏带侧色条.py",
+    "scope": "package",
+    "sha256": "fdf516be914e08d6b3f30494c5a63856e3dde5653a74c2a2095574e5736eda28"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/D9.1_面量图.py",
+    "target": "plugins/mcm-writer/assets/plots/recipes/D9.1_面量图.py",
+    "scope": "package",
+    "sha256": "cb2c1431a2298e876f55c2ad16ba1a9b065d9241a1467812dee24af7d34b8581"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/D9.2_格网地图.py",
+    "target": "plugins/mcm-writer/assets/plots/recipes/D9.2_格网地图.py",
+    "scope": "package",
+    "sha256": "2ea8ed91e8f41dd844547e24471cf598e355ca6b6af8013d0244f8072e9c959c"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/D9.3_空间散点图.py",
+    "target": "plugins/mcm-writer/assets/plots/recipes/D9.3_空间散点图.py",
+    "scope": "package",
+    "sha256": "7241ca94413dc5a696b0398c6ea3b1eef917da808663cee40abbd6274156b757"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D1.6_雨云图.png",
+    "target": "plugins/mcm-writer/assets/plots/previews/D1.6_雨云图.png",
+    "scope": "package",
+    "sha256": "1b5e2d6e0b49b77aa5a4c09acdf97b3c7be2cdc4b13a6fee584220e193061d01"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D1.6_雨云图.svg",
+    "target": "plugins/mcm-writer/assets/plots/reference-svg/D1.6_雨云图.svg",
+    "scope": "package",
+    "sha256": "4333bd0c307a0c086552e32d0b826abd95fea7666dc51abf9d8e58a57253dc60"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D2.4_二维密度图.png",
+    "target": "plugins/mcm-writer/assets/plots/previews/D2.4_二维密度图.png",
+    "scope": "package",
+    "sha256": "85eb1a3d4e5a1234b23eecf9b5116d3fd19db308b5bd0c30ae3a2d758bba89d4"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D2.4_二维密度图.svg",
+    "target": "plugins/mcm-writer/assets/plots/reference-svg/D2.4_二维密度图.svg",
+    "scope": "package",
+    "sha256": "3e1697712596955207e4fec9c0f8c000fb966f79fc9f976f43fedeea20dc8064"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D3.1_相关矩阵连线图_单三角.png",
+    "target": "plugins/mcm-writer/assets/plots/previews/D3.1_相关矩阵连线图_单三角.png",
+    "scope": "package",
+    "sha256": "5a55f46b91712c2ceb9115b7e104f78ab1fffe571ecc8bfb53397d059de4f5e8"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D3.1_相关矩阵连线图_单三角.svg",
+    "target": "plugins/mcm-writer/assets/plots/reference-svg/D3.1_相关矩阵连线图_单三角.svg",
+    "scope": "package",
+    "sha256": "837a8e96ac2672711d4ed09b3dd3c7cfb51fcc5753ed27b7ac4084a5f50b0944"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D3.1_相关矩阵连线图_双三角.png",
+    "target": "plugins/mcm-writer/assets/plots/previews/D3.1_相关矩阵连线图_双三角.png",
+    "scope": "package",
+    "sha256": "912e9ef0b1d8ffbca158e7b2ac36f045a68b791093f1825833b75da9dc5c3269"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D3.1_相关矩阵连线图_双三角.svg",
+    "target": "plugins/mcm-writer/assets/plots/reference-svg/D3.1_相关矩阵连线图_双三角.svg",
+    "scope": "package",
+    "sha256": "3bed030e09a4dfacee267abf9cf976fbf9a9c395cc3396fae0cdb40688782ec4"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D3.4_相关系数图.png",
+    "target": "plugins/mcm-writer/assets/plots/previews/D3.4_相关系数图.png",
+    "scope": "package",
+    "sha256": "212ddfd2554c0050084ceb8078dadfcb24774a7ce36c8c701f5ca954ea530916"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D3.4_相关系数图.svg",
+    "target": "plugins/mcm-writer/assets/plots/reference-svg/D3.4_相关系数图.svg",
+    "scope": "package",
+    "sha256": "0a71ed5906b465b418d459a6ddd097c579535d95bedd8fc5ff3e2e2ddbef16ce"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D3.5_相关系数棒棒糖图.png",
+    "target": "plugins/mcm-writer/assets/plots/previews/D3.5_相关系数棒棒糖图.png",
+    "scope": "package",
+    "sha256": "b7214043cad52798c208a3dc2fa2bf4d24cff270e5f37612638678e63c5c3ea9"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D3.5_相关系数棒棒糖图.svg",
+    "target": "plugins/mcm-writer/assets/plots/reference-svg/D3.5_相关系数棒棒糖图.svg",
+    "scope": "package",
+    "sha256": "1d7a527e72d20d32082a0af7ce395410fd0be11b27b46ba9523b1ce8eeb501f5"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D4.1_森林图.png",
+    "target": "plugins/mcm-writer/assets/plots/previews/D4.1_森林图.png",
+    "scope": "package",
+    "sha256": "fd715f9625c4e5189b2cad589afffde7795380037f79b96100d5dec59bcef1d0"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D4.1_森林图.svg",
+    "target": "plugins/mcm-writer/assets/plots/reference-svg/D4.1_森林图.svg",
+    "scope": "package",
+    "sha256": "2b58e925323baaaed3e263041ec0d264d1d1643ef09c3427b9700f0f925a3723"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D4.3_火山图.png",
+    "target": "plugins/mcm-writer/assets/plots/previews/D4.3_火山图.png",
+    "scope": "package",
+    "sha256": "6ec579322c018d83f0b1233c076dd8692839425e0b3f260d8e3757f8dd7de5c6"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D4.3_火山图.svg",
+    "target": "plugins/mcm-writer/assets/plots/reference-svg/D4.3_火山图.svg",
+    "scope": "package",
+    "sha256": "70508029129112db2862cc9cad290ac255de5a2f9c12d231e3293002f3927ee6"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D5.4_处理时点趋势图.png",
+    "target": "plugins/mcm-writer/assets/plots/previews/D5.4_处理时点趋势图.png",
+    "scope": "package",
+    "sha256": "d9cdb4a2e92f66e22551a83e451fef308a7156c21debf8d6c8f9e863e5e5433a"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D5.4_处理时点趋势图.svg",
+    "target": "plugins/mcm-writer/assets/plots/reference-svg/D5.4_处理时点趋势图.svg",
+    "scope": "package",
+    "sha256": "9637377c1e9bb0831f5006f50c8a1f36712265b6cff5cbd7e0d9f1ac18563bb2"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D6.11_特征依赖图.png",
+    "target": "plugins/mcm-writer/assets/plots/previews/D6.11_特征依赖图.png",
+    "scope": "package",
+    "sha256": "6f7681688c24fcc8f8bc39e5d3f3d7fe4791619396324ae6131eee648925046f"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D6.11_特征依赖图.svg",
+    "target": "plugins/mcm-writer/assets/plots/reference-svg/D6.11_特征依赖图.svg",
+    "scope": "package",
+    "sha256": "64e45dbaf9cb4ca71ab736f70e47620b0874e405b266f8a514763fb812e83c18"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D6.12_径向占比图.png",
+    "target": "plugins/mcm-writer/assets/plots/previews/D6.12_径向占比图.png",
+    "scope": "package",
+    "sha256": "998e641a9f992494ccbe73657e65f49fd2e0b000d9d611514f82c81fb9d53798"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D6.12_径向占比图.svg",
+    "target": "plugins/mcm-writer/assets/plots/reference-svg/D6.12_径向占比图.svg",
+    "scope": "package",
+    "sha256": "918444c9052a189f8d7408962b6e826b4e81964ff6bab6599d328454841448b6"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D6.13_SHAP叠加摘要图.png",
+    "target": "plugins/mcm-writer/assets/plots/previews/D6.13_SHAP叠加摘要图.png",
+    "scope": "package",
+    "sha256": "5832df26845db10d18aae0c8fc82b1dcaaf152a94ab18d98f767b86a7251fe87"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D6.13_SHAP叠加摘要图.svg",
+    "target": "plugins/mcm-writer/assets/plots/reference-svg/D6.13_SHAP叠加摘要图.svg",
+    "scope": "package",
+    "sha256": "e609645e9468b8dd839ff44aa00933c673b4902a5fe024b993b019a33e64fced"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D6.14_真值与预测值对照图.png",
+    "target": "plugins/mcm-writer/assets/plots/previews/D6.14_真值与预测值对照图.png",
+    "scope": "package",
+    "sha256": "d33fe822d4419db90c477b29b9ff31c1268025503e6a45120e10c7fbd2d30970"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D6.14_真值与预测值对照图.svg",
+    "target": "plugins/mcm-writer/assets/plots/reference-svg/D6.14_真值与预测值对照图.svg",
+    "scope": "package",
+    "sha256": "b3c8e5a061db4d9587e820e401459f2c9b616b77e31553cc8bc38d66182ecd27"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D6.15_拟合散点图.png",
+    "target": "plugins/mcm-writer/assets/plots/previews/D6.15_拟合散点图.png",
+    "scope": "package",
+    "sha256": "e1109d221c6e5c2a753240dee1abe678109a343a6fc470d2bbea06e66c403310"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D6.15_拟合散点图.svg",
+    "target": "plugins/mcm-writer/assets/plots/reference-svg/D6.15_拟合散点图.svg",
+    "scope": "package",
+    "sha256": "a4c3f1cfa09bf3352007ce1c3d9d285c3d66e2bdcbee9d5e6c9093fb2d648cbe"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D6.16_环形占比图.png",
+    "target": "plugins/mcm-writer/assets/plots/previews/D6.16_环形占比图.png",
+    "scope": "package",
+    "sha256": "6370fce0921bdcc8b9798ff119b9f9a70bac246c3faf1ff46d92f53473887c53"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D6.16_环形占比图.svg",
+    "target": "plugins/mcm-writer/assets/plots/reference-svg/D6.16_环形占比图.svg",
+    "scope": "package",
+    "sha256": "021bbb09e505e38f2510a06619f6cda46f6f97408390de2317c47b8b585ba49a"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D6.1_SHAP摘要蜜蜂图.png",
+    "target": "plugins/mcm-writer/assets/plots/previews/D6.1_SHAP摘要蜜蜂图.png",
+    "scope": "package",
+    "sha256": "588451654788d28b3cbc3d39480585ebd3ba0034bce42262fd39e276f84a339b"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D6.1_SHAP摘要蜜蜂图.svg",
+    "target": "plugins/mcm-writer/assets/plots/reference-svg/D6.1_SHAP摘要蜜蜂图.svg",
+    "scope": "package",
+    "sha256": "ad7244365c16ff06a18c2cb8aa7c086586ea5895a5262394c70c9989f944625a"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D6.2_特征重要性图.png",
+    "target": "plugins/mcm-writer/assets/plots/previews/D6.2_特征重要性图.png",
+    "scope": "package",
+    "sha256": "0ac89ffd2833956f8057cf14494b96310790e6da3fe0d2c2beb29a1c05d012ba"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D6.2_特征重要性图.svg",
+    "target": "plugins/mcm-writer/assets/plots/reference-svg/D6.2_特征重要性图.svg",
+    "scope": "package",
+    "sha256": "1f139ed91fdf969333bafe31c107a93c448c53c4951effab1207c8bf9b7822cb"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D6.3_SHAP矩阵热图.png",
+    "target": "plugins/mcm-writer/assets/plots/previews/D6.3_SHAP矩阵热图.png",
+    "scope": "package",
+    "sha256": "7e081f5a9f7f9e78e756bc0b475ad69506eb3192f6fd96edd23c7c26774645bd"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D6.3_SHAP矩阵热图.svg",
+    "target": "plugins/mcm-writer/assets/plots/reference-svg/D6.3_SHAP矩阵热图.svg",
+    "scope": "package",
+    "sha256": "1ba055a16c11c3a239432d19a20e929903df584b53a625b6b918427378f81b26"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D6.4_主效应与交互效应分解图.png",
+    "target": "plugins/mcm-writer/assets/plots/previews/D6.4_主效应与交互效应分解图.png",
+    "scope": "package",
+    "sha256": "10a302fffb8b22d37ff762d289513e30fd6a56f9b151184ddc4ccc14939b28c0"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D6.4_主效应与交互效应分解图.svg",
+    "target": "plugins/mcm-writer/assets/plots/reference-svg/D6.4_主效应与交互效应分解图.svg",
+    "scope": "package",
+    "sha256": "3f09a038a04a46723df87f7a7dacc90b793881ebbc218c76c61e6489a4bf3e69"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D6.5_特征交互强度矩阵.png",
+    "target": "plugins/mcm-writer/assets/plots/previews/D6.5_特征交互强度矩阵.png",
+    "scope": "package",
+    "sha256": "cae9c87b5cbf47fc4a1e2b4df80f48d5f66c7251a1063b664c803c646a5829e2"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D6.5_特征交互强度矩阵.svg",
+    "target": "plugins/mcm-writer/assets/plots/reference-svg/D6.5_特征交互强度矩阵.svg",
+    "scope": "package",
+    "sha256": "6ae7aff2b241994becc5c979b4e4d74802922387719a4401eb2d417e007125a7"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D6.6_特征交互网络图.png",
+    "target": "plugins/mcm-writer/assets/plots/previews/D6.6_特征交互网络图.png",
+    "scope": "package",
+    "sha256": "cb175564cb1c06d6422d3956329595e13229f07eea71276fbb78155c306e6f3e"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D6.6_特征交互网络图.svg",
+    "target": "plugins/mcm-writer/assets/plots/reference-svg/D6.6_特征交互网络图.svg",
+    "scope": "package",
+    "sha256": "884f51af4aac62af67ac4983a83013654b1cfa19d2337ab04ea35e86c47d37fc"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D6.7_模型性能诊断面板.png",
+    "target": "plugins/mcm-writer/assets/plots/previews/D6.7_模型性能诊断面板.png",
+    "scope": "package",
+    "sha256": "1b9f828babc73d7879514a9ad91025dfa1ac082f674e8abdc20604e50d5a7e47"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D6.7_模型性能诊断面板.svg",
+    "target": "plugins/mcm-writer/assets/plots/reference-svg/D6.7_模型性能诊断面板.svg",
+    "scope": "package",
+    "sha256": "932d1c6ba020edd0c2a335cac98ccc0d5112da11af4ed09344dcef04dd92be7b"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D8.12_二上一下三联图.png",
+    "target": "plugins/mcm-writer/assets/plots/previews/D8.12_二上一下三联图.png",
+    "scope": "package",
+    "sha256": "c059321fc6989229c840d97f2456fff601a5ed6b22d228784d6e09d52cbedd9f"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D8.12_二上一下三联图.svg",
+    "target": "plugins/mcm-writer/assets/plots/reference-svg/D8.12_二上一下三联图.svg",
+    "scope": "package",
+    "sha256": "70fcfb13f1dc4b6f6feb12db38356c75bcca45429d3a1bae6053204546a98b78"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D8.7_主图加网格.png",
+    "target": "plugins/mcm-writer/assets/plots/previews/D8.7_主图加网格.png",
+    "scope": "package",
+    "sha256": "56b53cf470716f8eeef15cf4c836cf7a256e22da06f6a5b454080faa2c67ddb5"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D8.7_主图加网格.svg",
+    "target": "plugins/mcm-writer/assets/plots/reference-svg/D8.7_主图加网格.svg",
+    "scope": "package",
+    "sha256": "c0de79409a519bc1a2cf7945690afdedacea567a9e232ceb966364c5b393ea3a"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D8.8_三栏带侧色条.png",
+    "target": "plugins/mcm-writer/assets/plots/previews/D8.8_三栏带侧色条.png",
+    "scope": "package",
+    "sha256": "efb893ea3a71d16d59e4068ab7f0c87aa37f62ffeb30674fcc33767a044aaef4"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D8.8_三栏带侧色条.svg",
+    "target": "plugins/mcm-writer/assets/plots/reference-svg/D8.8_三栏带侧色条.svg",
+    "scope": "package",
+    "sha256": "97d4398d57535878b65977ad54e7f3917304a7be4e710ee63c321654113ff089"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D9.1_面量图_全国_市级_叠省界.png",
+    "target": "plugins/mcm-writer/assets/plots/previews/D9.1_面量图_全国_市级_叠省界.png",
+    "scope": "package",
+    "sha256": "117ac009fec56de05abbe1b8d6e01d8b6f5b917da7629ff752a7b02d464d09a8"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D9.1_面量图_全国_市级_叠省界.svg",
+    "target": "plugins/mcm-writer/assets/plots/reference-svg/D9.1_面量图_全国_市级_叠省界.svg",
+    "scope": "package",
+    "sha256": "e1f5b9945fc2f703e006ec7af4e9d0ea4acf81847c5da039e30606157b7afdde"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D9.1_面量图_全国_省级.png",
+    "target": "plugins/mcm-writer/assets/plots/previews/D9.1_面量图_全国_省级.png",
+    "scope": "package",
+    "sha256": "f2eb3f1384671afe72d9064531e170be87043eadf22ada3640dbdf1b0738126f"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D9.1_面量图_全国_省级.svg",
+    "target": "plugins/mcm-writer/assets/plots/reference-svg/D9.1_面量图_全国_省级.svg",
+    "scope": "package",
+    "sha256": "06dc0fbf6c4c6068b071564eac7526fbe59c3a93c589fe5ff4d24bafe29886ab"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D9.1_面量图_江苏省_市级.png",
+    "target": "plugins/mcm-writer/assets/plots/previews/D9.1_面量图_江苏省_市级.png",
+    "scope": "package",
+    "sha256": "9e207044ef3113aafd50e467dd3e8148d07f7234904fb7ab5c5dd5a889275e9d"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D9.1_面量图_江苏省_市级.svg",
+    "target": "plugins/mcm-writer/assets/plots/reference-svg/D9.1_面量图_江苏省_市级.svg",
+    "scope": "package",
+    "sha256": "669ddaff2916afcd48cd1ac160f3396adbdcc9ee97516b12f9fbe019752ce66d"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D9.2_格网地图_全国_省级.png",
+    "target": "plugins/mcm-writer/assets/plots/previews/D9.2_格网地图_全国_省级.png",
+    "scope": "package",
+    "sha256": "8448ee9f7b29bcecd8f616989893c85ccddd0e3b61a58fbf700e358497e00630"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D9.2_格网地图_全国_省级.svg",
+    "target": "plugins/mcm-writer/assets/plots/reference-svg/D9.2_格网地图_全国_省级.svg",
+    "scope": "package",
+    "sha256": "d978d51ec3586fa0ea734a22df1e5424bcff0974e2e88f11147e682540f74841"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D9.2_格网地图_广东省_市级.png",
+    "target": "plugins/mcm-writer/assets/plots/previews/D9.2_格网地图_广东省_市级.png",
+    "scope": "package",
+    "sha256": "aa211885f8c0a2e6ecdc1f54ad08b658049d3cd8e55701efdca9efcf8258b16c"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D9.2_格网地图_广东省_市级.svg",
+    "target": "plugins/mcm-writer/assets/plots/reference-svg/D9.2_格网地图_广东省_市级.svg",
+    "scope": "package",
+    "sha256": "32ee668bcdcd39b81b82793345ea1ca620228fcad23ef5bd9dd9a8dff4572561"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D9.2_格网地图_江苏省_市级.png",
+    "target": "plugins/mcm-writer/assets/plots/previews/D9.2_格网地图_江苏省_市级.png",
+    "scope": "package",
+    "sha256": "a43afb439f8c7a7018ebd620cf740595fa6b7c1fe49d1839bcccb540feb03f11"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D9.2_格网地图_江苏省_市级.svg",
+    "target": "plugins/mcm-writer/assets/plots/reference-svg/D9.2_格网地图_江苏省_市级.svg",
+    "scope": "package",
+    "sha256": "f2e788c37e8248953d5dd85f990102cc60ad9b7f6c97fb290771477d57630773"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D9.3_空间散点图.png",
+    "target": "plugins/mcm-writer/assets/plots/previews/D9.3_空间散点图.png",
+    "scope": "package",
+    "sha256": "9d7f40b442483443720086e6a1f8ecffcef48379b3e1a42c281149db97b26df7"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D9.3_空间散点图.svg",
+    "target": "plugins/mcm-writer/assets/plots/reference-svg/D9.3_空间散点图.svg",
+    "scope": "package",
+    "sha256": "8c28f741f6393f1dcf941bc7d3d1e56b019c1144e2b99d3a9a8911015b25933b"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/logic/L1.1_算法流程.drawio",
+    "target": "plugins/mcm-writer/assets/logic/color/L1.1_算法流程.drawio",
+    "scope": "package",
+    "sha256": "695bc401857c0306e8e432241559e91340a3eedb541f9e0e43f2f62029e59a1a"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/logic/L1.2_循环流程.drawio",
+    "target": "plugins/mcm-writer/assets/logic/color/L1.2_循环流程.drawio",
+    "scope": "package",
+    "sha256": "4a8958787477b60740d2cbdb988321ea0f7c4c8420e5197b09ae3cf9c98af520"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/logic/L2.1_分层架构.drawio",
+    "target": "plugins/mcm-writer/assets/logic/color/L2.1_分层架构.drawio",
+    "scope": "package",
+    "sha256": "2735da08a36ed467ef1b0f4a04f186ab24f4195da76b6cae65c27deea56a17a5"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/logic/L2.2_模块架构.drawio",
+    "target": "plugins/mcm-writer/assets/logic/color/L2.2_模块架构.drawio",
+    "scope": "package",
+    "sha256": "0d5cfca397b8fe8bcec8ad9e536dc5b7151d7f7c9abfdcc4911ff0a00411c917"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/logic/L2.2_模块架构_中心辐射.drawio",
+    "target": "plugins/mcm-writer/assets/logic/color/L2.2_模块架构_中心辐射.drawio",
+    "scope": "package",
+    "sha256": "5fbfa3ad9c35d8891b8b0ce9958cdb72f0d1ff09323c80ffdcdfad3eb46f2638"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/logic/L2.3_技术路线图.drawio",
+    "target": "plugins/mcm-writer/assets/logic/color/L2.3_技术路线图.drawio",
+    "scope": "package",
+    "sha256": "771af3797affb4bd52cb6162ea2a773d0869edada6b63cb52b6c0fdc72d404e7"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/logic/L3.1_概念关系图.drawio",
+    "target": "plugins/mcm-writer/assets/logic/color/L3.1_概念关系图.drawio",
+    "scope": "package",
+    "sha256": "949eeee17aed620289b19e593fcdad02d89ce17f363f1325654b8156f88feb8c"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/logic/L4.1_逻辑树.drawio",
+    "target": "plugins/mcm-writer/assets/logic/color/L4.1_逻辑树.drawio",
+    "scope": "package",
+    "sha256": "aeb91da95fd3935b490181521ef13ded3c89b703ef4d26a14fd52515fd67a109"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/logic/L4.2_矩阵分类.drawio",
+    "target": "plugins/mcm-writer/assets/logic/color/L4.2_矩阵分类.drawio",
+    "scope": "package",
+    "sha256": "5a6dc2e05cb0bae9fa457829f4455c2967a3c922d5f2b472d56952258ae15b4b"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/logic/L4.2_矩阵分类_三乘三.drawio",
+    "target": "plugins/mcm-writer/assets/logic/color/L4.2_矩阵分类_三乘三.drawio",
+    "scope": "package",
+    "sha256": "3db1f5488c209725e47c927dfe50e8ae69c3875e9afee823e4d04ba7e40ca60b"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/logic/L5.1_泳道图.drawio",
+    "target": "plugins/mcm-writer/assets/logic/color/L5.1_泳道图.drawio",
+    "scope": "package",
+    "sha256": "fbf1b16f13668794ba96d01c4193c2a329d22d390a470f86e5152a75a3656c4d"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/logic/L5.2_时间线对照.drawio",
+    "target": "plugins/mcm-writer/assets/logic/color/L5.2_时间线对照.drawio",
+    "scope": "package",
+    "sha256": "13ecee203b54182d949379295d9fcf6bf92ade5a5525f440ed91bb54d92c4773"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/logic_gray/L1.1_算法流程.drawio",
+    "target": "plugins/mcm-writer/assets/logic/gray/L1.1_算法流程.drawio",
+    "scope": "package",
+    "sha256": "61d7ffeb1ce42dadb9be4f93bedeedec028a7cb3b2752e58eeaf4b1f266f3ce6"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/logic_gray/L1.2_循环流程.drawio",
+    "target": "plugins/mcm-writer/assets/logic/gray/L1.2_循环流程.drawio",
+    "scope": "package",
+    "sha256": "240af776b2047e89df714bfecfd612ef737f9c29344e24a80a1e8683c8bc3fd1"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/logic_gray/L2.1_分层架构.drawio",
+    "target": "plugins/mcm-writer/assets/logic/gray/L2.1_分层架构.drawio",
+    "scope": "package",
+    "sha256": "545a6c0c31a34707c9b078f4bb6bae131b65d378eb517ca6a68d97e29049ab0c"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/logic_gray/L2.2_模块架构.drawio",
+    "target": "plugins/mcm-writer/assets/logic/gray/L2.2_模块架构.drawio",
+    "scope": "package",
+    "sha256": "306e0ea25978a072620ba16dbc2da1f3f25dabec61335c3f18c6362da5e17f60"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/logic_gray/L2.2_模块架构_中心辐射.drawio",
+    "target": "plugins/mcm-writer/assets/logic/gray/L2.2_模块架构_中心辐射.drawio",
+    "scope": "package",
+    "sha256": "a61e51e9c5bfa5e2bc8cf7226e68cd369f324d72bcdfc7e30d8f5aaa0d80c5e2"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/logic_gray/L2.3_技术路线图.drawio",
+    "target": "plugins/mcm-writer/assets/logic/gray/L2.3_技术路线图.drawio",
+    "scope": "package",
+    "sha256": "86f33bb4ca99dfc9ee303212ab04481413f8f25119170074242ebee7136d11ff"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/logic_gray/L3.1_概念关系图.drawio",
+    "target": "plugins/mcm-writer/assets/logic/gray/L3.1_概念关系图.drawio",
+    "scope": "package",
+    "sha256": "27edacc46c90138756485279ec9dcd4551642fdcc7c265dbd817b9968ff72551"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/logic_gray/L4.1_逻辑树.drawio",
+    "target": "plugins/mcm-writer/assets/logic/gray/L4.1_逻辑树.drawio",
+    "scope": "package",
+    "sha256": "1a1eb6a96280275550cbf8296c5f62edecd361d0b11773fea8128b71ca92aa20"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/logic_gray/L4.2_矩阵分类.drawio",
+    "target": "plugins/mcm-writer/assets/logic/gray/L4.2_矩阵分类.drawio",
+    "scope": "package",
+    "sha256": "cc5458a47a911f2e593332fa774e759efb67eebec4f8f2b0859d704305f9ae9b"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/logic_gray/L4.2_矩阵分类_三乘三.drawio",
+    "target": "plugins/mcm-writer/assets/logic/gray/L4.2_矩阵分类_三乘三.drawio",
+    "scope": "package",
+    "sha256": "a615100f9e1f86a680268cf30dc8c478459ef48bf070ac47dc7c3991d133f6fb"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/logic_gray/L5.1_泳道图.drawio",
+    "target": "plugins/mcm-writer/assets/logic/gray/L5.1_泳道图.drawio",
+    "scope": "package",
+    "sha256": "14c57da996c4db21302965f2517ca21d2cf6898cf70c0b287e445f9589d7c42d"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/logic_gray/L5.2_时间线对照.drawio",
+    "target": "plugins/mcm-writer/assets/logic/gray/L5.2_时间线对照.drawio",
+    "scope": "package",
+    "sha256": "13ecee203b54182d949379295d9fcf6bf92ade5a5525f440ed91bb54d92c4773"
+  },
+  {
+    "source": ".github/skills/research-figures/references/index-data.md",
+    "target": "plugins/mcm-writer/assets/plots/source-guides/index-data.md",
+    "scope": "package",
+    "sha256": "da88900462bd4045d987381aa6bf8da10754c55e7ef420c9a61d81480ecd7b56"
+  },
+  {
+    "source": ".github/skills/research-figures/references/index-logic.md",
+    "target": "plugins/mcm-writer/assets/plots/source-guides/index-logic.md",
+    "scope": "package",
+    "sha256": "fe4b7b8715f332f9c55f5c992cf88de35d492988631a98350d4dad65c556968d"
+  },
+  {
+    "source": ".github/skills/research-figures/references/spec-academic.md",
+    "target": "plugins/mcm-writer/assets/plots/source-guides/spec-academic.md",
+    "scope": "package",
+    "sha256": "1eea8d229edc8d2bccce2265d01244dcce563070ea314ec6b46553a45f5f6aed"
+  },
+  {
+    "source": ".github/skills/research-figures/references/spec-composite.md",
+    "target": "plugins/mcm-writer/assets/plots/source-guides/spec-composite.md",
+    "scope": "package",
+    "sha256": "da4d096aaf5d018c6cc7b669c4eb65990088228a367be2282a29dd4ac35249e6"
+  },
+  {
+    "source": ".github/skills/research-figures/references/spec-logic-masters.md",
+    "target": "plugins/mcm-writer/assets/plots/source-guides/spec-logic-masters.md",
+    "scope": "package",
+    "sha256": "fdc9250f617f117cfe73738b8da2df1a55101b8de17460e752da720ad05537da"
+  },
+  {
+    "source": ".github/skills/research-figures/references/spec-logic.md",
+    "target": "plugins/mcm-writer/assets/plots/source-guides/spec-logic.md",
+    "scope": "package",
+    "sha256": "245d75acc8e13dbe31dff6dec6d2ed1f3cd746274dbedb62a956742d5bba5b64"
+  },
+  {
+    "source": ".github/skills/research-figures/references/spec-map.md",
+    "target": "plugins/mcm-writer/assets/plots/source-guides/spec-map.md",
+    "scope": "package",
+    "sha256": "768c55ab26140f2e5626aad8c2ab0f87cd0d7918442f24e88c49d0496b645062"
+  },
+  {
+    "source": ".github/skills/research-figures/references/workflow-reproduce.md",
+    "target": "plugins/mcm-writer/assets/plots/source-guides/workflow-reproduce.md",
+    "scope": "package",
+    "sha256": "419a4ad3ac9bafbe175b21f98514c7993ea894f8b16475bb7d347ef800f2c2dd"
+  },
+  {
+    "source": ".github/tools/build_logic_templates.py",
+    "target": "plugins/mcm-writer/assets/logic/source-tools/build_logic_templates.py",
+    "scope": "package",
+    "sha256": "1e62f688b5730c25df0498e4bce0e68fd6e41ec33bfdd076fad5490160263d79"
+  },
+  {
+    "source": ".github/tools/drawio_fingerprint.py",
+    "target": "plugins/mcm-writer/assets/logic/source-tools/drawio_fingerprint.py",
+    "scope": "package",
+    "sha256": "57b26d4b65f62564f7edf44c1e0f01eacc50e23d9a96846bfa9650160054caad"
+  },
+  {
+    "source": ".github/tools/validate_drawio.py",
+    "target": "plugins/mcm-writer/assets/logic/source-tools/validate_drawio.py",
+    "scope": "package",
+    "sha256": "26ccb3643eca9d6d5cccb0367bfff7400db0d92d236cd7502d256619be2d3f23"
+  },
+  {
+    "source": ".github/tools/preview_logic.py",
+    "target": "plugins/mcm-writer/assets/logic/source-tools/preview_logic.py",
+    "scope": "package",
+    "sha256": "f73ea5c030ac2649fe649873d3a0d81c67a596ad390a98c0da36751c31d10ef9"
+  },
+  {
+    "source": "论文附件/03_绘图代码与源文件/图3-1/图3-1_分层机制图.drawio",
+    "target": "plugins/mcm-writer/assets/research-examples/图3-1/图3-1_分层机制图.drawio",
+    "scope": "package",
+    "sha256": "b0ca2466977563dd0c0b4d4939271fbc8e20d07a3211d4ea51444e2c8911c0b1"
+  },
+  {
+    "source": "论文附件/03_绘图代码与源文件/图4-1/图4-1_相关矩阵连线图.svg",
+    "target": "plugins/mcm-writer/assets/research-examples/图4-1/图4-1_相关矩阵连线图.svg",
+    "scope": "package",
+    "sha256": "6e328f2ecb42a7a4734b415a7cce9b1a1e7a9ce2085b58b22743f01901cc04cc"
+  },
+  {
+    "source": "论文附件/03_绘图代码与源文件/图4-1/图片需求文档.md",
+    "target": "plugins/mcm-writer/assets/research-examples/图4-1/图片需求文档.md",
+    "scope": "package",
+    "sha256": "99fe3dfbcecf9824f951375a15418b6bbb621afaaaf95283f9da36c29c4b6701"
+  },
+  {
+    "source": "论文附件/03_绘图代码与源文件/图4-1/绘制图4-1_相关矩阵连线图.py",
+    "target": "plugins/mcm-writer/assets/research-examples/图4-1/绘制图4-1_相关矩阵连线图.py",
+    "scope": "package",
+    "sha256": "061c0a30ab1dbf18ecb19d4cc0eb5a5d37da0998da8734143f9e9741ecaad199"
+  },
+  {
+    "source": "论文附件/03_绘图代码与源文件/图5-1/图5-1_a.svg",
+    "target": "plugins/mcm-writer/assets/research-examples/图5-1/图5-1_a.svg",
+    "scope": "package",
+    "sha256": "880d2c48c6b6787b9fa860b4a5e3a9fc09464197287b8b47a04bd499cc39940a"
+  },
+  {
+    "source": "论文附件/03_绘图代码与源文件/图5-1/图5-1_b.svg",
+    "target": "plugins/mcm-writer/assets/research-examples/图5-1/图5-1_b.svg",
+    "scope": "package",
+    "sha256": "b496c440de3a6ad635973da3089f9eef791f290587265968f8175f9ec4af0d11"
+  },
+  {
+    "source": "论文附件/03_绘图代码与源文件/图5-1/图5-1_绿色溢价的路径与渠道效应.drawio",
+    "target": "plugins/mcm-writer/assets/research-examples/图5-1/图5-1_绿色溢价的路径与渠道效应.drawio",
+    "scope": "package",
+    "sha256": "10d030e28fa2ebe2fa12a248ba4c442da9c73d7465c7728ff5b0cec582083e99"
+  },
+  {
+    "source": "论文附件/03_绘图代码与源文件/图5-1/拼装图5-1.py",
+    "target": "plugins/mcm-writer/assets/research-examples/图5-1/拼装图5-1.py",
+    "scope": "package",
+    "sha256": "3b0592c52ee990af97ebe2e431f8879944eac9f66440738595277626579f5a0f"
+  },
+  {
+    "source": "论文附件/03_绘图代码与源文件/图5-1/绘制图5-1_路径与渠道效应.py",
+    "target": "plugins/mcm-writer/assets/research-examples/图5-1/绘制图5-1_路径与渠道效应.py",
+    "scope": "package",
+    "sha256": "381f11078e3c04bd3f3f249e0911f03476dc0eb6604236b9a97fd51b334468cc"
+  },
+  {
+    "source": "论文附件/03_绘图代码与源文件/图5-2/图5-2_a_基学习器稳健性.svg",
+    "target": "plugins/mcm-writer/assets/research-examples/图5-2/图5-2_a_基学习器稳健性.svg",
+    "scope": "package",
+    "sha256": "63a8b3f71d2d78ad973ec5e648c5fbdccfdce981de40b89f38b431d6bc9e87be"
+  },
+  {
+    "source": "论文附件/03_绘图代码与源文件/图5-2/图5-2_b_估计设定与样本稳健性.svg",
+    "target": "plugins/mcm-writer/assets/research-examples/图5-2/图5-2_b_估计设定与样本稳健性.svg",
+    "scope": "package",
+    "sha256": "5b1a5ff988bcc9d620cbfeacb9562a49830a2872ca70486448b42511744ab9c0"
+  },
+  {
+    "source": "论文附件/03_绘图代码与源文件/图5-2/图5-2_c_随机置换检验.svg",
+    "target": "plugins/mcm-writer/assets/research-examples/图5-2/图5-2_c_随机置换检验.svg",
+    "scope": "package",
+    "sha256": "fa22e01dba149da3d3d4accb20175fe2143dd47682bf7e934cd08e348853ad09"
+  },
+  {
+    "source": "论文附件/03_绘图代码与源文件/图5-2/图5-2_稳健性与随机置换检验.drawio",
+    "target": "plugins/mcm-writer/assets/research-examples/图5-2/图5-2_稳健性与随机置换检验.drawio",
+    "scope": "package",
+    "sha256": "7a0746d51ff72c862f9763b005ec84b2b9c46feb8c0b55e2c991313e05e7fe11"
+  },
+  {
+    "source": "论文附件/03_绘图代码与源文件/图5-2/拼装图5-2.py",
+    "target": "plugins/mcm-writer/assets/research-examples/图5-2/拼装图5-2.py",
+    "scope": "package",
+    "sha256": "8f1097d1b5ce39def5d03d2e573b826bbbc84db613336ebe8ce89fcccc81821e"
+  },
+  {
+    "source": "论文附件/03_绘图代码与源文件/图5-2/绘制图5-2_稳健性与随机置换检验.py",
+    "target": "plugins/mcm-writer/assets/research-examples/图5-2/绘制图5-2_稳健性与随机置换检验.py",
+    "scope": "package",
+    "sha256": "aa6a797a5056a9cdea95d37cc9695dc9d4b8698f961e50e5dbed64f4ead2068f"
+  },
+  {
+    "source": "论文附件/03_绘图代码与源文件/图5-3/图5-3_a_产权性质.svg",
+    "target": "plugins/mcm-writer/assets/research-examples/图5-3/图5-3_a_产权性质.svg",
+    "scope": "package",
+    "sha256": "7e2b3c55025f4f3e48b1ac24236044ffaec1fef4a7c2bcdd299cbae10d571eef"
+  },
+  {
+    "source": "论文附件/03_绘图代码与源文件/图5-3/图5-3_b_行业碳强度.svg",
+    "target": "plugins/mcm-writer/assets/research-examples/图5-3/图5-3_b_行业碳强度.svg",
+    "scope": "package",
+    "sha256": "7c802d17455ca6efadb24abaf449fff0bc53abea26cdbfc62d1be1ae487516a9"
+  },
+  {
+    "source": "论文附件/03_绘图代码与源文件/图5-3/图5-3_c_市场阶段.svg",
+    "target": "plugins/mcm-writer/assets/research-examples/图5-3/图5-3_c_市场阶段.svg",
+    "scope": "package",
+    "sha256": "3a47decebf93b68e9381a068bc478076e5dd9fcdbac3101e71133f18fbf6085e"
+  },
+  {
+    "source": "论文附件/03_绘图代码与源文件/图5-3/图5-3_d_区域绿色政策.svg",
+    "target": "plugins/mcm-writer/assets/research-examples/图5-3/图5-3_d_区域绿色政策.svg",
+    "scope": "package",
+    "sha256": "961769eedfcf53a70ff413add3bdf37bd491e427103cba841b9e16c3cc164756"
+  },
+  {
+    "source": "论文附件/03_绘图代码与源文件/图5-3/图5-3_个体效应分布.drawio",
+    "target": "plugins/mcm-writer/assets/research-examples/图5-3/图5-3_个体效应分布.drawio",
+    "scope": "package",
+    "sha256": "995b2b44e61e5e8d887f5423d4fbdbebfa3589f90a4699fe868e971597da4cb5"
+  },
+  {
+    "source": "论文附件/03_绘图代码与源文件/图5-3/拼装图5-3.py",
+    "target": "plugins/mcm-writer/assets/research-examples/图5-3/拼装图5-3.py",
+    "scope": "package",
+    "sha256": "9106118b309901907e625793eedad05d8c26256a2ec06e355e58b13a12fac9c6"
+  },
+  {
+    "source": "论文附件/03_绘图代码与源文件/图5-3/绘制图5-3_理论分组个体效应分布.py",
+    "target": "plugins/mcm-writer/assets/research-examples/图5-3/绘制图5-3_理论分组个体效应分布.py",
+    "scope": "package",
+    "sha256": "41a9c01e6da8a031a431e9027fde55f5fdbe686dd1fc739deb95be7999f2e5bb"
+  },
+  {
+    "source": "论文附件/03_绘图代码与源文件/图5-4/a_归因总览.svg",
+    "target": "plugins/mcm-writer/assets/research-examples/图5-4/a_归因总览.svg",
+    "scope": "package",
+    "sha256": "0045e63ad79af302a6012154dbae258b53eadde910829cd3f113952048c3cb4a"
+  },
+  {
+    "source": "论文附件/03_绘图代码与源文件/图5-4/b_依赖_期限.svg",
+    "target": "plugins/mcm-writer/assets/research-examples/图5-4/b_依赖_期限.svg",
+    "scope": "package",
+    "sha256": "4afd830eba7923f2b997429538d1bd851e6283ce30c8f1c57d4686d9975174af"
+  },
+  {
+    "source": "论文附件/03_绘图代码与源文件/图5-4/c_依赖_发行规模.svg",
+    "target": "plugins/mcm-writer/assets/research-examples/图5-4/c_依赖_发行规模.svg",
+    "scope": "package",
+    "sha256": "00d0ce6d788578ad49d7e261117f0b07b8ab990db9b4164ef2a2ceede70c191c"
+  },
+  {
+    "source": "论文附件/03_绘图代码与源文件/图5-4/d_依赖_发行年份.svg",
+    "target": "plugins/mcm-writer/assets/research-examples/图5-4/d_依赖_发行年份.svg",
+    "scope": "package",
+    "sha256": "d31603c26d21fbe9badfb6baee7d703896171ab18b3d9f80662aadf4b269f316"
+  },
+  {
+    "source": "论文附件/03_绘图代码与源文件/图5-4/SHAP归因组图.py",
+    "target": "plugins/mcm-writer/assets/research-examples/图5-4/SHAP归因组图.py",
+    "scope": "package",
+    "sha256": "6fa15dc1b46e9fe9891b936e45f73451c14d62ab40ff76b7b2e35ea6816ac576"
+  },
+  {
+    "source": "论文附件/03_绘图代码与源文件/图5-4/图5-4_第一版.drawio",
+    "target": "plugins/mcm-writer/assets/research-examples/图5-4/图5-4_第一版.drawio",
+    "scope": "package",
+    "sha256": "b67cef19ebeea1cc42b365f1344211fc3db7479247e3ff8cff53aa488d365e9d"
+  },
+  {
+    "source": "论文附件/03_绘图代码与源文件/图5-4/拼装.py",
+    "target": "plugins/mcm-writer/assets/research-examples/图5-4/拼装.py",
+    "scope": "package",
+    "sha256": "967bf19a9abf6371dc54b444af74b504b786c11fc567279884ef4f78ff626195"
+  },
+  {
+    "source": "论文附件/03_绘图代码与源文件/图5-4/缓存/shap_matrix.npz",
+    "target": "local-resources/research-figure-inputs/图5-4/缓存/shap_matrix.npz",
+    "scope": "local",
+    "sha256": "79044fb92ebb732c387f3e72e9d7ea0017cd234be4328c5a255aa4b8c98e980f"
+  },
+  {
+    "source": "论文附件/03_绘图代码与源文件/绘图说明.txt",
+    "target": "plugins/mcm-writer/assets/research-examples/绘图说明.txt",
+    "scope": "package",
+    "sha256": "75950cf789c09cddbabac3a558e6f8cfd943daf53cfbf1c58ff6bee44f34c7f8"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/_geo/build_full.py",
+    "target": "local-resources/research-geodata/build_full.py",
+    "scope": "local",
+    "sha256": "16b21aac4ec2f4c4d9c839962b9978586a77dafdf78add445fdbd8380ca8fa18"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/_geo/china_cities.json",
+    "target": "local-resources/research-geodata/china_cities.json",
+    "scope": "local",
+    "sha256": "b6acfa25b6a1a3e17b5eec77372f7303fb035dec7e6e7982846ce47cf576c77b"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/_geo/china_districts.json",
+    "target": "local-resources/research-geodata/china_districts.json",
+    "scope": "local",
+    "sha256": "9e01e0148bd957d515a0802b58c5f3b5ee3e80ad240a059a22cca0a61807f8b9"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/_geo/china_provinces.json",
+    "target": "local-resources/research-geodata/china_provinces.json",
+    "scope": "local",
+    "sha256": "a51f6e11e1b05cea6ae7d979832558f0b3922731981fde491f5335ce919de463"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/_geo/fetch_geo.py",
+    "target": "local-resources/research-geodata/fetch_geo.py",
+    "scope": "local",
+    "sha256": "0c5963214f91ba9e3455c405e5d9c98294b8133bcc6597972428c8832a9a24b2"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/_geo/README.md",
+    "target": "local-resources/research-geodata/README.md",
+    "scope": "local",
+    "sha256": "65a77c33152e0ed1940c0b56befaeb55fb4cabf3ba78dbf048ba58b3daab11b1"
+  },
+  {
+    "source": ".github/skills/research-figures/references/templates/data/output/D1.6_雨云图.probe.png",
+    "target": "local-resources/research-probes/D1.6_雨云图.probe.png",
+    "scope": "local",
+    "sha256": "237809d5f1e29eed205c211256856c7dca2ab17e364439f8c27ff40abf60446b"
+  },
+  {
+    "source": "选题_绿债溢价分解DML/3_论文撰写/绘图文件/3-1/图3-1_理论框架.drawio",
+    "target": "plugins/mcm-writer/assets/research-examples/图3-1/图3-1_理论框架.drawio",
+    "scope": "package",
+    "sha256": "513083c218bd851cf76eb46c0d0eda44ebda8c5318568b4a7c5583be5fdefe3d"
+  },
+  {
+    "source": "选题_绿债溢价分解DML/3_论文撰写/绘图文件/5-4/图5-4第二版/拼装.py",
+    "target": "plugins/mcm-writer/assets/research-examples/图5-4第二版/拼装.py",
+    "scope": "package",
+    "sha256": "fe8193a2f1e25866606277eaf03c781685501f75a04b9346d1ee23a413563707"
+  },
+  {
+    "source": "选题_绿债溢价分解DML/3_论文撰写/绘图文件/5-4/图5-4第二版/图5-4_第二版.drawio",
+    "target": "plugins/mcm-writer/assets/research-examples/图5-4第二版/图5-4_第二版.drawio",
+    "scope": "package",
+    "sha256": "a25d99d047ddcd9425380692c7937130a7ed48d2217ad2c7de7cf2ee0ffd760a"
+  },
+  {
+    "source": "选题_绿债溢价分解DML/3_论文撰写/绘图文件/5-4/图5-4第二版/依赖图.py",
+    "target": "plugins/mcm-writer/assets/research-examples/图5-4第二版/依赖图.py",
+    "scope": "package",
+    "sha256": "92d4dbc00ce29fd4706248ae55dcb47567f8d1dad79ea7e5c010a112b714becb"
+  },
+  {
+    "source": "选题_绿债溢价分解DML/3_论文撰写/绘图文件/5-4/图5-4第二版/a_SHAP高密度热图.svg",
+    "target": "plugins/mcm-writer/assets/research-examples/图5-4第二版/a_SHAP高密度热图.svg",
+    "scope": "package",
+    "sha256": "84867e4a0914e673c4089c4c76a852f8c71b4044876a3031205a988e50037c7b"
+  },
+  {
+    "source": "选题_绿债溢价分解DML/3_论文撰写/绘图文件/5-4/图5-4第二版/b_依赖_期限.svg",
+    "target": "plugins/mcm-writer/assets/research-examples/图5-4第二版/b_依赖_期限.svg",
+    "scope": "package",
+    "sha256": "4afd830eba7923f2b997429538d1bd851e6283ce30c8f1c57d4686d9975174af"
+  },
+  {
+    "source": "选题_绿债溢价分解DML/3_论文撰写/绘图文件/5-4/图5-4第二版/c_依赖_发行规模.svg",
+    "target": "plugins/mcm-writer/assets/research-examples/图5-4第二版/c_依赖_发行规模.svg",
+    "scope": "package",
+    "sha256": "00d0ce6d788578ad49d7e261117f0b07b8ab990db9b4164ef2a2ceede70c191c"
+  },
+  {
+    "source": "选题_绿债溢价分解DML/3_论文撰写/绘图文件/5-4/图5-4第二版/d_依赖_发行年份.svg",
+    "target": "plugins/mcm-writer/assets/research-examples/图5-4第二版/d_依赖_发行年份.svg",
+    "scope": "package",
+    "sha256": "d31603c26d21fbe9badfb6baee7d703896171ab18b3d9f80662aadf4b269f316"
+  },
+  {
+    "source": "选题_绿债溢价分解DML/3_论文撰写/绘图文件/5-4/图5-4第二版/SHAP高密度热图.py",
+    "target": "plugins/mcm-writer/assets/research-examples/图5-4第二版/SHAP高密度热图.py",
+    "scope": "package",
+    "sha256": "0bd57b4d26fcac84e5badaef122dbdc0b5c13d8ccae2039e882a842fb33e466c"
+  }
+]

@@ -1,0 +1,86 @@
+<mxfile host="app.diagrams.net" agent="MCM Writer Agent" version="24.7.17">
+    <diagram id="assembly-disassembly-recycle" name="生产装配与拆解回流">
+        <mxGraphModel dx="756" dy="555" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1250" pageHeight="760" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="part-a" value="零件 A" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#DAE8FC;strokeColor=#2B579A;strokeWidth=1.5;" parent="1" vertex="1">
+                    <mxGeometry x="50" y="120" width="140" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="part-b" value="零件 B" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#DAE8FC;strokeColor=#2B579A;strokeWidth=1.5;" parent="1" vertex="1">
+                    <mxGeometry x="50" y="280" width="140" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="test-a" value="检测 A？" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#FFE6CC;strokeColor=#E87722;strokeWidth=1.5;rhombus;perimeter=rhombusPerimeter;" parent="1" vertex="1">
+                    <mxGeometry x="245" y="105" width="150" height="85" as="geometry"/>
+                </mxCell>
+                <mxCell id="test-b" value="检测 B？" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#FFE6CC;strokeColor=#E87722;strokeWidth=1.5;rhombus;perimeter=rhombusPerimeter;" parent="1" vertex="1">
+                    <mxGeometry x="245" y="265" width="150" height="85" as="geometry"/>
+                </mxCell>
+                <mxCell id="assembly" value="装配" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#DAE8FC;strokeColor=#2B579A;strokeWidth=1.5;" parent="1" vertex="1">
+                    <mxGeometry x="460" y="190" width="160" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="final-test" value="成品检测？" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#FFE6CC;strokeColor=#E87722;strokeWidth=1.5;rhombus;perimeter=rhombusPerimeter;" parent="1" vertex="1">
+                    <mxGeometry x="690" y="180" width="170" height="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="market" value="交付市场" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#D5E8D4;strokeColor=#6B8E23;strokeWidth=1.5;" parent="1" vertex="1">
+                    <mxGeometry x="980" y="95" width="170" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="defect" value="不合格品" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#FFE6CC;strokeColor=#E87722;strokeWidth=1.5;" parent="1" vertex="1">
+                    <mxGeometry x="980" y="270" width="170" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="disassemble" value="拆解？" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#FFE6CC;strokeColor=#E87722;strokeWidth=1.5;rhombus;perimeter=rhombusPerimeter;" parent="1" vertex="1">
+                    <mxGeometry x="760" y="443" width="160" height="85" as="geometry"/>
+                </mxCell>
+                <mxCell id="recover" value="回收可用零件" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#D5E8D4;strokeColor=#6B8E23;strokeWidth=1.5;" parent="1" vertex="1">
+                    <mxGeometry x="460" y="454.5" width="190" height="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="scrap" value="报废" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#F5F5F5;strokeColor=#6c6c6c;strokeWidth=1.5;" parent="1" vertex="1">
+                    <mxGeometry x="1010" y="459" width="130" height="58" as="geometry"/>
+                </mxCell>
+                <mxCell id="e1" value="" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;" parent="1" source="part-a" target="test-a" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e2" value="" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;" parent="1" source="part-b" target="test-b" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e3" value="通过" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;" parent="1" source="test-a" target="assembly" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e4" value="通过" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;" parent="1" source="test-b" target="assembly" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e5" value="" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;" parent="1" source="assembly" target="final-test" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e6" value="合格" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;" parent="1" source="final-test" target="market" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e7" value="不合格" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;" parent="1" source="final-test" target="defect" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e8" value="" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;" parent="1" source="defect" target="disassemble" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e9" value="是" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;" parent="1" source="disassemble" target="recover" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e10" value="否" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;" parent="1" source="disassemble" target="scrap" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="loop-a" value="回流" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;dashed=1;strokeColor=#6B8E23;exitX=0.5;exitY=0;entryX=0.5;entryY=1;exitDx=0;exitDy=0;" parent="1" source="test-b" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="480" y="486" as="sourcePoint"/>
+                        <mxPoint x="320" y="190" as="targetPoint"/>
+                        <Array as="points"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="loop-b" value="回流" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;dashed=1;strokeColor=#6B8E23;exitX=0;exitY=0.5;entryX=0.5;entryY=1;" parent="1" source="recover" target="test-b" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="cost-note" value="在箭头上标注：检测成本、装配成本、拆解成本、状态概率" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#6c6c6c;" parent="1" vertex="1">
+                    <mxGeometry x="370" y="620" width="510" height="34" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

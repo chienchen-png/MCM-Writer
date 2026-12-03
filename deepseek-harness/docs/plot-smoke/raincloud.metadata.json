@@ -1,0 +1,34 @@
+{
+  "type": "D1.6",
+  "layout": null,
+  "mode": "demo",
+  "provenance": {
+    "kind": "synthetic demonstration",
+    "seed": 42,
+    "inputs": []
+  },
+  "data_sha256": "103598f9ad33549f9d94256a7b4a24928be560c0569c92636ed38f8b6bf87c8e",
+  "options": {
+    "width_mm": 180,
+    "height_mm": 110,
+    "ylabel": "Value"
+  },
+  "font": "Microsoft YaHei",
+  "versions": {
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5"
+  },
+  "axes": 1,
+  "figure_size_inches": [
+    7.086614173228347,
+    4.330708661417323
+  ],
+  "warnings": [],
+  "methods": {
+    "intervals": "supplied bounds, no normal approximation",
+    "shap": "supplied contributions; mean absolute ordering; per-feature min/max color",
+    "density": "Matplotlib violin KDE or SciPy gaussian_kde when selected",
+    "prediction": "RMSE, MAE, R2 computed from supplied pairs",
+    "pareto": "supplied membership, no frontier inference in formal mode"
+  }
+}

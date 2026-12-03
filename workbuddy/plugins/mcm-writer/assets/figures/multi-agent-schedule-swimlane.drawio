@@ -1,0 +1,67 @@
+<mxfile host="app.diagrams.net" agent="MCM Writer Agent" version="24.7.17">
+  <diagram id="multi-agent-schedule-swimlane" name="多主体任务时序泳道">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1250" pageHeight="760" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="time" value="时间 t" style="endArrow=classic;strokeColor=#1A1A1A;strokeWidth=2;fontSize=15;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="170" y="90" as="sourcePoint" />
+            <mxPoint x="1160" y="90" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lane-1" value="主体 1" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;rounded=0;fillColor=#F5F5F5;fillOpacity=35;strokeColor=#6c6c6c;strokeWidth=1.2;align=left;spacingLeft=15;fontSize=15;fontStyle=1;" vertex="1" parent="1" mcmRole="container">
+          <mxGeometry x="70" y="150" width="1080" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-2" value="主体 2" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;rounded=0;fillColor=#F5F5F5;fillOpacity=35;strokeColor=#6c6c6c;strokeWidth=1.2;align=left;spacingLeft=15;fontSize=15;fontStyle=1;" vertex="1" parent="1" mcmRole="container">
+          <mxGeometry x="70" y="330" width="1080" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-3" value="主体 3" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;rounded=0;fillColor=#F5F5F5;fillOpacity=35;strokeColor=#6c6c6c;strokeWidth=1.2;align=left;spacingLeft=15;fontSize=15;fontStyle=1;" vertex="1" parent="1" mcmRole="container">
+          <mxGeometry x="70" y="510" width="1080" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="conflict" value="资源冲突窗口" style="rounded=0;fillColor=#FFE6CC;fillOpacity=18;strokeColor=#E87722;strokeWidth=1.5;dashed=1;fontSize=14;verticalAlign=bottom;" vertex="1" parent="1" mcmRole="overlay">
+          <mxGeometry x="580" y="135" width="280" height="530" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" value="侦察" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#DAE8FC;strokeColor=#2B579A;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="240" y="185" width="160" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" value="执行任务 A" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#FFE6CC;strokeColor=#E87722;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="510" y="185" width="210" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" value="返航" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#D5E8D4;strokeColor=#6B8E23;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="880" y="185" width="150" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="b1" value="准备" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#DAE8FC;strokeColor=#2B579A;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="180" y="365" width="140" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="b2" value="执行任务 B" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#FFE6CC;strokeColor=#E87722;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="600" y="365" width="230" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="b3" value="接替" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#D5E8D4;strokeColor=#6B8E23;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="940" y="365" width="130" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="c1" value="待命" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#F5F5F5;strokeColor=#6c6c6c;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="330" y="545" width="150" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" value="协同任务" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#DAE8FC;strokeColor=#2B579A;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="700" y="545" width="220" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="sync-1" value="同步点" style="endArrow=classic;strokeColor=#6B8E23;strokeWidth=2;dashed=1;fontSize=13;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="720" y="243" as="sourcePoint" />
+            <mxPoint x="720" y="545" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dependency" value="前置依赖" style="endArrow=classic;strokeColor=#2B579A;strokeWidth=1.8;dashed=1;fontSize=13;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="214" as="sourcePoint" />
+            <mxPoint x="600" y="394" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend" value="任务块长度可表示持续时间；竖向标记表示同步、交接或冲突" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#6c6c6c;" vertex="1" parent="1">
+          <mxGeometry x="330" y="685" width="600" height="34" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

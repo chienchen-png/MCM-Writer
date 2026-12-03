@@ -1,0 +1,68 @@
+<mxfile host="app.diagrams.net" agent="research-figures" version="24.0.0">
+  <diagram name="L2.3 技术路线图" id="diagram-1">
+    <mxGraphModel dx="1400" dy="1000" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="661" pageHeight="470" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="c1" value="阶段一 问题界定" style="whiteSpace=wrap;html=1;rounded=0;fillColor=none;strokeColor=#666666;fontSize=11;strokeWidth=1.1;dashed=1;verticalAlign=top;fontStyle=1;align=left;spacingLeft=8;spacingTop=4;" role="container" vertex="1" parent="1">
+          <mxGeometry x="30" y="30" width="136" height="208" as="geometry"/>
+        </mxCell>
+        <mxCell id="n1_1" value="确定研究问题" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#DDDDDD;strokeColor=#333333;fontSize=9;strokeWidth=1.1;" vertex="1" parent="c1">
+          <mxGeometry x="16" y="44" width="104" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="n1_2" value="梳理理论依据" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#DDDDDD;strokeColor=#333333;fontSize=9;strokeWidth=1.1;" vertex="1" parent="c1">
+          <mxGeometry x="16" y="96" width="104" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="n1_3" value="提出研究假设" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#DDDDDD;strokeColor=#333333;fontSize=9;strokeWidth=1.1;" vertex="1" parent="c1">
+          <mxGeometry x="16" y="148" width="104" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="c2" value="阶段二 数据构建" style="whiteSpace=wrap;html=1;rounded=0;fillColor=none;strokeColor=#666666;fontSize=11;strokeWidth=1.1;dashed=1;verticalAlign=top;fontStyle=1;align=left;spacingLeft=8;spacingTop=4;" role="container" vertex="1" parent="1">
+          <mxGeometry x="262" y="30" width="136" height="208" as="geometry"/>
+        </mxCell>
+        <mxCell id="n2_1" value="界定样本范围" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#DDDDDD;strokeColor=#333333;fontSize=9;strokeWidth=1.1;" vertex="1" parent="c2">
+          <mxGeometry x="16" y="44" width="104" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="n2_2" value="匹配处理组" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#DDDDDD;strokeColor=#333333;fontSize=9;strokeWidth=1.1;" vertex="1" parent="c2">
+          <mxGeometry x="16" y="96" width="104" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="n2_3" value="构造核心变量" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#DDDDDD;strokeColor=#333333;fontSize=9;strokeWidth=1.1;" vertex="1" parent="c2">
+          <mxGeometry x="16" y="148" width="104" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="c3" value="阶段三 经验分析" style="whiteSpace=wrap;html=1;rounded=0;fillColor=none;strokeColor=#666666;fontSize=11;strokeWidth=1.1;dashed=1;verticalAlign=top;fontStyle=1;align=left;spacingLeft=8;spacingTop=4;" role="container" vertex="1" parent="1">
+          <mxGeometry x="494" y="30" width="136" height="208" as="geometry"/>
+        </mxCell>
+        <mxCell id="n3_1" value="基准回归" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#DDDDDD;strokeColor=#333333;fontSize=9;strokeWidth=1.1;" vertex="1" parent="c3">
+          <mxGeometry x="16" y="44" width="104" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="n3_2" value="机制检验" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#DDDDDD;strokeColor=#333333;fontSize=9;strokeWidth=1.1;" vertex="1" parent="c3">
+          <mxGeometry x="16" y="96" width="104" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="n3_3" value="稳健性检验" style="whiteSpace=wrap;html=1;rounded=0;fillColor=#DDDDDD;strokeColor=#333333;fontSize=9;strokeWidth=1.1;" vertex="1" parent="c3">
+          <mxGeometry x="16" y="148" width="104" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="eg1" value="转入样本构建" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#4A4A4A;strokeWidth=2.0;fontSize=8;labelBackgroundColor=#FFFFFF;exitX=1.00;exitY=0.50;entryX=0.00;entryY=0.50;" role="semantic" edge="1" source="c1" target="c2" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="214" y="134"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eg2" value="转入经验分析" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#4A4A4A;strokeWidth=2.0;fontSize=8;labelBackgroundColor=#FFFFFF;exitX=1.00;exitY=0.50;entryX=0.00;entryY=0.50;" role="semantic" edge="1" source="c2" target="c3" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="446" y="134"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="efb" value="失效则回溯修订" style="endArrow=classic;edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#A8622A;strokeWidth=1.3;dashed=1;fontSize=8;labelBackgroundColor=#FFFFFF;exitX=0.50;exitY=1.00;entryX=0.50;entryY=1.00;" role="semantic" edge="1" source="c3" target="c1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="562" y="314"/>
+              <mxPoint x="98" y="314"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

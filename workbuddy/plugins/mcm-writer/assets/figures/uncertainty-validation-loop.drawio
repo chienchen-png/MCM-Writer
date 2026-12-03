@@ -1,0 +1,89 @@
+<mxfile host="app.diagrams.net" agent="MCM Writer Agent" version="24.7.17">
+    <diagram id="uncertainty-validation-loop" name="不确定性传播与验证闭环">
+        <mxGraphModel dx="725" dy="653" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="760" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="sources" value="不确定性来源" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;rounded=0;dashed=1;dashPattern=6 4;fillColor=#FFE6CC;fillOpacity=28;strokeColor=#6c6c6c;verticalAlign=top;align=left;spacingTop=8;spacingLeft=10;fontSize=15;fontStyle=1;" parent="1" vertex="1" mcmRole="container">
+                    <mxGeometry x="60" y="70" width="230" height="560" as="geometry"/>
+                </mxCell>
+                <mxCell id="u0" value="测量误差" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#FFE6CC;strokeColor=#E87722;strokeWidth=1.5;" parent="sources" vertex="1">
+                    <mxGeometry x="35" y="75" width="160" height="52" as="geometry"/>
+                </mxCell>
+                <mxCell id="u1" value="参数区间" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#FFE6CC;strokeColor=#E87722;strokeWidth=1.5;" parent="sources" vertex="1">
+                    <mxGeometry x="35" y="175" width="160" height="52" as="geometry"/>
+                </mxCell>
+                <mxCell id="u2" value="模型结构" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#FFE6CC;strokeColor=#E87722;strokeWidth=1.5;" parent="sources" vertex="1">
+                    <mxGeometry x="35" y="275" width="160" height="52" as="geometry"/>
+                </mxCell>
+                <mxCell id="u3" value="情景扰动" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#FFE6CC;strokeColor=#E87722;strokeWidth=1.5;" parent="sources" vertex="1">
+                    <mxGeometry x="35" y="375" width="160" height="52" as="geometry"/>
+                </mxCell>
+                <mxCell id="data" value="数据与先验" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#DAE8FC;strokeColor=#2B579A;strokeWidth=1.5;" parent="1" vertex="1">
+                    <mxGeometry x="350" y="130" width="175" height="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="param" value="参数估计" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#DAE8FC;strokeColor=#2B579A;strokeWidth=1.5;" parent="1" vertex="1">
+                    <mxGeometry x="570" y="130" width="175" height="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="model" value="模型计算" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#DAE8FC;strokeColor=#2B579A;strokeWidth=1.5;" parent="1" vertex="1">
+                    <mxGeometry x="790" y="130" width="175" height="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="pred" value="预测区间 / 方案" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#D5E8D4;strokeColor=#6B8E23;strokeWidth=1.5;" parent="1" vertex="1">
+                    <mxGeometry x="790" y="330" width="175" height="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="validate" value="验证与残差诊断" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#D5E8D4;strokeColor=#6B8E23;strokeWidth=1.5;" parent="1" vertex="1">
+                    <mxGeometry x="570" y="330" width="175" height="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="decision" value="稳健决策" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#D5E8D4;strokeColor=#6B8E23;strokeWidth=1.5;" parent="1" vertex="1">
+                    <mxGeometry x="360" y="330" width="165" height="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="e1" value="" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;" parent="1" source="data" target="param" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e2" value="" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;" parent="1" source="param" target="model" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e3" value="" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;" parent="1" source="model" target="pred" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e4" value="" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;" parent="1" source="pred" target="validate" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e5" value="" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;" parent="1" source="validate" target="decision" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="calibrate" value="模型校准 / 更新先验" style="whiteSpace=wrap;html=1;fontFamily=Microsoft YaHei;fontSize=13;fillColor=#DAE8FC;strokeColor=#2B579A;strokeWidth=1.5;" parent="1" vertex="1">
+                    <mxGeometry x="545" y="540" width="225" height="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="feedback-1" value="未通过" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;dashed=1;strokeColor=#E87722;" parent="1" source="validate" target="calibrate" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="feedback-2" value="" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;dashed=1;strokeColor=#E87722;" parent="1" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="657" y="330" as="sourcePoint"/>
+                        <mxPoint x="656.9105882352941" y="192" as="targetPoint"/>
+                        <Array as="points">
+                            <mxPoint x="656.4399999999999" y="320"/>
+                            <mxPoint x="656.4399999999999" y="320"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="source-e0" value="" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;dashed=1;strokeColor=#E87722;opacity=70;" parent="1" source="u0" target="data" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="source-e1" value="" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;dashed=1;strokeColor=#E87722;opacity=70;" parent="1" source="u1" target="param" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="source-e3" value="" style="endArrow=classic;endFill=1;edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6c6c6c;strokeWidth=1.5;dashed=1;strokeColor=#E87722;opacity=70;" parent="1" source="u3" target="pred" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="band" value="建议在主结果旁同步报告：点估计 + 置信区间 + 最坏情景" style="text;html=1;align=center;verticalAlign=middle;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#6c6c6c;" parent="1" vertex="1">
+                    <mxGeometry x="390" y="650" width="500" height="34" as="geometry"/>
+                </mxCell>
+                <mxCell id="2" style="edgeStyle=none;html=1;entryX=1.008;entryY=0.52;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="decision" target="sources">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

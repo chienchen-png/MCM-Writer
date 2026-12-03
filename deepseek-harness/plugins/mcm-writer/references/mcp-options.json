@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "cnki": {
+      "command": "uvx",
+      "args": [
+        "cnki-mcp==0.1.0"
+      ]
+    },
+    "paper-find": {
+      "command": "uvx",
+      "args": [
+        "paper-find-mcp==0.2.1"
+      ]
+    }
+  }
+}

@@ -1,4 +1,4 @@
-# MCM Writer · 数学建模论文协作助手
+# MCM Writer · 数学建模论文写作助手
 
 > 从建模思路到论文成稿，让团队积累的写作方法、科研图件和交接规范在桌面智能体中继续复用。
 >
@@ -15,7 +15,6 @@
   <img src="https://img.shields.io/badge/LaTeX-XeLaTeX-BB573E" alt="XeLaTeX">
 </p>
 
-[一、项目定位](#一项目定位) · [二、统一协作架构](#二统一协作架构) · [三、论文写作与精修](#三论文写作与精修) · [四、绘图与组图](#四绘图与组图) · [五、排版交付](#五排版交付) · [八、快速开始](#八快速开始)
 
 ## 一、项目定位
 
@@ -44,7 +43,6 @@ flowchart LR
 ```
 
 
-
 | 模块             | 内部模块           | 主要工作                                                                       |
 | ------------------ | -------------------- | -------------------------------------------------------------------------------- |
 | 初始化与项目部署 | `mcm-project`      | 检查环境与服务，部署或接管比赛目录，按清单迁移资料，续接项目与定位正稿         |
@@ -67,7 +65,6 @@ flowchart LR
 | 分析结果           | 从已确认的输出提取题目要求的结果，结合图表解释趋势、差异与机制                         | 结果表、图注、引用及分析段落 |
 | 检验与收尾         | 根据补充计算组织检验与灵敏度分析，再归纳适用范围、局限与结论                           | 检验章节、总结讨论、全文摘要 |
 | 按审阅意见精修     | 定位原段落和允许修改的字段，核对修改前后的公式、数字、引用与手动标点                   | 指定位置的修订稿与待确认项   |
-
 
 ### 3.2 按题型调用写作范式
 
@@ -98,76 +95,179 @@ flowchart LR
 请读取本问的建模文档、计算结果和当前正稿，参照 A 题详细模板组织结果分析。表格保留精确值，图片解释变化规律。仅修改我指定的段落，按原材料核对公式、符号、数据与图表编号。
 ```
 
-[写作模块说明](codex/plugins/mcm-writer/modules/mcm-paper/SKILL.md) · [团队交接规则](codex/plugins/mcm-writer/references/交接.md)
 
 ## 四、绘图与组图
 
 `mcm-figures` 根据论文要表达的关系与数据结构选图，既能给编程手编写绘图需求，也能复用母版、检查 SVG、组合多面板图，并将成图信息交给写作模块回填引用。绘图需求覆盖总体约定、分组栏目、逐栏参数、数据来源、交付规格和验收要点。
 
-配色、字体和样式可复用 [mcmplot](codex/plugins/mcm-writer/assets/mcmplot)，空间圆柱与截面可参考[参数化几何源码](codex/plugins/mcm-writer/assets/geometry)。下列索引和示例对应随包资源。
+配色、字体和样式可复用 mcmplot，空间圆柱与截面可参考参数化几何源码。下列索引和示例对应随包资源。
 
 ### 4.1 流程图与模型示意图
 
-40 份 Draw.io 母版涵盖 16 份通用示意图、12 份彩色逻辑图和 12 份对应的灰度图。下表每类选一张代表图，点击缩略图即可打开可编辑源件。
-
-
-| 分类                                                                                                     | 索引与源件                                                                                                                                                                                                                                                                                                                                                   |
-| ---------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **架构与技术路线**[](codex/plugins/mcm-writer/assets/examples/图1-1_四个问题的模型扩展与递进关系.drawio) | [四问模型递进（论文实图）](codex/plugins/mcm-writer/assets/examples/图1-1_四个问题的模型扩展与递进关系.drawio) · [技术路线](codex/plugins/mcm-writer/assets/logic/color/L2.3_技术路线图.drawio) · [模块架构](codex/plugins/mcm-writer/assets/figures/modular-expansion-architecture.drawio)                                                                |
-| **关系与分类**[](codex/plugins/mcm-writer/assets/logic/color/L4.1_逻辑树.drawio)                         | [逻辑树](codex/plugins/mcm-writer/assets/logic/color/L4.1_逻辑树.drawio) · [概念关系](codex/plugins/mcm-writer/assets/logic/color/L3.1_概念关系图.drawio) · [矩阵分类](codex/plugins/mcm-writer/assets/logic/color/L4.2_矩阵分类.drawio)                                                                                                                   |
-| **决策与状态转移**[](codex/plugins/mcm-writer/assets/figures/dynamic-programming-state-network.drawio)   | [动态规划状态网络](codex/plugins/mcm-writer/assets/figures/dynamic-programming-state-network.drawio) · [抽样决策](codex/plugins/mcm-writer/assets/figures/sequential-sampling-decision.drawio) · [装配与拆解回流](codex/plugins/mcm-writer/assets/figures/assembly-disassembly-recycle.drawio)                                                             |
-| **物理域与边界**[](codex/plugins/mcm-writer/assets/examples/图4-1_轴对称径向传热模型示意图.drawio)       | [轴对称传热（论文实图）](codex/plugins/mcm-writer/assets/examples/图4-1_轴对称径向传热模型示意图.drawio) · [计算域与边界](codex/plugins/mcm-writer/assets/figures/pde-domain-boundaries.drawio) · [变半径域映射](codex/plugins/mcm-writer/assets/figures/moving-boundary-mapping.drawio)                                                                   |
-| **力学与空间几何**[](codex/plugins/mcm-writer/assets/figures/layered-optical-path.drawio)                | [分层介质光路](codex/plugins/mcm-writer/assets/figures/layered-optical-path.drawio) · [受力与力矩](codex/plugins/mcm-writer/assets/figures/free-body-and-moment.drawio) · [投影与角度](codex/plugins/mcm-writer/assets/figures/geometric-projection-angles.drawio) · [覆盖带截面](codex/plugins/mcm-writer/assets/figures/survey-coverage-section.drawio) |
-| **空间构图参考**[](codex/plugins/mcm-writer/assets/figures/spatial-cone-section.drawio)                  | [锥体截面草图](codex/plugins/mcm-writer/assets/figures/spatial-cone-section.drawio) · [轨迹与作用域草图](codex/plugins/mcm-writer/assets/figures/spatial-trajectory-effective-zone.drawio) · [参数化圆柱截面（TikZ）](codex/plugins/mcm-writer/assets/geometry/cylinder-section.tex)                                                                       |
-
-[浏览通用母版与论文实图](codex/plugins/mcm-writer/assets/gallery.md) · [对照彩色与灰度母版](codex/plugins/mcm-writer/assets/logic/gallery.md)
-
-### 4.2 数据分析图
-
-35 种参数化图型可接入本场数据。点击缩略图查看示例配置，其中双三角相关图链接到原始 Python 配方。参数化预览使用合成数据。
-
-
-| 分类                                                                               | 主要输入与用途                                                                                                                                                                                                                                                                                                 |
-| ------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **时空场与数值建模**[](codex/plugins/mcm-writer/assets/plots/examples/N2.json)     | **时空热图与等值线**用时间、空间位置和场值定位变化集中的区域。同类模板还可比较径向剖面、网格收敛性和参数灵敏度。                                                                                                                                                                                               |
-| **时序与事件响应**[](codex/plugins/mcm-writer/assets/plots/examples/N1.json)       | **时序响应与区间带**用时间、响应值及可选区间比较演化过程。有明确事件时点时，可对照事件前后的分组趋势。                                                                                                                                                                                                         |
-| **分布与联合关系**[](codex/plugins/mcm-writer/assets/plots/examples/D2.4.json)     | **二维密度图**用两个连续变量查看观测集中的区域，可选六边形计数或核密度。比较单个变量在各组的分布时，见[雨云图](codex/plugins/mcm-writer/assets/plots/generated/D1.6.png)。                                                                                                                                     |
-| **相关结构**[](codex/plugins/mcm-writer/assets/plots/recipes/D3.1_双三角相关图.py) | **双三角相关矩阵连线图**左下和右上三角分别呈现两组样本的变量相关性，连线表示与指定对象的关联。单组数据可参考[带显著性标记的相关矩阵](codex/plugins/mcm-writer/assets/plots/previews/D3.4_相关系数图.png)或[科研论文图 4-1](codex/plugins/mcm-writer/assets/research-examples/图4-1/图4-1_相关矩阵连线图.svg)。 |
-| **效应与区间**[](codex/plugins/mcm-writer/assets/plots/examples/D4.3.json)         | **火山图**用效应量和 p 值筛选变化显著的条目。若要比较点估计及置信区间，可选森林图。                                                                                                                                                                                                                            |
-| **预测与诊断**[](codex/plugins/mcm-writer/assets/plots/examples/D6.15.json)        | **拟合散点图**用成对的观测值和预测值检查系统性高估、低估及异常样本。                                                                                                                                                                                                                                           |
-| **模型归因与特征依赖**[](codex/plugins/mcm-writer/assets/plots/examples/D6.2.json) | **特征重要性排序**用已计算的重要性得分比较特征。若要解释贡献方向和样本间差异，见[SHAP 蜜蜂图](codex/plugins/mcm-writer/assets/plots/generated/D6.1.png)及[归因总览与依赖图组图](codex/plugins/mcm-writer/assets/research-examples/previews/图5-4/图5-4_第一版.png)。                                           |
-| **主效应与交互**[](codex/plugins/mcm-writer/assets/plots/examples/D6.5.json)       | **交互强度矩阵**用已计算的交互强度矩阵定位作用较强的特征对。有效应分解结果时可分别展示主效应与交互项。                                                                                                                                                                                                         |
-| **构成与占比**[](codex/plugins/mcm-writer/assets/plots/examples/D6.16.json)        | **环形占比图**用属于同一总体的非负分量比较各部分所占比例。                                                                                                                                                                                                                                                     |
-| **地理与空间分布**[](codex/plugins/mcm-writer/assets/plots/examples/D9.1.json)     | **区域面量图**用区域边界和区域指标比较空间差异。点位观测或规则格网可选空间散点图或格网图。                                                                                                                                                                                                                     |
-
-[预览全部 35 种参数化图型](codex/plugins/mcm-writer/assets/plots/overview.png) · [浏览全部 35 种图型及配方](codex/plugins/mcm-writer/assets/plots/gallery.md) · [核对输入字段](codex/plugins/mcm-writer/assets/plots/schemas/input-contract.md) · [查看科研论文案例](codex/plugins/mcm-writer/assets/research-examples/index.md)
-
-#### 4.2.1 机器学习组图实例
-
-下列两套原版配方展示重要性、贡献分布和特征依赖的组合，预览使用演示数据。点击图片可查看原始 Python 配方，使用本场数据时可从对应配置接入。
+40 份 Draw.io 母版涵盖 16 份通用示意图、12 份彩色逻辑图和 12 份对应的灰度图。每类附一张代表图，右栏列出可复用的图型。
 
 <table>
   <tr>
-    <td width="50%" valign="top"><strong>D8.7 归因总览与依赖图网格</strong><br><a href="codex/plugins/mcm-writer/assets/plots/recipes/D8.7_主图加网格.py"><img src="codex/plugins/mcm-writer/assets/plots/previews/D8.7_主图加网格.png" alt="重要性与 SHAP 分布总览，右侧六幅特征依赖图" width="100%"></a><br>主图叠加重要性与贡献分布，右侧六幅依赖图展开局部关系。<br><a href="codex/plugins/mcm-writer/assets/plots/examples/D8.7.json">本场数据配置</a></td>
-    <td width="50%" valign="top"><strong>D8.8 重要性、贡献分布与构成</strong><br><a href="codex/plugins/mcm-writer/assets/plots/recipes/D8.8_三栏带侧色条.py"><img src="codex/plugins/mcm-writer/assets/plots/previews/D8.8_三栏带侧色条.png" alt="特征重要性、SHAP 蜜蜂图与环形占比三联图" width="100%"></a><br>三栏依次回答特征有多重要、贡献向哪个方向分布，以及重要性如何构成。<br><a href="codex/plugins/mcm-writer/assets/plots/examples/D8.8.json">本场数据配置</a></td>
+    <th width="210">分类与预览</th>
+    <th>典型图型</th>
+  </tr>
+  <tr>
+    <td width="210" align="center" valign="middle">
+      <strong>架构与技术路线</strong><br>
+      <img src="codex/plugins/mcm-writer/assets/previews/fig1-1.png" alt="四问模型递进关系" width="180">
+    </td>
+    <td valign="middle">四问模型递进（论文实图） · 技术路线 · 模块架构</td>
+  </tr>
+  <tr>
+    <td width="210" align="center" valign="middle">
+      <strong>关系与分类</strong><br>
+      <img src="codex/plugins/mcm-writer/assets/logic/previews/color/L4.1_逻辑树.png" alt="逻辑树" width="180">
+    </td>
+    <td valign="middle">逻辑树 · 概念关系 · 矩阵分类</td>
+  </tr>
+  <tr>
+    <td width="210" align="center" valign="middle">
+      <strong>决策与状态转移</strong><br>
+      <img src="codex/plugins/mcm-writer/assets/previews/dynamic-programming-state-network.png" alt="动态规划状态转移网络" width="180">
+    </td>
+    <td valign="middle">动态规划状态网络 · 抽样决策 · 装配与拆解回流</td>
+  </tr>
+  <tr>
+    <td width="210" align="center" valign="middle">
+      <strong>物理域与边界</strong><br>
+      <img src="codex/plugins/mcm-writer/assets/previews/fig4-1.png" alt="轴对称径向传热模型" width="180">
+    </td>
+    <td valign="middle">轴对称传热（论文实图） · 计算域与边界 · 变半径域映射</td>
+  </tr>
+  <tr>
+    <td width="210" align="center" valign="middle">
+      <strong>力学与空间几何</strong><br>
+      <img src="codex/plugins/mcm-writer/assets/previews/layered-optical-path.png" alt="分层介质光路" width="180">
+    </td>
+    <td valign="middle">分层介质光路 · 受力与力矩 · 投影与角度 · 覆盖带截面</td>
+  </tr>
+  <tr>
+    <td width="210" align="center" valign="middle">
+      <strong>空间构图参考</strong><br>
+      <img src="codex/plugins/mcm-writer/assets/previews/spatial-cone-section.png" alt="锥体与截面构图" width="180">
+    </td>
+    <td valign="middle">锥体截面草图 · 轨迹与作用域草图 · 参数化圆柱截面（TikZ）</td>
   </tr>
 </table>
 
+### 4.2 数据分析图
+
+35 种参数化图型按数据结构与论证用途归类，涵盖分布、相关、归因和数值建模等场景。以下预览使用演示数据。
+
+<table>
+  <tr>
+    <th width="210">分类与预览</th>
+    <th>主要输入与用途</th>
+  </tr>
+  <tr>
+    <td width="210" align="center" valign="middle">
+      <strong>时空场与数值建模</strong><br>
+      <img src="codex/plugins/mcm-writer/assets/plots/generated/N2.png" alt="时空热图与等值线" width="180">
+    </td>
+    <td valign="middle"><strong>时空热图与等值线</strong><br>用时间、空间位置和场值定位变化集中的区域。同类模板还可比较径向剖面、网格收敛性和参数灵敏度。</td>
+  </tr>
+  <tr>
+    <td width="210" align="center" valign="middle">
+      <strong>时序与事件响应</strong><br>
+      <img src="codex/plugins/mcm-writer/assets/plots/generated/N1.png" alt="时序响应与区间带" width="180">
+    </td>
+    <td valign="middle"><strong>时序响应与区间带</strong><br>用时间、响应值及可选区间比较演化过程。有明确事件时点时，可对照事件前后的分组趋势。</td>
+  </tr>
+  <tr>
+    <td width="210" align="center" valign="middle">
+      <strong>分布与联合关系</strong><br>
+      <img src="codex/plugins/mcm-writer/assets/plots/generated/D2.4.png" alt="二维密度图" width="180">
+    </td>
+    <td valign="middle"><strong>二维密度图</strong><br>用两个连续变量查看观测集中的区域，可选六边形计数或核密度。单个变量的组间分布可用雨云图比较。</td>
+  </tr>
+  <tr>
+    <td width="210" align="center" valign="middle">
+      <strong>相关结构</strong><br>
+      <img src="codex/plugins/mcm-writer/assets/plots/previews/D3.1_相关矩阵连线图_双三角.png" alt="双三角相关矩阵连线图" width="180">
+    </td>
+    <td valign="middle"><strong>双三角相关矩阵连线图</strong><br>左下和右上三角分别呈现两组样本的变量相关性，连线表示与指定对象的关联。单组数据可选带显著性标记的相关矩阵。</td>
+  </tr>
+  <tr>
+    <td width="210" align="center" valign="middle">
+      <strong>效应与区间</strong><br>
+      <img src="codex/plugins/mcm-writer/assets/plots/generated/D4.3.png" alt="火山图" width="180">
+    </td>
+    <td valign="middle"><strong>火山图</strong><br>用效应量和 p 值筛选变化显著的条目。若要比较点估计及置信区间，可选森林图。</td>
+  </tr>
+  <tr>
+    <td width="210" align="center" valign="middle">
+      <strong>预测与诊断</strong><br>
+      <img src="codex/plugins/mcm-writer/assets/plots/generated/D6.15.png" alt="拟合散点图" width="180">
+    </td>
+    <td valign="middle"><strong>拟合散点图</strong><br>用成对的观测值和预测值检查系统性高估、低估及异常样本。</td>
+  </tr>
+  <tr>
+    <td width="210" align="center" valign="middle">
+      <strong>模型归因与特征依赖</strong><br>
+      <img src="codex/plugins/mcm-writer/assets/plots/generated/D6.2.png" alt="特征重要性排序" width="180">
+    </td>
+    <td valign="middle"><strong>特征重要性排序</strong><br>用已计算的重要性得分比较特征。贡献方向和样本间差异可结合 SHAP 蜜蜂图与特征依赖组图解释。</td>
+  </tr>
+  <tr>
+    <td width="210" align="center" valign="middle">
+      <strong>主效应与交互</strong><br>
+      <img src="codex/plugins/mcm-writer/assets/plots/generated/D6.5.png" alt="特征交互强度矩阵" width="180">
+    </td>
+    <td valign="middle"><strong>交互强度矩阵</strong><br>用已计算的交互强度矩阵定位作用较强的特征对。有效应分解结果时可分别展示主效应与交互项。</td>
+  </tr>
+  <tr>
+    <td width="210" align="center" valign="middle">
+      <strong>构成与占比</strong><br>
+      <img src="codex/plugins/mcm-writer/assets/plots/generated/D6.16.png" alt="环形占比" width="180">
+    </td>
+    <td valign="middle"><strong>环形占比图</strong><br>用属于同一总体的非负分量比较各部分所占比例。</td>
+  </tr>
+  <tr>
+    <td width="210" align="center" valign="middle">
+      <strong>地理与空间分布</strong><br>
+      <img src="codex/plugins/mcm-writer/assets/plots/generated/D9.1.png" alt="区域面量图" width="180">
+    </td>
+    <td valign="middle"><strong>区域面量图</strong><br>用区域边界和区域指标比较空间差异。点位观测或规则格网可选空间散点图或格网图。</td>
+  </tr>
+</table>
+
+#### 4.2.1 机器学习组图实例
+
+两套原版配方分别展示全局归因与局部响应、特征重要性与贡献分布。以下预览使用演示数据。
+
+<p align="center">
+  <img src="codex/plugins/mcm-writer/assets/plots/previews/D8.7_主图加网格.png" alt="SHAP 归因总览与六幅特征依赖图" width="760">
+</p>
+
+<p align="center"><strong>D8.7 归因总览与依赖图网格</strong><br>左侧叠加重要性与贡献分布，右侧六幅依赖图展开主要特征的局部响应。</p>
+
+<p align="center">
+  <img src="codex/plugins/mcm-writer/assets/plots/previews/D8.8_三栏带侧色条.png" alt="特征重要性、SHAP 蜜蜂图与构成占比三联图" width="760">
+</p>
+
+<p align="center"><strong>D8.8 重要性、贡献分布与构成</strong><br>三栏依次呈现特征的重要程度、贡献方向与重要性构成。</p>
+
 #### 4.2.2 科研论文实图
 
-SHAP 高密度热图组图来自本队科研论文的图 5-4 第二版。左侧在同一批样本上对齐模型输出、SHAP 贡献矩阵和重要性排序，右侧三幅依赖图展开主要特征的变化规律。
+<p align="center">
+  <img src="codex/plugins/mcm-writer/assets/research-examples/previews/图5-4第二版/图5-4_第二版.png" alt="SHAP 高密度热图与三幅特征依赖图的四面板组图" width="760">
+</p>
 
-[![SHAP 高密度热图与三幅特征依赖图的四面板组图](codex/plugins/mcm-writer/assets/research-examples/previews/图5-4第二版/图5-4_第二版.png)](codex/plugins/mcm-writer/assets/research-examples/图5-4第二版/图5-4_第二版.drawio)
-
-[可编辑组图与绘图源码](codex/plugins/mcm-writer/assets/research-examples/index.md#图5-4第二版) · [热图数据配置](codex/plugins/mcm-writer/assets/plots/examples/D6.3.json) · [模型性能诊断组图](codex/plugins/mcm-writer/assets/plots/previews/D6.7_模型性能诊断面板.png)
+<p align="center"><strong>SHAP 高密度热图与特征依赖组图</strong><br>取自团队科研论文。左侧对齐模型输出、SHAP 贡献矩阵与重要性排序，右侧三幅依赖图展开主要特征的变化规律。</p>
 
 #### 4.2.3 论文组图实例
 
-下图取自团队论文。左侧时空场给出干燥过程的全貌，右侧两幅图分别回答水分沿半径如何分布、达到阈值的截面占比如何变化。
+<p align="center">
+  <img src="codex/plugins/mcm-writer/assets/previews/fig6-2.png" alt="水分浓度场、径向剖面与达标截面占比的论文组图" width="760">
+</p>
 
-[![水分浓度场、径向剖面与达标截面占比的论文组图](codex/plugins/mcm-writer/assets/previews/fig6-2.png)](codex/plugins/mcm-writer/assets/examples/图6-2_水分浓度场时空演化径向剖面及达标截面占比.drawio)
+<p align="center"><strong>时空场、径向剖面与达标过程</strong><br>取自团队建模论文。左侧主图展示干燥过程，右侧两幅副图分别解释径向水分分布与达标截面占比的变化。</p>
 
-[复用左主右双辅画布](codex/plugins/mcm-writer/assets/layouts/main-side.drawio) · [浏览全部 9 套组图版式](codex/plugins/mcm-writer/assets/layouts/index.md) · [查看 12 张建模论文实图](codex/plugins/mcm-writer/assets/gallery.md#本队论文实图)
 
 ## 五、排版交付
 
@@ -197,23 +297,17 @@ LaTeX正文/
 
 提交格式与 AI 使用要求依据本场赛事说明核对。模板与排版参数可按团队要求调整。
 
-[排版交付模块](codex/plugins/mcm-writer/modules/mcm-delivery/SKILL.md) · [编译脚本](codex/plugins/mcm-writer/scripts/build_tex.py) · [编译诊断](codex/plugins/mcm-writer/references/编译诊断.md)
-
 ## 六、初始化与项目部署
 
 `mcm-project` 负责环境检查与项目资料安排。首次使用先检查 Python、绘图库、中文字体、XeLaTeX、Draw.io 和套件资源，并结合当前任务说明缺项，桌面端的技能加载与 MCP 连接在客户端核实。
 
 用户可选择直接在现有项目工作、原地登记管理，或在指定目录新建比赛工程。安装工具、部署模板和迁移资料按用户已确认的范围执行。需要复制资料时先展示来源与目标，团队已有的范文库、图库和 LaTeX 工程也可按路径挂接。
 
-[项目模块说明](codex/plugins/mcm-writer/modules/mcm-project/SKILL.md) · [环境与部署操作](codex/plugins/mcm-writer/references/项目部署与环境.md)
-
 ## 七、模型与结果审计
 
 `mcm-model-review` 对照赛题原文、建模文档、求解代码和结果，检查论文采用的模型与证据。A 题重点核对量纲、守恒、边界、初值和离散方法，B 题重点核对可行性、目标和方案比较口径。
 
 每项意见标明材料位置与受影响的结论。需要补充计算时，整理收敛、对照、扰动或灵敏度分析的需求，再将已确认的结果交给写作与绘图模块。
-
-[审计模块说明](codex/plugins/mcm-writer/modules/mcm-model-review/SKILL.md) · [补算与绘图交接](codex/plugins/mcm-writer/references/交接.md)
 
 ## 八、快速开始
 

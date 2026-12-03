@@ -4,7 +4,9 @@
 >
 > **1 个统一入口 · 5 个协作模块 · A/B/C 题写作范式 · 中文 LaTeX 模板 · 40 份 Draw.io 母版 · 35 类数据图入口**
 
-![MCM Writer 数学建模与论文写作插件封面](plugins/mcm-writer/assets/branding/cover.png)
+<p align="center">
+  <img src="plugins/mcm-writer/assets/branding/cover.png" alt="MCM Writer 数学建模与论文写作插件封面" width="33%">
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/version-0.2.0-155A5A" alt="Version 0.2.0">
@@ -13,9 +15,9 @@
   <img src="https://img.shields.io/badge/LaTeX-XeLaTeX-BB573E" alt="XeLaTeX">
 </p>
 
-[项目定位](#项目定位) · [协作架构](#统一协作架构) · [论文写作](#论文写作与精修) · [科研绘图](#科研绘图与组图) · [排版交付](#排版与最终交付) · [快速开始](#快速开始)
+[一、项目定位](#一项目定位) · [二、统一协作架构](#二统一协作架构) · [三、论文写作与精修](#三论文写作与精修) · [四、科研绘图与组图](#四科研绘图与组图) · [五、排版与最终交付](#五排版与最终交付) · [九、快速开始](#九快速开始)
 
-## 项目定位
+## 一、项目定位
 
 **MCM Writer 是面向数学建模团队的论文协作助手。** 建模手提供模型和符号，编程手提供程序与结果，写作手借助同一助手将这些材料组织成有推导、有证据、有图表的论文，并持续完成审阅、修订、排版和交付。用户只需描述本轮任务，助手按需衔接内部模块。
 
@@ -25,7 +27,7 @@
 
 多轮实战中，团队反复处理过公式与代码不一致、章节修订超出范围、图表分析重复、空间图透视失真、SVG 标注裁剪、组图排版和附录编号等问题。这些经验已经落实到本版的任务规则、辅助脚本、可编辑资源和回归案例中。
 
-### 核心特点
+### 1.1 核心特点
 
 | 特点 | 落在什么地方 |
 |---|---|
@@ -36,7 +38,7 @@
 | **写作规则来自章节实践** | 首次建模给出必要推导，后续引用已有公式，表格交代数值，图片解释趋势、分布和机制 |
 | **插件与比赛资料分开管理** | 安装资源从插件包读取，赛题资料留在用户工作目录；已有范文、图库和 LaTeX 工程可挂接复用 |
 
-## 统一协作架构
+## 二、统一协作架构
 
 五个模块共同组成一个 MCM Writer 助手，共用写作规则、资源库、当前正稿与项目状态。统一入口先定位材料，再进入本轮需要的模块；模块间交接来源、符号、结果和待补项，不要求用户逐一调用。完整规则见[统一入口](plugins/mcm-writer/SKILL.md)和[协作路由](plugins/mcm-writer/references/协作路由.md)。
 
@@ -65,7 +67,7 @@ flowchart LR
 | **排版与最终交付** | [`mcm-delivery`](plugins/mcm-writer/modules/mcm-delivery/SKILL.md) | LaTeX 转写、编译诊断、图表引用与文献核查、附录编号、提交材料索引 | LaTeX 正稿、PDF、诊断与提交清单 |
 
 
-### 统一入口与四层工程支撑
+### 2.1 统一入口与四层工程支撑
 
 ```text
 入口层   SKILL.md      同一助手的任务识别与协作入口
@@ -77,11 +79,11 @@ flowchart LR
 
 比赛侧的 `.mcm/project.json` 保存题号、正稿与资源定位信息。公式与数值从团队的原始材料读取。队伍修改过的本场资源优先于插件预置资源，新的比赛可以继续复用团队自己的写作与绘图习惯。
 
-## 论文写作与精修
+## 三、论文写作与精修
 
 论文写作由 `mcm-paper` 负责。它读取赛题原文、建模稿和程序结果，结合题型模板与团队范文，完成大纲、分章正文、摘要和总结，并按队员意见继续修订。每一问围绕研究对象、模型建立、求解方法和结果分析展开，符号来自建模文档，数值与精度来自计算结果。
 
-### 从团队材料到论文正文
+### 3.1 从团队材料到论文正文
 
 | 写作环节 | 怎样组织内容 | 交付内容 |
 |---|---|---|
@@ -93,7 +95,7 @@ flowchart LR
 
 材料不足时，助手会整理给建模手或编程手的补充需求。团队确认后，写作继续沿用同一份正稿。
 
-### 按题型调用写作范式
+### 3.2 按题型调用写作范式
 
 每类题型都有简明指南和原版详细模板。简明指南帮助确定本轮写法，详细模板可按标题、摘要、问题分析、建模求解、结果分析和评价等具体章节读取。
 
@@ -105,13 +107,13 @@ flowchart LR
 
 专题资料还包括[标题](plugins/mcm-writer/assets/writing/标题.md)、[摘要](plugins/mcm-writer/assets/writing/摘要.md)、[总结与讨论](plugins/mcm-writer/assets/writing/总结与讨论部分.md)、[公式编号](plugins/mcm-writer/assets/writing/公式编号规范.md)和[原创写作示例](plugins/mcm-writer/assets/writing/写作示例.md)。摘要按各问的方法、关键结果与结论组织，全文完成后再核对其中的数字和结论。
 
-### 学习范文与延续团队风格
+### 3.3 学习范文与延续团队风格
 
 [范文索引](plugins/mcm-writer/assets/writing/范文索引.md)整理了 A/B/C 题各三篇本地范文的章节学习重点。公开包附带提炼后的风格模板，使用者可挂接已有的 Markdown 或 PDF 范文库。助手按题型和章节回到原文，比较开头怎样聚焦问题、推导写到什么程度、证据放在哪里、结果与评价各占多少篇幅。
 
 团队可以保留、编辑或替换预置模板。将选定资料复制到本场的 `项目资源/writing/` 后，助手优先采用本场版本，后续比赛也可继续复用。
 
-### 图表引用与结果分析
+### 3.4 图表引用与结果分析
 
 表格报告精确数值、单位与精度，图片解释趋势、分布和机制。写作时先确定两者各自回答的问题，再安排引用与分析，使读者能从结果数值进一步读到规律。需要组图时，为整图保留总图注，并在相应段落引用各子图。
 
@@ -123,13 +125,13 @@ flowchart LR
 
 [写作模块说明](plugins/mcm-writer/modules/mcm-paper/SKILL.md) · [团队交接规则](plugins/mcm-writer/references/交接.md)
 
-## 科研绘图与组图
+## 四、科研绘图与组图
 
 `mcm-figures` 根据论文要表达的关系与数据结构选图，既能给编程手编写绘图需求，也能复用母版、检查 SVG、组合多面板图，并将成图信息交给写作模块回填引用。绘图需求覆盖总体约定、分组栏目、逐栏参数、数据来源、交付规格和验收要点。
 
 配色、字体和样式可复用 [mcmplot](plugins/mcm-writer/assets/mcmplot)，空间圆柱与截面可参考[参数化几何源码](plugins/mcm-writer/assets/geometry)。下列索引和示例对应随包资源。
 
-### 流程图与模型示意图
+### 4.1 流程图与模型示意图
 
 40 份 Draw.io 母版涵盖 16 份通用示意图、12 份彩色逻辑图和 12 份对应的灰度图。下表每类选一张代表图，点击缩略图即可打开可编辑源件。
 
@@ -144,7 +146,7 @@ flowchart LR
 
 [浏览通用母版与论文实图](plugins/mcm-writer/assets/gallery.md) · [对照彩色与灰度母版](plugins/mcm-writer/assets/logic/gallery.md)
 
-### 数据分析图
+### 4.2 数据分析图
 
 35 种参数化图型可接入本场数据。点击缩略图查看示例配置，其中双三角相关图链接到原始 Python 配方。参数化预览使用合成数据。
 
@@ -163,7 +165,7 @@ flowchart LR
 
 [预览全部 35 种参数化图型](plugins/mcm-writer/assets/plots/overview.png) · [浏览全部 35 种图型及配方](plugins/mcm-writer/assets/plots/gallery.md) · [核对输入字段](plugins/mcm-writer/assets/plots/schemas/input-contract.md) · [查看科研论文案例](plugins/mcm-writer/assets/research-examples/index.md)
 
-**机器学习组图实例**
+#### 4.2.1 机器学习组图实例
 
 下列两套原版配方展示重要性、贡献分布和特征依赖的组合，预览使用演示数据。点击图片可查看原始 Python 配方，使用本场数据时可从对应配置接入。
 
@@ -174,7 +176,7 @@ flowchart LR
   </tr>
 </table>
 
-**科研论文实图**
+#### 4.2.2 科研论文实图
 
 SHAP 高密度热图组图来自本队科研论文的图 5-4 第二版。左侧在同一批样本上对齐模型输出、SHAP 贡献矩阵和重要性排序，右侧三幅依赖图展开主要特征的变化规律。
 
@@ -182,7 +184,7 @@ SHAP 高密度热图组图来自本队科研论文的图 5-4 第二版。左侧�
 
 [可编辑组图与绘图源码](plugins/mcm-writer/assets/research-examples/index.md#图5-4第二版) · [热图数据配置](plugins/mcm-writer/assets/plots/examples/D6.3.json) · [模型性能诊断组图](plugins/mcm-writer/assets/plots/previews/D6.7_模型性能诊断面板.png)
 
-**论文组图实例**
+#### 4.2.3 论文组图实例
 
 下图取自团队论文。左侧时空场给出干燥过程的全貌，右侧两幅图分别回答水分沿半径如何分布、达到阈值的截面占比如何变化。
 
@@ -190,11 +192,11 @@ SHAP 高密度热图组图来自本队科研论文的图 5-4 第二版。左侧�
 
 [复用左主右双辅画布](plugins/mcm-writer/assets/layouts/main-side.drawio) · [浏览全部 9 套组图版式](plugins/mcm-writer/assets/layouts/index.md) · [查看 12 张建模论文实图](plugins/mcm-writer/assets/gallery.md#本队论文实图)
 
-## 排版与最终交付
+## 五、排版与最终交付
 
 `mcm-delivery` 将已确认的正文转写为 LaTeX，检查公式、图表、文献与附录引用，再编译和核对 PDF。已有工程从团队指定的主文件接续，新建比赛可部署预置中文模板。
 
-### LaTeX 模板结构
+### 5.1 LaTeX 模板结构
 
 默认模板采用 `ctexart` 与 XeLaTeX，提供中文字体、A4 页面和页边距设置，载入数学公式、三线表、图片与交叉引用所需宏包。模板源文件位于 [assets/latex](plugins/mcm-writer/assets/latex)，部署后的唯一编译入口为 `LaTeX正文/main.tex`。
 
@@ -209,7 +211,7 @@ LaTeX正文/
 
 模板已包含 `equation`、`label` 和 `eqref` 示例，附录节标题使用“附录A”“附录B”等形式。章节内容、图件路径和文献根据本场实际材料填入。
 
-### 从正稿到 PDF
+### 5.2 从正稿到 PDF
 
 1. 定位当前正稿和实际主文件，逐段转写文字、公式、表格与图注。
 2. 核对分式结构、公式编号、图表标签和文献引用，检查附录与实际支撑材料的对应关系。
@@ -220,7 +222,7 @@ LaTeX正文/
 
 [排版交付模块](plugins/mcm-writer/modules/mcm-delivery/SKILL.md) · [编译脚本](plugins/mcm-writer/scripts/build_tex.py) · [编译诊断](plugins/mcm-writer/references/编译诊断.md)
 
-## 环境检查与项目部署
+## 六、环境检查与项目部署
 
 `mcm-project` 负责环境检查与项目资料安排。首次使用先检查 Python、绘图库、中文字体、XeLaTeX、Draw.io 和套件资源，并结合当前任务说明缺项，桌面端的技能加载与 MCP 连接在客户端核实。
 
@@ -228,14 +230,14 @@ LaTeX正文/
 
 [项目模块说明](plugins/mcm-writer/modules/mcm-project/SKILL.md) · [环境与部署操作](plugins/mcm-writer/references/项目部署与环境.md)
 
-## 模型与结果审计
+## 七、模型与结果审计
 
 `mcm-model-review` 对照赛题原文、建模文档、求解代码和结果，检查论文采用的模型与证据。A 题重点核对量纲、守恒、边界、初值和离散方法，B 题重点核对可行性、目标和方案比较口径。
 
 每项意见标明材料位置与受影响的结论。需要补充计算时，整理收敛、对照、扰动或灵敏度分析的需求，再将已确认的结果交给写作与绘图模块。
 
 [审计模块说明](plugins/mcm-writer/modules/mcm-model-review/SKILL.md) · [补算与绘图交接](plugins/mcm-writer/references/交接.md)
-## 一场比赛怎样协作
+## 八、一场比赛怎样协作
 
 | 阶段 | 团队提供 | 插件参与的工作 |
 |---|---|---|
@@ -248,9 +250,9 @@ LaTeX正文/
 
 你可以只要求设计方案，也可以直接指定执行范围。常见任务包括先出绘图需求、仅插入 SVG、只改两个字段、只更新当前 LaTeX 正稿。收到新结果或新图件后，继续处理对应位置。
 
-## 快速开始
+## 九、快速开始
 
-### 1. 选择你的桌面客户端
+### 9.1 选择你的桌面客户端
 
 三个目录各自包含完整产品，进入对应目录或让桌面助手读取对应提示词即可，不需要切换 Git 分支。
 
@@ -260,9 +262,9 @@ LaTeX正文/
 | WorkBuddy | `workbuddy/` | 一个完整技能套件，部署至 .codebuddy/skills/mcm-writer |
 | DeepSeek Harness | `deepseek-harness/` | 一个完整技能套件，部署至 .agents/skills/mcm-writer |
 
-### 2. 将对应提示词交给桌面助手
+### 9.2 将对应提示词交给桌面助手
 
-**Codex 桌面端**
+#### 9.2.1 Codex 桌面端
 
 ```text
 请读取当前仓库的 codex 目录，为我部署 MCM Writer。只使用桌面端插件流程，不要求安装 Codex CLI。先说明下载位置和操作范围，缺少前置工具时先问我，等待答复后再处理。下载后在桌面端打开该目录，按 README 和官方桌面插件源说明完成安装，需要我操作界面时指出具体步骤。核对统一 mcm-writer 入口、五个内部模块和完整资源，安装状态以当前桌面端实际显示为准。
@@ -271,14 +273,14 @@ LaTeX正文/
 
 Codex 版保留 `codex/.agents/plugins/marketplace.json`。在桌面端打开 `codex/` 目录并重启客户端后，按官方说明在插件目录选择 `mcm-tools` 来源，安装 MCM Writer，再打开比赛工作区。菜单是否可用与实际加载需在本机核对，依据见 [OpenAI 桌面插件源说明](https://developers.openai.com/plugins/build/plugins)。
 
-**WorkBuddy 桌面端**
+#### 9.2.2 WorkBuddy 桌面端
 
 ```text
 请读取当前仓库的 workbuddy 目录，为当前工作区部署完整 MCM Writer 技能套件，不使用 Code CLI。先确认下载位置、比赛工作区和 Python，缺少前置工具时先问我。读取桌面部署说明，运行 install_desktop.py --project 工作区路径只读预览，告诉我套件目标目录以及 CODEBUDDY.md 中将新增的指令。等待我确认后再加 --apply，不覆盖已有规则或用户修改。
 完成后核对当前桌面会话是否发现统一的 mcm-writer，再由它按需衔接五个内部模块。安装套件后先检查环境，再问我项目使用方式、依赖安装和资料迁移的范围，不自动登记管理或新建比赛。
 ```
 
-**DeepSeek Harness 桌面端**
+#### 9.2.3 DeepSeek Harness 桌面端
 
 ```text
 请读取当前仓库的 deepseek-harness 目录，为当前桌面工作区部署完整 MCM Writer 技能套件，不安装新的运行时插件或 CLI。先确认下载位置、工作区根和 Python，缺少前置工具时先问我。读取桌面部署说明，运行 install_desktop.py --project 工作区路径只读预览，说明 .agents/skills/mcm-writer 和 AGENTS.md 的变化。若工作区位于 Git 仓库子目录，请先确认实际技能发现根。等待我确认后再加 --apply，保留已有指令和修改。
@@ -287,7 +289,7 @@ Codex 版保留 `codex/.agents/plugins/marketplace.json`。在桌面端打开 `c
 
 完整部署步骤、升级冲突处理与桌面验收场景见[桌面端部署](docs/桌面端部署.md)。
 
-### 3. 一句话开赛，或接管已有工程
+### 9.3 一句话开赛，或接管已有工程
 
 ```text
 在这里开始一场数学建模比赛，选 A 题，使用预置论文模板。
@@ -301,7 +303,7 @@ Codex 版保留 `codex/.agents/plugins/marketplace.json`。在桌面端打开 `c
 
 首次开赛先确认项目使用方式和目标路径。可以直接使用当前结构，也可以选择原地登记或新建工程。确认登记后，插件记录题号、正稿与资料位置，重复进入时续接已有工程。采用预置模板的新建工程统一使用 `数学建模/LaTeX正文/main.tex`，模板采用 ctexart、Fandol 字体与 XeLaTeX，包含分章、公式编号和中文附录编号。
 
-### 4. 放入材料，开始本轮任务
+### 9.4 放入材料，开始本轮任务
 
 | 团队材料 | 默认位置 | 用途 |
 |---|---|---|
@@ -311,7 +313,7 @@ Codex 版保留 `codex/.agents/plugins/marketplace.json`。在桌面端打开 `c
 | 章节草稿、队员修改意见 | `数学建模/论文草稿/分章节/` | 分章写作、审阅与定点修订 |
 | 独立 SVG、组图、示意图 | `数学建模/论文草稿/图表/` | 图件检查、可编辑组版和论文回填 |
 
-## 常用指令
+## 十、常用指令
 
 | 你想做什么 | 可以直接这样说 |
 |---|---|
@@ -352,7 +354,7 @@ python "/安装包路径/scripts/build_tex.py" "./数学建模/LaTeX正文/main.
 
 </details>
 
-## 目录结构
+## 十一、目录结构
 
 安装包保存通用能力，比赛目录保存本场材料。
 
@@ -392,7 +394,7 @@ python "/安装包路径/scripts/build_tex.py" "./数学建模/LaTeX正文/main.
   提交材料/
 ```
 
-## 环境与可选扩展
+## 十二、环境与可选扩展
 
 依赖随任务检查。首次使用先询问是否补齐工具、是否部署目录与模板，也可以保持当前项目结构开展工作。
 
@@ -411,7 +413,7 @@ python "/安装包路径/scripts/build_tex.py" "./数学建模/LaTeX正文/main.
 
 mcm-project 统一执行环境检查和项目部署。默认检查不安装依赖、不改配置，按本场任务解释缺项，等待用户选定工具、环境和项目使用方式后才执行相应部署。MCP 配置与实际连接分别报告，资料按原字节导入，同内容跳过、冲突停止。详细说明见[项目部署与环境](plugins/mcm-writer/references/项目部署与环境.md)。
 
-## 常见问题
+## 十三、常见问题
 
 <details>
 <summary><b>必须先进入官方插件目录才能用吗</b></summary>
@@ -441,7 +443,7 @@ mcm-project 统一执行环境检查和项目部署。默认检查不安装依�
 
 </details>
 
-## 许可
+## 十四、许可
 
 源码与版本更新见 [MCM Writer GitHub 仓库](https://github.com/chienchen-png/MCM-Writer)。
 
